@@ -1,0 +1,6498 @@
+{
+ "version": 1,
+ "updated": "2026-11-16",
+ "items": [
+  {
+   "id": "bg-abstract-aurora-borealis-teal",
+   "type": "background",
+   "name": "Abstract Aurora Borealis Teal",
+   "file": "assets/backgrounds/bg-abstract-aurora-borealis-teal.webp",
+   "thumb": "assets/backgrounds/bg-abstract-aurora-borealis-teal.webp",
+   "group": "Abstract",
+   "tags": [
+    "abstract",
+    "aurora",
+    "borealis",
+    "teal",
+    "green",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#009060",
+    "#18A878"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-abstract-cosmic-haze-purple",
+   "type": "background",
+   "name": "Abstract Cosmic Haze Purple",
+   "file": "assets/backgrounds/bg-abstract-cosmic-haze-purple.webp",
+   "thumb": "assets/backgrounds/bg-abstract-cosmic-haze-purple.webp",
+   "group": "Abstract",
+   "tags": [
+    "abstract",
+    "cosmic",
+    "haze",
+    "purple",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#9030D8",
+    "#7818C0"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-abstract-crimson-dawn-red",
+   "type": "background",
+   "name": "Abstract Crimson Dawn Red",
+   "file": "assets/backgrounds/bg-abstract-crimson-dawn-red.webp",
+   "thumb": "assets/backgrounds/bg-abstract-crimson-dawn-red.webp",
+   "group": "Abstract",
+   "tags": [
+    "abstract",
+    "crimson",
+    "dawn",
+    "red",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#D81848",
+    "#A81830"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-abstract-deep-ocean-navy",
+   "type": "background",
+   "name": "Abstract Deep Ocean Navy",
+   "file": "assets/backgrounds/bg-abstract-deep-ocean-navy.webp",
+   "thumb": "assets/backgrounds/bg-abstract-deep-ocean-navy.webp",
+   "group": "Abstract",
+   "tags": [
+    "abstract",
+    "deep",
+    "ocean",
+    "navy",
+    "blue",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#181860",
+    "#000018"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-abstract-emerald-flow-green",
+   "type": "background",
+   "name": "Abstract Emerald Flow Green",
+   "file": "assets/backgrounds/bg-abstract-emerald-flow-green.webp",
+   "thumb": "assets/backgrounds/bg-abstract-emerald-flow-green.webp",
+   "group": "Abstract",
+   "tags": [
+    "abstract",
+    "emerald",
+    "flow",
+    "green",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#00A878",
+    "#30C090"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-abstract-glass-prism-violet",
+   "type": "background",
+   "name": "Abstract Glass Prism Violet",
+   "file": "assets/backgrounds/bg-abstract-glass-prism-violet.webp",
+   "thumb": "assets/backgrounds/bg-abstract-glass-prism-violet.webp",
+   "group": "Abstract",
+   "tags": [
+    "abstract",
+    "glass",
+    "prism",
+    "violet",
+    "purple",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#6030D8",
+    "#1890D8"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-abstract-golden-sand-orange",
+   "type": "background",
+   "name": "Abstract Golden Sand Orange",
+   "file": "assets/backgrounds/bg-abstract-golden-sand-orange.webp",
+   "thumb": "assets/backgrounds/bg-abstract-golden-sand-orange.webp",
+   "group": "Abstract",
+   "tags": [
+    "abstract",
+    "golden",
+    "sand",
+    "orange",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#C06000",
+    "#D89018"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-abstract-liquid-wave-cyan",
+   "type": "background",
+   "name": "Abstract Liquid Wave Cyan",
+   "file": "assets/backgrounds/bg-abstract-liquid-wave-cyan.webp",
+   "thumb": "assets/backgrounds/bg-abstract-liquid-wave-cyan.webp",
+   "group": "Abstract",
+   "tags": [
+    "abstract",
+    "liquid",
+    "wave",
+    "cyan",
+    "teal",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#00A8C0",
+    "#18C0D8"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-abstract-nebula-glow-indigo",
+   "type": "background",
+   "name": "Abstract Nebula Glow Indigo",
+   "file": "assets/backgrounds/bg-abstract-nebula-glow-indigo.webp",
+   "thumb": "assets/backgrounds/bg-abstract-nebula-glow-indigo.webp",
+   "group": "Abstract",
+   "tags": [
+    "abstract",
+    "nebula",
+    "glow",
+    "indigo",
+    "blue",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#303090",
+    "#4848C0"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-abstract-solar-flare-amber",
+   "type": "background",
+   "name": "Abstract Solar Flare Amber",
+   "file": "assets/backgrounds/bg-abstract-solar-flare-amber.webp",
+   "thumb": "assets/backgrounds/bg-abstract-solar-flare-amber.webp",
+   "group": "Abstract",
+   "tags": [
+    "abstract",
+    "solar",
+    "flare",
+    "amber",
+    "orange",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#A84800",
+    "#D86000"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bglib-blue-arch",
+   "type": "background",
+   "name": "Bglib Blue Arch",
+   "file": "assets/backgrounds/bglib-blue-arch.webp",
+   "thumb": "assets/backgrounds/bglib-blue-arch.webp",
+   "group": "Abstract",
+   "tags": [
+    "bglib",
+    "blue",
+    "arch",
+    "abstract",
+    "neutral",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#000000",
+    "#180048"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "zaid-commits/bglib",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bglib-midnight",
+   "type": "background",
+   "name": "Bglib Midnight",
+   "file": "assets/backgrounds/bglib-midnight.webp",
+   "thumb": "assets/backgrounds/bglib-midnight.webp",
+   "group": "Abstract",
+   "tags": [
+    "bglib",
+    "midnight",
+    "abstract",
+    "neutral",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#000018",
+    "#181830"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "zaid-commits/bglib",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bglib-sunset",
+   "type": "background",
+   "name": "Bglib Sunset",
+   "file": "assets/backgrounds/bglib-sunset.webp",
+   "thumb": "assets/backgrounds/bglib-sunset.webp",
+   "group": "Abstract",
+   "tags": [
+    "bglib",
+    "sunset",
+    "abstract",
+    "neutral",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#000000",
+    "#301818"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "zaid-commits/bglib",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-gradient-citrus-burst-orange",
+   "type": "background",
+   "name": "Gradient Citrus Burst Orange",
+   "file": "assets/backgrounds/bg-gradient-citrus-burst-orange.webp",
+   "thumb": "assets/backgrounds/bg-gradient-citrus-burst-orange.webp",
+   "group": "Gradient",
+   "tags": [
+    "gradient",
+    "citrus",
+    "burst",
+    "orange",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#F06000",
+    "#F09018"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-gradient-electric-cyan-blue",
+   "type": "background",
+   "name": "Gradient Electric Cyan Blue",
+   "file": "assets/backgrounds/bg-gradient-electric-cyan-blue.webp",
+   "thumb": "assets/backgrounds/bg-gradient-electric-cyan-blue.webp",
+   "group": "Gradient",
+   "tags": [
+    "gradient",
+    "electric",
+    "cyan",
+    "blue",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#1860D8",
+    "#1848A8"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-gradient-midnight-breeze-blue",
+   "type": "background",
+   "name": "Gradient Midnight Breeze Blue",
+   "file": "assets/backgrounds/bg-gradient-midnight-breeze-blue.webp",
+   "thumb": "assets/backgrounds/bg-gradient-midnight-breeze-blue.webp",
+   "group": "Gradient",
+   "tags": [
+    "gradient",
+    "midnight",
+    "breeze",
+    "blue",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#181830"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-gradient-neon-sunset-magenta",
+   "type": "background",
+   "name": "Gradient Neon Sunset Magenta",
+   "file": "assets/backgrounds/bg-gradient-neon-sunset-magenta.webp",
+   "thumb": "assets/backgrounds/bg-gradient-neon-sunset-magenta.webp",
+   "group": "Gradient",
+   "tags": [
+    "gradient",
+    "neon",
+    "sunset",
+    "magenta",
+    "red",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#C03048",
+    "#A80048"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-gradient-pastel-dreams-pink",
+   "type": "background",
+   "name": "Gradient Pastel Dreams Pink",
+   "file": "assets/backgrounds/bg-gradient-pastel-dreams-pink.webp",
+   "thumb": "assets/backgrounds/bg-gradient-pastel-dreams-pink.webp",
+   "group": "Gradient",
+   "tags": [
+    "gradient",
+    "pastel",
+    "dreams",
+    "pink",
+    "purple",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#A878F0",
+    "#D878D8"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-gradient-royal-velvet-purple",
+   "type": "background",
+   "name": "Gradient Royal Velvet Purple",
+   "file": "assets/backgrounds/bg-gradient-royal-velvet-purple.webp",
+   "thumb": "assets/backgrounds/bg-gradient-royal-velvet-purple.webp",
+   "group": "Gradient",
+   "tags": [
+    "gradient",
+    "royal",
+    "velvet",
+    "purple",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#6018A8",
+    "#7830C0"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-gradient-spring-meadow-green",
+   "type": "background",
+   "name": "Gradient Spring Meadow Green",
+   "file": "assets/backgrounds/bg-gradient-spring-meadow-green.webp",
+   "thumb": "assets/backgrounds/bg-gradient-spring-meadow-green.webp",
+   "group": "Gradient",
+   "tags": [
+    "gradient",
+    "spring",
+    "meadow",
+    "green",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#18A848",
+    "#30C060"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-gradient-sweet-lavender-violet",
+   "type": "background",
+   "name": "Gradient Sweet Lavender Violet",
+   "file": "assets/backgrounds/bg-gradient-sweet-lavender-violet.webp",
+   "thumb": "assets/backgrounds/bg-gradient-sweet-lavender-violet.webp",
+   "group": "Gradient",
+   "tags": [
+    "gradient",
+    "sweet",
+    "lavender",
+    "violet",
+    "purple",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#7848F0",
+    "#9078F0"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-gradient-tropical-coral-yellow",
+   "type": "background",
+   "name": "Gradient Tropical Coral Yellow",
+   "file": "assets/backgrounds/bg-gradient-tropical-coral-yellow.webp",
+   "thumb": "assets/backgrounds/bg-gradient-tropical-coral-yellow.webp",
+   "group": "Gradient",
+   "tags": [
+    "gradient",
+    "tropical",
+    "coral",
+    "yellow",
+    "orange",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#F09030",
+    "#D84830"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-gradient-warm-ember-red",
+   "type": "background",
+   "name": "Gradient Warm Ember Red",
+   "file": "assets/backgrounds/bg-gradient-warm-ember-red.webp",
+   "thumb": "assets/backgrounds/bg-gradient-warm-ember-red.webp",
+   "group": "Gradient",
+   "tags": [
+    "gradient",
+    "warm",
+    "ember",
+    "red",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#C01818",
+    "#D83030"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-soft-blush-rose-gold",
+   "type": "background",
+   "name": "Soft Blush Rose Gold",
+   "file": "assets/backgrounds/bg-soft-blush-rose-gold.webp",
+   "thumb": "assets/backgrounds/bg-soft-blush-rose-gold.webp",
+   "group": "Gradient",
+   "tags": [
+    "soft",
+    "blush",
+    "rose",
+    "gold",
+    "gradient",
+    "pink",
+    "background",
+    "wallpaper",
+    "smooth"
+   ],
+   "colors": [
+    "#F0C0D8"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-soft-lavender-mist-purple",
+   "type": "background",
+   "name": "Soft Lavender Mist Purple",
+   "file": "assets/backgrounds/bg-soft-lavender-mist-purple.webp",
+   "thumb": "assets/backgrounds/bg-soft-lavender-mist-purple.webp",
+   "group": "Gradient",
+   "tags": [
+    "soft",
+    "lavender",
+    "mist",
+    "purple",
+    "gradient",
+    "blue",
+    "background",
+    "wallpaper",
+    "smooth"
+   ],
+   "colors": [
+    "#D8D8F0"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-soft-mint-cream-green",
+   "type": "background",
+   "name": "Soft Mint Cream Green",
+   "file": "assets/backgrounds/bg-soft-mint-cream-green.webp",
+   "thumb": "assets/backgrounds/bg-soft-mint-cream-green.webp",
+   "group": "Gradient",
+   "tags": [
+    "soft",
+    "mint",
+    "cream",
+    "green",
+    "gradient",
+    "background",
+    "wallpaper",
+    "smooth"
+   ],
+   "colors": [
+    "#A8F0C0"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-soft-peach-sorbet-orange",
+   "type": "background",
+   "name": "Soft Peach Sorbet Orange",
+   "file": "assets/backgrounds/bg-soft-peach-sorbet-orange.webp",
+   "thumb": "assets/backgrounds/bg-soft-peach-sorbet-orange.webp",
+   "group": "Gradient",
+   "tags": [
+    "soft",
+    "peach",
+    "sorbet",
+    "orange",
+    "gradient",
+    "background",
+    "wallpaper",
+    "smooth"
+   ],
+   "colors": [
+    "#F0D8A8"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-soft-powder-blue-sky",
+   "type": "background",
+   "name": "Soft Powder Blue Sky",
+   "file": "assets/backgrounds/bg-soft-powder-blue-sky.webp",
+   "thumb": "assets/backgrounds/bg-soft-powder-blue-sky.webp",
+   "group": "Gradient",
+   "tags": [
+    "soft",
+    "powder",
+    "blue",
+    "sky",
+    "gradient",
+    "background",
+    "wallpaper",
+    "smooth"
+   ],
+   "colors": [
+    "#C0D8F0"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-soft-sage-whisper-grey",
+   "type": "background",
+   "name": "Soft Sage Whisper Grey",
+   "file": "assets/backgrounds/bg-soft-sage-whisper-grey.webp",
+   "thumb": "assets/backgrounds/bg-soft-sage-whisper-grey.webp",
+   "group": "Gradient",
+   "tags": [
+    "soft",
+    "sage",
+    "whisper",
+    "grey",
+    "gradient",
+    "teal",
+    "background",
+    "wallpaper",
+    "smooth"
+   ],
+   "colors": [
+    "#C0D8D8"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-soft-sand-dune-beige",
+   "type": "background",
+   "name": "Soft Sand Dune Beige",
+   "file": "assets/backgrounds/bg-soft-sand-dune-beige.webp",
+   "thumb": "assets/backgrounds/bg-soft-sand-dune-beige.webp",
+   "group": "Gradient",
+   "tags": [
+    "soft",
+    "sand",
+    "dune",
+    "beige",
+    "gradient",
+    "neutral",
+    "background",
+    "wallpaper",
+    "smooth"
+   ],
+   "colors": [
+    "#D8D8D8"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-soft-vanilla-cloud-cream",
+   "type": "background",
+   "name": "Soft Vanilla Cloud Cream",
+   "file": "assets/backgrounds/bg-soft-vanilla-cloud-cream.webp",
+   "thumb": "assets/backgrounds/bg-soft-vanilla-cloud-cream.webp",
+   "group": "Gradient",
+   "tags": [
+    "soft",
+    "vanilla",
+    "cloud",
+    "cream",
+    "gradient",
+    "yellow",
+    "background",
+    "wallpaper",
+    "smooth"
+   ],
+   "colors": [
+    "#F0D890"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "meshy-1",
+   "type": "background",
+   "name": "Meshy Mesh 1",
+   "file": "assets/backgrounds/meshy-1.webp",
+   "thumb": "assets/backgrounds/meshy-1.webp",
+   "group": "Gradient",
+   "tags": [
+    "meshy",
+    "gradient",
+    "teal",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#30D8C0",
+    "#00F0D8"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 665,
+   "source": "kevingrajeda/meshgradient",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "meshy-2",
+   "type": "background",
+   "name": "Meshy Mesh 2",
+   "file": "assets/backgrounds/meshy-2.webp",
+   "thumb": "assets/backgrounds/meshy-2.webp",
+   "group": "Gradient",
+   "tags": [
+    "meshy",
+    "gradient",
+    "yellow",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#F0F000",
+    "#F06018"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 665,
+   "source": "kevingrajeda/meshgradient",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "meshy-3",
+   "type": "background",
+   "name": "Meshy Mesh 3",
+   "file": "assets/backgrounds/meshy-3.webp",
+   "thumb": "assets/backgrounds/meshy-3.webp",
+   "group": "Gradient",
+   "tags": [
+    "meshy",
+    "gradient",
+    "pink",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#F00048",
+    "#F06018"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 665,
+   "source": "kevingrajeda/meshgradient",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "meshy-4",
+   "type": "background",
+   "name": "Meshy Mesh 4",
+   "file": "assets/backgrounds/meshy-4.webp",
+   "thumb": "assets/backgrounds/meshy-4.webp",
+   "group": "Gradient",
+   "tags": [
+    "meshy",
+    "gradient",
+    "pink",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#F00048",
+    "#60C0F0"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 665,
+   "source": "kevingrajeda/meshgradient",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "meshy-5",
+   "type": "background",
+   "name": "Meshy Mesh 5",
+   "file": "assets/backgrounds/meshy-5.webp",
+   "thumb": "assets/backgrounds/meshy-5.webp",
+   "group": "Gradient",
+   "tags": [
+    "meshy",
+    "gradient",
+    "blue",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#0030F0",
+    "#603060"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 665,
+   "source": "kevingrajeda/meshgradient",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "meshy-6",
+   "type": "background",
+   "name": "Meshy Mesh 6",
+   "file": "assets/backgrounds/meshy-6.webp",
+   "thumb": "assets/backgrounds/meshy-6.webp",
+   "group": "Gradient",
+   "tags": [
+    "meshy",
+    "gradient",
+    "green",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#009048",
+    "#60F0A8"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 665,
+   "source": "kevingrajeda/meshgradient",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "okay-aurora",
+   "type": "background",
+   "name": "Okaybabe Aurora",
+   "file": "assets/backgrounds/okay-aurora.webp",
+   "thumb": "assets/backgrounds/okay-aurora.webp",
+   "group": "Gradient",
+   "tags": [
+    "okay",
+    "aurora",
+    "gradient",
+    "blue",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#1890D8",
+    "#00A8C0"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "okaybabe-gradients.pages.dev",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "okay-dusk",
+   "type": "background",
+   "name": "Okaybabe Dusk",
+   "file": "assets/backgrounds/okay-dusk.webp",
+   "thumb": "assets/backgrounds/okay-dusk.webp",
+   "group": "Gradient",
+   "tags": [
+    "okay",
+    "dusk",
+    "gradient",
+    "purple",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#301878",
+    "#781878"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "okaybabe-gradients.pages.dev",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "okay-ember",
+   "type": "background",
+   "name": "Okaybabe Ember",
+   "file": "assets/backgrounds/okay-ember.webp",
+   "thumb": "assets/backgrounds/okay-ember.webp",
+   "group": "Gradient",
+   "tags": [
+    "okay",
+    "ember",
+    "gradient",
+    "orange",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#D86000",
+    "#F07818"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "okaybabe-gradients.pages.dev",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "okay-hyper",
+   "type": "background",
+   "name": "Okaybabe Hyper",
+   "file": "assets/backgrounds/okay-hyper.webp",
+   "thumb": "assets/backgrounds/okay-hyper.webp",
+   "group": "Gradient",
+   "tags": [
+    "okay",
+    "hyper",
+    "gradient",
+    "purple",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#A818C0",
+    "#C030A8"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "okaybabe-gradients.pages.dev",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "okay-oasis",
+   "type": "background",
+   "name": "Okaybabe Oasis",
+   "file": "assets/backgrounds/okay-oasis.webp",
+   "thumb": "assets/backgrounds/okay-oasis.webp",
+   "group": "Gradient",
+   "tags": [
+    "okay",
+    "oasis",
+    "gradient",
+    "green",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#009060",
+    "#18A878"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "okaybabe-gradients.pages.dev",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "okay-solaris",
+   "type": "background",
+   "name": "Okaybabe Solaris",
+   "file": "assets/backgrounds/okay-solaris.webp",
+   "thumb": "assets/backgrounds/okay-solaris.webp",
+   "group": "Gradient",
+   "tags": [
+    "okay",
+    "solaris",
+    "gradient",
+    "orange",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#F09000"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "okaybabe-gradients.pages.dev",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "okay-velvet",
+   "type": "background",
+   "name": "Okaybabe Velvet",
+   "file": "assets/backgrounds/okay-velvet.webp",
+   "thumb": "assets/backgrounds/okay-velvet.webp",
+   "group": "Gradient",
+   "tags": [
+    "okay",
+    "velvet",
+    "gradient",
+    "purple",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#6018A8",
+    "#7830C0"
+   ],
+   "style": "gradient",
+   "width": 1600,
+   "height": 900,
+   "source": "okaybabe-gradients.pages.dev",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-texture-grain-amethyst-purple",
+   "type": "background",
+   "name": "Texture Grain Amethyst Purple",
+   "file": "assets/backgrounds/bg-texture-grain-amethyst-purple.webp",
+   "thumb": "assets/backgrounds/bg-texture-grain-amethyst-purple.webp",
+   "group": "Texture",
+   "tags": [
+    "texture",
+    "grain",
+    "amethyst",
+    "purple",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#180030",
+    "#300060"
+   ],
+   "style": "texture",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-texture-grain-emerald-green",
+   "type": "background",
+   "name": "Texture Grain Emerald Green",
+   "file": "assets/backgrounds/bg-texture-grain-emerald-green.webp",
+   "thumb": "assets/backgrounds/bg-texture-grain-emerald-green.webp",
+   "group": "Texture",
+   "tags": [
+    "texture",
+    "grain",
+    "emerald",
+    "green",
+    "neutral",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#001818"
+   ],
+   "style": "texture",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-texture-grain-frost-silver",
+   "type": "background",
+   "name": "Texture Grain Frost Silver",
+   "file": "assets/backgrounds/bg-texture-grain-frost-silver.webp",
+   "thumb": "assets/backgrounds/bg-texture-grain-frost-silver.webp",
+   "group": "Texture",
+   "tags": [
+    "texture",
+    "grain",
+    "frost",
+    "silver",
+    "blue",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#7890A8",
+    "#90A8C0"
+   ],
+   "style": "texture",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-texture-grain-midnight-navy",
+   "type": "background",
+   "name": "Texture Grain Midnight Navy",
+   "file": "assets/backgrounds/bg-texture-grain-midnight-navy.webp",
+   "thumb": "assets/backgrounds/bg-texture-grain-midnight-navy.webp",
+   "group": "Texture",
+   "tags": [
+    "texture",
+    "grain",
+    "midnight",
+    "navy",
+    "neutral",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#000018"
+   ],
+   "style": "texture",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-texture-grain-slate-dark",
+   "type": "background",
+   "name": "Texture Grain Slate Dark",
+   "file": "assets/backgrounds/bg-texture-grain-slate-dark.webp",
+   "thumb": "assets/backgrounds/bg-texture-grain-slate-dark.webp",
+   "group": "Texture",
+   "tags": [
+    "texture",
+    "grain",
+    "slate",
+    "dark",
+    "neutral",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#000018"
+   ],
+   "style": "texture",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "bg-texture-grain-terracotta-warm",
+   "type": "background",
+   "name": "Texture Grain Terracotta Warm",
+   "file": "assets/backgrounds/bg-texture-grain-terracotta-warm.webp",
+   "thumb": "assets/backgrounds/bg-texture-grain-terracotta-warm.webp",
+   "group": "Texture",
+   "tags": [
+    "texture",
+    "grain",
+    "terracotta",
+    "warm",
+    "orange",
+    "background",
+    "wallpaper",
+    "smooth",
+    "vibrant"
+   ],
+   "colors": [
+    "#903000",
+    "#601800"
+   ],
+   "style": "texture",
+   "width": 1600,
+   "height": 900,
+   "source": "kevingrajeda/meshgradient + procedural",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-butterfly-wings-3d-blue",
+   "type": "sticker",
+   "name": "Butterfly Wings 3D Blue",
+   "file": "assets/graphics/stickers/sticker-butterfly-wings-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-butterfly-wings-3d-blue.webp",
+   "group": "Animals",
+   "tags": [
+    "butterfly",
+    "insect",
+    "wings",
+    "nature",
+    "spring",
+    "3d",
+    "blue",
+    "delicate",
+    "fly"
+   ],
+   "colors": [
+    "#D84848",
+    "#483060"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-cat-face-3d-orange",
+   "type": "sticker",
+   "name": "Cat Face 3D Orange",
+   "file": "assets/graphics/stickers/sticker-cat-face-3d-orange.webp",
+   "thumb": "assets/graphics/stickers/sticker-cat-face-3d-orange.webp",
+   "group": "Animals",
+   "tags": [
+    "cat",
+    "kitten",
+    "pet",
+    "animal",
+    "meow",
+    "3d",
+    "orange",
+    "cute",
+    "feline"
+   ],
+   "colors": [
+    "#F0C048",
+    "#F0A818"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-dog-face-3d-brown",
+   "type": "sticker",
+   "name": "Dog Face 3D Brown",
+   "file": "assets/graphics/stickers/sticker-dog-face-3d-brown.webp",
+   "thumb": "assets/graphics/stickers/sticker-dog-face-3d-brown.webp",
+   "group": "Animals",
+   "tags": [
+    "dog",
+    "puppy",
+    "pet",
+    "animal",
+    "cute",
+    "3d",
+    "brown",
+    "friend",
+    "canine"
+   ],
+   "colors": [
+    "#D8A878",
+    "#906048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-lion-head-3d-yellow",
+   "type": "sticker",
+   "name": "Lion Head 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-lion-head-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-lion-head-3d-yellow.webp",
+   "group": "Animals",
+   "tags": [
+    "lion",
+    "king",
+    "wildlife",
+    "safari",
+    "animal",
+    "3d",
+    "yellow",
+    "courage",
+    "predator"
+   ],
+   "colors": [
+    "#784848",
+    "#F0A830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-panda-face-3d-white",
+   "type": "sticker",
+   "name": "Panda Face 3D White",
+   "file": "assets/graphics/stickers/sticker-panda-face-3d-white.webp",
+   "thumb": "assets/graphics/stickers/sticker-panda-face-3d-white.webp",
+   "group": "Animals",
+   "tags": [
+    "panda",
+    "bear",
+    "bamboo",
+    "animal",
+    "cute",
+    "3d",
+    "white",
+    "wildlife"
+   ],
+   "colors": [
+    "#C0A8D8",
+    "#A890C0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-penguin-bird-3d-black",
+   "type": "sticker",
+   "name": "Penguin Bird 3D Black",
+   "file": "assets/graphics/stickers/sticker-penguin-bird-3d-black.webp",
+   "thumb": "assets/graphics/stickers/sticker-penguin-bird-3d-black.webp",
+   "group": "Animals",
+   "tags": [
+    "penguin",
+    "bird",
+    "antarctica",
+    "ice",
+    "animal",
+    "3d",
+    "black",
+    "cute"
+   ],
+   "colors": [
+    "#481890",
+    "#F0D8F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-bronze-medal-3d-brown",
+   "type": "sticker",
+   "name": "Bronze Medal 3D Brown",
+   "file": "assets/graphics/stickers/sticker-bronze-medal-3d-brown.webp",
+   "thumb": "assets/graphics/stickers/sticker-bronze-medal-3d-brown.webp",
+   "group": "Badges",
+   "tags": [
+    "medal",
+    "third",
+    "bronze",
+    "place",
+    "award",
+    "3d",
+    "brown",
+    "badge"
+   ],
+   "colors": [
+    "#3078D8",
+    "#C07848"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-gem-stone-3d-blue",
+   "type": "sticker",
+   "name": "Gem Stone 3D Blue",
+   "file": "assets/graphics/stickers/sticker-gem-stone-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-gem-stone-3d-blue.webp",
+   "group": "Badges",
+   "tags": [
+    "gem",
+    "diamond",
+    "crystal",
+    "jewelry",
+    "precious",
+    "3d",
+    "blue",
+    "luxury",
+    "stone"
+   ],
+   "colors": [
+    "#18C0F0",
+    "#3090D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-gold-medal-3d-yellow",
+   "type": "sticker",
+   "name": "Gold Medal 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-gold-medal-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-gold-medal-3d-yellow.webp",
+   "group": "Badges",
+   "tags": [
+    "medal",
+    "first",
+    "gold",
+    "winner",
+    "award",
+    "3d",
+    "yellow",
+    "champion",
+    "badge"
+   ],
+   "colors": [
+    "#3078D8",
+    "#F09030"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-golden-trophy-3d-yellow",
+   "type": "sticker",
+   "name": "Golden Trophy 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-golden-trophy-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-golden-trophy-3d-yellow.webp",
+   "group": "Badges",
+   "tags": [
+    "trophy",
+    "cup",
+    "gold",
+    "award",
+    "winner",
+    "3d",
+    "yellow",
+    "first",
+    "champion"
+   ],
+   "colors": [
+    "#904860",
+    "#D87830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-royal-crown-3d-yellow",
+   "type": "sticker",
+   "name": "Royal Crown 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-royal-crown-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-royal-crown-3d-yellow.webp",
+   "group": "Badges",
+   "tags": [
+    "crown",
+    "king",
+    "queen",
+    "royal",
+    "vip",
+    "3d",
+    "yellow",
+    "premium",
+    "luxury"
+   ],
+   "colors": [
+    "#F0A860",
+    "#D87848"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-silver-medal-3d-gray",
+   "type": "sticker",
+   "name": "Silver Medal 3D Gray",
+   "file": "assets/graphics/stickers/sticker-silver-medal-3d-gray.webp",
+   "thumb": "assets/graphics/stickers/sticker-silver-medal-3d-gray.webp",
+   "group": "Badges",
+   "tags": [
+    "medal",
+    "second",
+    "silver",
+    "runnerup",
+    "award",
+    "3d",
+    "gray",
+    "achievement"
+   ],
+   "colors": [
+    "#3078D8",
+    "#C0C0D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-bar-chart-3d-blue",
+   "type": "sticker",
+   "name": "Bar Chart 3D Blue",
+   "file": "assets/graphics/stickers/sticker-bar-chart-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-bar-chart-3d-blue.webp",
+   "group": "Business",
+   "tags": [
+    "barchart",
+    "chart",
+    "analytics",
+    "data",
+    "report",
+    "3d",
+    "blue",
+    "metrics",
+    "stats"
+   ],
+   "colors": [
+    "#3090D8",
+    "#D83078"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-briefcase-handle-3d-brown",
+   "type": "sticker",
+   "name": "Briefcase Handle 3D Brown",
+   "file": "assets/graphics/stickers/sticker-briefcase-handle-3d-brown.webp",
+   "thumb": "assets/graphics/stickers/sticker-briefcase-handle-3d-brown.webp",
+   "group": "Business",
+   "tags": [
+    "briefcase",
+    "business",
+    "work",
+    "office",
+    "portfolio",
+    "3d",
+    "brown",
+    "career"
+   ],
+   "colors": [
+    "#784848",
+    "#603060"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-chart-increasing-3d-green",
+   "type": "sticker",
+   "name": "Chart Increasing 3D Green",
+   "file": "assets/graphics/stickers/sticker-chart-increasing-3d-green.webp",
+   "thumb": "assets/graphics/stickers/sticker-chart-increasing-3d-green.webp",
+   "group": "Business",
+   "tags": [
+    "chart",
+    "growth",
+    "increasing",
+    "profit",
+    "uptrend",
+    "3d",
+    "green",
+    "success",
+    "stock"
+   ],
+   "colors": [
+    "#C0C0D8",
+    "#A8A8C0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-delivery-package-3d-brown",
+   "type": "sticker",
+   "name": "Delivery Package 3D Brown",
+   "file": "assets/graphics/stickers/sticker-delivery-package-3d-brown.webp",
+   "thumb": "assets/graphics/stickers/sticker-delivery-package-3d-brown.webp",
+   "group": "Business",
+   "tags": [
+    "package",
+    "box",
+    "delivery",
+    "shipping",
+    "parcel",
+    "3d",
+    "brown",
+    "ecommerce"
+   ],
+   "colors": [
+    "#D8A878",
+    "#A87860"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-pushpin-marker-3d-red",
+   "type": "sticker",
+   "name": "Pushpin Marker 3D Red",
+   "file": "assets/graphics/stickers/sticker-pushpin-marker-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-pushpin-marker-3d-red.webp",
+   "group": "Business",
+   "tags": [
+    "pushpin",
+    "pin",
+    "location",
+    "mark",
+    "notice",
+    "3d",
+    "red",
+    "memo",
+    "office"
+   ],
+   "colors": [
+    "#D81860",
+    "#F03078"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-round-pushpin-3d-red",
+   "type": "sticker",
+   "name": "Round Pushpin 3D Red",
+   "file": "assets/graphics/stickers/sticker-round-pushpin-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-round-pushpin-3d-red.webp",
+   "group": "Business",
+   "tags": [
+    "pin",
+    "pushpin",
+    "point",
+    "board",
+    "target",
+    "3d",
+    "red",
+    "reminder"
+   ],
+   "colors": [
+    "#C01848",
+    "#F04890"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-artist-palette-3d-multicolor",
+   "type": "sticker",
+   "name": "Artist Palette 3D Multicolor",
+   "file": "assets/graphics/stickers/sticker-artist-palette-3d-multicolor.webp",
+   "thumb": "assets/graphics/stickers/sticker-artist-palette-3d-multicolor.webp",
+   "group": "Education",
+   "tags": [
+    "palette",
+    "artist",
+    "paint",
+    "creative",
+    "art",
+    "3d",
+    "multicolor",
+    "color",
+    "design"
+   ],
+   "colors": [
+    "#F0A890",
+    "#F03090"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-graduation-cap-3d-black",
+   "type": "sticker",
+   "name": "Graduation Cap 3D Black",
+   "file": "assets/graphics/stickers/sticker-graduation-cap-3d-black.webp",
+   "thumb": "assets/graphics/stickers/sticker-graduation-cap-3d-black.webp",
+   "group": "Education",
+   "tags": [
+    "graduation",
+    "cap",
+    "mortarboard",
+    "degree",
+    "university",
+    "3d",
+    "black",
+    "student",
+    "learn"
+   ],
+   "colors": [
+    "#303048",
+    "#181830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-math-abacus-3d-brown",
+   "type": "sticker",
+   "name": "Math Abacus 3D Brown",
+   "file": "assets/graphics/stickers/sticker-math-abacus-3d-brown.webp",
+   "thumb": "assets/graphics/stickers/sticker-math-abacus-3d-brown.webp",
+   "group": "Education",
+   "tags": [
+    "abacus",
+    "math",
+    "count",
+    "calculate",
+    "school",
+    "3d",
+    "brown",
+    "arithmetic"
+   ],
+   "colors": [
+    "#F04830",
+    "#F09048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-open-book-3d-blue",
+   "type": "sticker",
+   "name": "Open Book 3D Blue",
+   "file": "assets/graphics/stickers/sticker-open-book-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-open-book-3d-blue.webp",
+   "group": "Education",
+   "tags": [
+    "book",
+    "openbook",
+    "read",
+    "study",
+    "literature",
+    "3d",
+    "blue",
+    "learn"
+   ],
+   "colors": [
+    "#F0D8F0",
+    "#3090D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-school-backpack-3d-red",
+   "type": "sticker",
+   "name": "School Backpack 3D Red",
+   "file": "assets/graphics/stickers/sticker-school-backpack-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-school-backpack-3d-red.webp",
+   "group": "Education",
+   "tags": [
+    "backpack",
+    "bag",
+    "school",
+    "student",
+    "travel",
+    "3d",
+    "red",
+    "education"
+   ],
+   "colors": [
+    "#F04890",
+    "#D81878"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-stacked-books-3d-multicolor",
+   "type": "sticker",
+   "name": "Stacked Books 3D Multicolor",
+   "file": "assets/graphics/stickers/sticker-stacked-books-3d-multicolor.webp",
+   "thumb": "assets/graphics/stickers/sticker-stacked-books-3d-multicolor.webp",
+   "group": "Education",
+   "tags": [
+    "books",
+    "study",
+    "reading",
+    "library",
+    "school",
+    "3d",
+    "multicolor",
+    "knowledge",
+    "learn"
+   ],
+   "colors": [
+    "#78C078",
+    "#48A8D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-credit-card-3d-blue",
+   "type": "sticker",
+   "name": "Credit Card 3D Blue",
+   "file": "assets/graphics/stickers/sticker-credit-card-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-credit-card-3d-blue.webp",
+   "group": "Finance",
+   "tags": [
+    "card",
+    "creditcard",
+    "payment",
+    "bank",
+    "checkout",
+    "3d",
+    "blue",
+    "debit",
+    "finance"
+   ],
+   "colors": [
+    "#30A8D8",
+    "#48D8F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-currency-exchange-3d-blue",
+   "type": "sticker",
+   "name": "Currency Exchange 3D Blue",
+   "file": "assets/graphics/stickers/sticker-currency-exchange-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-currency-exchange-3d-blue.webp",
+   "group": "Finance",
+   "tags": [
+    "currency",
+    "exchange",
+    "transfer",
+    "forex",
+    "swap",
+    "3d",
+    "blue",
+    "finance"
+   ],
+   "colors": [
+    "#48C0F0",
+    "#483060"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-dollar-banknote-3d-green",
+   "type": "sticker",
+   "name": "Dollar Banknote 3D Green",
+   "file": "assets/graphics/stickers/sticker-dollar-banknote-3d-green.webp",
+   "thumb": "assets/graphics/stickers/sticker-dollar-banknote-3d-green.webp",
+   "group": "Finance",
+   "tags": [
+    "dollar",
+    "banknote",
+    "cash",
+    "currency",
+    "paper",
+    "3d",
+    "green",
+    "money",
+    "bill"
+   ],
+   "colors": [
+    "#18C060",
+    "#189048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-gold-coin-3d-yellow",
+   "type": "sticker",
+   "name": "Gold Coin 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-gold-coin-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-gold-coin-3d-yellow.webp",
+   "group": "Finance",
+   "tags": [
+    "coin",
+    "gold",
+    "currency",
+    "payment",
+    "crypto",
+    "3d",
+    "yellow",
+    "treasure",
+    "rich"
+   ],
+   "colors": [
+    "#F0C030",
+    "#D89030"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-money-bag-3d-yellow",
+   "type": "sticker",
+   "name": "Money Bag 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-money-bag-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-money-bag-3d-yellow.webp",
+   "group": "Finance",
+   "tags": [
+    "money",
+    "moneybag",
+    "wealth",
+    "cash",
+    "dollar",
+    "3d",
+    "yellow",
+    "banking",
+    "finance"
+   ],
+   "colors": [
+    "#D89030",
+    "#F0A848"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-basketball-ball-3d-orange",
+   "type": "sticker",
+   "name": "Basketball Ball 3D Orange",
+   "file": "assets/graphics/stickers/sticker-basketball-ball-3d-orange.webp",
+   "thumb": "assets/graphics/stickers/sticker-basketball-ball-3d-orange.webp",
+   "group": "Fitness",
+   "tags": [
+    "basketball",
+    "ball",
+    "court",
+    "sport",
+    "hoop",
+    "3d",
+    "orange",
+    "game",
+    "dunk"
+   ],
+   "colors": [
+    "#F07830",
+    "#483030"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-boxing-glove-3d-red",
+   "type": "sticker",
+   "name": "Boxing Glove 3D Red",
+   "file": "assets/graphics/stickers/sticker-boxing-glove-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-boxing-glove-3d-red.webp",
+   "group": "Fitness",
+   "tags": [
+    "boxing",
+    "glove",
+    "fight",
+    "workout",
+    "punch",
+    "3d",
+    "red",
+    "gym",
+    "combat"
+   ],
+   "colors": [
+    "#F04878",
+    "#C01848"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-bullseye-target-3d-red",
+   "type": "sticker",
+   "name": "Bullseye Target 3D Red",
+   "file": "assets/graphics/stickers/sticker-bullseye-target-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-bullseye-target-3d-red.webp",
+   "group": "Fitness",
+   "tags": [
+    "bullseye",
+    "target",
+    "aim",
+    "goal",
+    "focus",
+    "3d",
+    "red",
+    "accuracy",
+    "hit"
+   ],
+   "colors": [
+    "#D83060",
+    "#1878D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-running-shoe-3d-blue",
+   "type": "sticker",
+   "name": "Running Shoe 3D Blue",
+   "file": "assets/graphics/stickers/sticker-running-shoe-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-running-shoe-3d-blue.webp",
+   "group": "Fitness",
+   "tags": [
+    "shoe",
+    "sneaker",
+    "running",
+    "jogging",
+    "marathon",
+    "3d",
+    "blue",
+    "fitness",
+    "sport"
+   ],
+   "colors": [
+    "#A890C0",
+    "#D8C0F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-soccer-ball-3d-white",
+   "type": "sticker",
+   "name": "Soccer Ball 3D White",
+   "file": "assets/graphics/stickers/sticker-soccer-ball-3d-white.webp",
+   "thumb": "assets/graphics/stickers/sticker-soccer-ball-3d-white.webp",
+   "group": "Fitness",
+   "tags": [
+    "soccer",
+    "football",
+    "ball",
+    "sport",
+    "game",
+    "3d",
+    "white",
+    "match",
+    "play"
+   ],
+   "colors": [
+    "#1878F0",
+    "#0048F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-tennis-ball-3d-yellow",
+   "type": "sticker",
+   "name": "Tennis Ball 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-tennis-ball-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-tennis-ball-3d-yellow.webp",
+   "group": "Fitness",
+   "tags": [
+    "tennis",
+    "ball",
+    "racket",
+    "match",
+    "court",
+    "3d",
+    "yellow",
+    "sport"
+   ],
+   "colors": [
+    "#D83078",
+    "#483060"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-birthday-cake-3d-pink",
+   "type": "sticker",
+   "name": "Birthday Cake 3D Pink",
+   "file": "assets/graphics/stickers/sticker-birthday-cake-3d-pink.webp",
+   "thumb": "assets/graphics/stickers/sticker-birthday-cake-3d-pink.webp",
+   "group": "Food",
+   "tags": [
+    "cake",
+    "birthday",
+    "candles",
+    "celebrate",
+    "party",
+    "3d",
+    "pink",
+    "dessert",
+    "sweet"
+   ],
+   "colors": [
+    "#F0A878",
+    "#F0D8C0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-burger-sandwich-3d-brown",
+   "type": "sticker",
+   "name": "Burger Sandwich 3D Brown",
+   "file": "assets/graphics/stickers/sticker-burger-sandwich-3d-brown.webp",
+   "thumb": "assets/graphics/stickers/sticker-burger-sandwich-3d-brown.webp",
+   "group": "Food",
+   "tags": [
+    "burger",
+    "hamburger",
+    "fastfood",
+    "beef",
+    "snack",
+    "3d",
+    "brown",
+    "lunch",
+    "meal"
+   ],
+   "colors": [
+    "#D89060",
+    "#F0C090"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-cocktail-glass-3d-orange",
+   "type": "sticker",
+   "name": "Cocktail Glass 3D Orange",
+   "file": "assets/graphics/stickers/sticker-cocktail-glass-3d-orange.webp",
+   "thumb": "assets/graphics/stickers/sticker-cocktail-glass-3d-orange.webp",
+   "group": "Food",
+   "tags": [
+    "cocktail",
+    "drink",
+    "tropical",
+    "party",
+    "beverage",
+    "3d",
+    "orange",
+    "summer"
+   ],
+   "colors": [
+    "#A8D8F0",
+    "#F09030"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-crispy-taco-3d-yellow",
+   "type": "sticker",
+   "name": "Crispy Taco 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-crispy-taco-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-crispy-taco-3d-yellow.webp",
+   "group": "Food",
+   "tags": [
+    "taco",
+    "mexican",
+    "tortilla",
+    "tasty",
+    "dinner",
+    "3d",
+    "yellow",
+    "crispy"
+   ],
+   "colors": [
+    "#D8A848",
+    "#F0D848"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-fresh-avocado-3d-green",
+   "type": "sticker",
+   "name": "Fresh Avocado 3D Green",
+   "file": "assets/graphics/stickers/sticker-fresh-avocado-3d-green.webp",
+   "thumb": "assets/graphics/stickers/sticker-fresh-avocado-3d-green.webp",
+   "group": "Food",
+   "tags": [
+    "avocado",
+    "fruit",
+    "green",
+    "healthy",
+    "keto",
+    "3d",
+    "green",
+    "fresh",
+    "nutrition"
+   ],
+   "colors": [
+    "#307860",
+    "#C0D848"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-glazed-doughnut-3d-pink",
+   "type": "sticker",
+   "name": "Glazed Doughnut 3D Pink",
+   "file": "assets/graphics/stickers/sticker-glazed-doughnut-3d-pink.webp",
+   "thumb": "assets/graphics/stickers/sticker-glazed-doughnut-3d-pink.webp",
+   "group": "Food",
+   "tags": [
+    "doughnut",
+    "donut",
+    "pastry",
+    "sweet",
+    "dessert",
+    "3d",
+    "pink",
+    "bakery",
+    "sugar"
+   ],
+   "colors": [
+    "#906048",
+    "#784830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-hot-coffee-3d-brown",
+   "type": "sticker",
+   "name": "Hot Coffee 3D Brown",
+   "file": "assets/graphics/stickers/sticker-hot-coffee-3d-brown.webp",
+   "thumb": "assets/graphics/stickers/sticker-hot-coffee-3d-brown.webp",
+   "group": "Food",
+   "tags": [
+    "coffee",
+    "tea",
+    "hot",
+    "drink",
+    "morning",
+    "3d",
+    "brown",
+    "cafe",
+    "cup"
+   ],
+   "colors": [
+    "#784848",
+    "#A890C0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-hot-dog-3d-red",
+   "type": "sticker",
+   "name": "Hot Dog 3D Red",
+   "file": "assets/graphics/stickers/sticker-hot-dog-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-hot-dog-3d-red.webp",
+   "group": "Food",
+   "tags": [
+    "hotdog",
+    "sausage",
+    "mustard",
+    "streetfood",
+    "fastfood",
+    "3d",
+    "red",
+    "snack"
+   ],
+   "colors": [
+    "#D89060",
+    "#D8C030"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-ice-cream-cone-3d-pink",
+   "type": "sticker",
+   "name": "Ice Cream Cone 3D Pink",
+   "file": "assets/graphics/stickers/sticker-ice-cream-cone-3d-pink.webp",
+   "thumb": "assets/graphics/stickers/sticker-ice-cream-cone-3d-pink.webp",
+   "group": "Food",
+   "tags": [
+    "icecream",
+    "dessert",
+    "sweet",
+    "cold",
+    "cone",
+    "3d",
+    "pink",
+    "treat",
+    "summer"
+   ],
+   "colors": [
+    "#D8C0A8",
+    "#6090F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-pizza-slice-3d-orange",
+   "type": "sticker",
+   "name": "Pizza Slice 3D Orange",
+   "file": "assets/graphics/stickers/sticker-pizza-slice-3d-orange.webp",
+   "thumb": "assets/graphics/stickers/sticker-pizza-slice-3d-orange.webp",
+   "group": "Food",
+   "tags": [
+    "pizza",
+    "slice",
+    "cheese",
+    "fastfood",
+    "dinner",
+    "3d",
+    "orange",
+    "snack",
+    "tasty"
+   ],
+   "colors": [
+    "#F0C048",
+    "#F0A878"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-red-apple-3d-red",
+   "type": "sticker",
+   "name": "Red Apple 3D Red",
+   "file": "assets/graphics/stickers/sticker-red-apple-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-red-apple-3d-red.webp",
+   "group": "Food",
+   "tags": [
+    "apple",
+    "fruit",
+    "healthy",
+    "fresh",
+    "nutrition",
+    "3d",
+    "red",
+    "diet",
+    "snack"
+   ],
+   "colors": [
+    "#F03048",
+    "#C01860"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-red-strawberry-3d-red",
+   "type": "sticker",
+   "name": "Red Strawberry 3D Red",
+   "file": "assets/graphics/stickers/sticker-red-strawberry-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-red-strawberry-3d-red.webp",
+   "group": "Food",
+   "tags": [
+    "strawberry",
+    "berry",
+    "fruit",
+    "sweet",
+    "fresh",
+    "3d",
+    "red",
+    "summer"
+   ],
+   "colors": [
+    "#D81860",
+    "#F03048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-ripe-banana-3d-yellow",
+   "type": "sticker",
+   "name": "Ripe Banana 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-ripe-banana-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-ripe-banana-3d-yellow.webp",
+   "group": "Food",
+   "tags": [
+    "banana",
+    "fruit",
+    "sweet",
+    "tropical",
+    "healthy",
+    "3d",
+    "yellow",
+    "potassium"
+   ],
+   "colors": [
+    "#F0A860",
+    "#F0C018"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-sweet-cupcake-3d-pink",
+   "type": "sticker",
+   "name": "Sweet Cupcake 3D Pink",
+   "file": "assets/graphics/stickers/sticker-sweet-cupcake-3d-pink.webp",
+   "thumb": "assets/graphics/stickers/sticker-sweet-cupcake-3d-pink.webp",
+   "group": "Food",
+   "tags": [
+    "cupcake",
+    "muffin",
+    "frosting",
+    "sweet",
+    "dessert",
+    "3d",
+    "pink",
+    "bakery"
+   ],
+   "colors": [
+    "#4890F0",
+    "#F060C0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-arcade-joystick-3d-red",
+   "type": "sticker",
+   "name": "Arcade Joystick 3D Red",
+   "file": "assets/graphics/stickers/sticker-arcade-joystick-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-arcade-joystick-3d-red.webp",
+   "group": "Games",
+   "tags": [
+    "joystick",
+    "arcade",
+    "retro",
+    "gamer",
+    "control",
+    "3d",
+    "red",
+    "fun",
+    "gaming"
+   ],
+   "colors": [
+    "#483060",
+    "#301830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-game-controller-3d-black",
+   "type": "sticker",
+   "name": "Game Controller 3D Black",
+   "file": "assets/graphics/stickers/sticker-game-controller-3d-black.webp",
+   "thumb": "assets/graphics/stickers/sticker-game-controller-3d-black.webp",
+   "group": "Games",
+   "tags": [
+    "gamepad",
+    "controller",
+    "gaming",
+    "playstation",
+    "xbox",
+    "3d",
+    "black",
+    "arcade",
+    "play"
+   ],
+   "colors": [
+    "#483078",
+    "#604890"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-game-dice-3d-white",
+   "type": "sticker",
+   "name": "Game Dice 3D White",
+   "file": "assets/graphics/stickers/sticker-game-dice-3d-white.webp",
+   "thumb": "assets/graphics/stickers/sticker-game-dice-3d-white.webp",
+   "group": "Games",
+   "tags": [
+    "dice",
+    "die",
+    "boardgame",
+    "luck",
+    "random",
+    "3d",
+    "white",
+    "casino",
+    "roll"
+   ],
+   "colors": [
+    "#D8D8D8",
+    "#A890A8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-magic-wand-3d-purple",
+   "type": "sticker",
+   "name": "Magic Wand 3D Purple",
+   "file": "assets/graphics/stickers/sticker-magic-wand-3d-purple.webp",
+   "thumb": "assets/graphics/stickers/sticker-magic-wand-3d-purple.webp",
+   "group": "Games",
+   "tags": [
+    "wand",
+    "magic",
+    "sparkle",
+    "wizard",
+    "spell",
+    "3d",
+    "purple",
+    "fantasy",
+    "enchant"
+   ],
+   "colors": [
+    "#481848",
+    "#F0C048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-party-popper-3d-yellow",
+   "type": "sticker",
+   "name": "Party Popper 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-party-popper-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-party-popper-3d-yellow.webp",
+   "group": "Games",
+   "tags": [
+    "party",
+    "confetti",
+    "celebrate",
+    "popper",
+    "event",
+    "3d",
+    "yellow",
+    "congrats",
+    "fun"
+   ],
+   "colors": [
+    "#F03090",
+    "#3090F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-bandage-plaster-3d-beige",
+   "type": "sticker",
+   "name": "Bandage Plaster 3D Beige",
+   "file": "assets/graphics/stickers/sticker-bandage-plaster-3d-beige.webp",
+   "thumb": "assets/graphics/stickers/sticker-bandage-plaster-3d-beige.webp",
+   "group": "Health",
+   "tags": [
+    "bandage",
+    "plaster",
+    "firstaid",
+    "heal",
+    "care",
+    "3d",
+    "beige",
+    "health",
+    "recovery"
+   ],
+   "colors": [
+    "#48C0F0",
+    "#3090D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-heart-ribbon-3d-pink",
+   "type": "sticker",
+   "name": "Heart Ribbon 3D Pink",
+   "file": "assets/graphics/stickers/sticker-heart-ribbon-3d-pink.webp",
+   "thumb": "assets/graphics/stickers/sticker-heart-ribbon-3d-pink.webp",
+   "group": "Health",
+   "tags": [
+    "heart",
+    "ribbon",
+    "care",
+    "awareness",
+    "charity",
+    "3d",
+    "pink",
+    "love",
+    "health"
+   ],
+   "colors": [
+    "#F0D830",
+    "#F01848"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-medical-syringe-3d-gray",
+   "type": "sticker",
+   "name": "Medical Syringe 3D Gray",
+   "file": "assets/graphics/stickers/sticker-medical-syringe-3d-gray.webp",
+   "thumb": "assets/graphics/stickers/sticker-medical-syringe-3d-gray.webp",
+   "group": "Health",
+   "tags": [
+    "syringe",
+    "injection",
+    "vaccine",
+    "medical",
+    "hospital",
+    "3d",
+    "gray",
+    "doctor"
+   ],
+   "colors": [
+    "#C0C0F0",
+    "#3078D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-medicine-pill-3d-blue",
+   "type": "sticker",
+   "name": "Medicine Pill 3D Blue",
+   "file": "assets/graphics/stickers/sticker-medicine-pill-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-medicine-pill-3d-blue.webp",
+   "group": "Health",
+   "tags": [
+    "pill",
+    "medicine",
+    "health",
+    "pharmacy",
+    "medical",
+    "3d",
+    "blue",
+    "treatment",
+    "cure"
+   ],
+   "colors": [
+    "#F01878",
+    "#F0A860"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-musical-notes-3d-blue",
+   "type": "sticker",
+   "name": "Musical Notes 3D Blue",
+   "file": "assets/graphics/stickers/sticker-musical-notes-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-musical-notes-3d-blue.webp",
+   "group": "Music",
+   "tags": [
+    "music",
+    "notes",
+    "tune",
+    "melody",
+    "song",
+    "3d",
+    "blue",
+    "audio",
+    "sound"
+   ],
+   "colors": [
+    "#303048",
+    "#181830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-notification-bell-3d-yellow",
+   "type": "sticker",
+   "name": "Notification Bell 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-notification-bell-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-notification-bell-3d-yellow.webp",
+   "group": "Music",
+   "tags": [
+    "bell",
+    "notification",
+    "ring",
+    "alert",
+    "chime",
+    "3d",
+    "yellow",
+    "alarm",
+    "sound"
+   ],
+   "colors": [
+    "#F0D860",
+    "#F09030"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-blooming-sunflower-3d-yellow",
+   "type": "sticker",
+   "name": "Blooming Sunflower 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-blooming-sunflower-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-blooming-sunflower-3d-yellow.webp",
+   "group": "Nature",
+   "tags": [
+    "sunflower",
+    "flower",
+    "blossom",
+    "summer",
+    "bloom",
+    "3d",
+    "yellow",
+    "floral",
+    "plant"
+   ],
+   "colors": [
+    "#F0A848",
+    "#F0D830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-clover-leaf-3d-green",
+   "type": "sticker",
+   "name": "Clover Leaf 3D Green",
+   "file": "assets/graphics/stickers/sticker-clover-leaf-3d-green.webp",
+   "thumb": "assets/graphics/stickers/sticker-clover-leaf-3d-green.webp",
+   "group": "Nature",
+   "tags": [
+    "clover",
+    "leaf",
+    "lucky",
+    "luck",
+    "plant",
+    "3d",
+    "green",
+    "irish",
+    "fortune"
+   ],
+   "colors": [
+    "#30A878",
+    "#60D890"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-evergreen-tree-3d-green",
+   "type": "sticker",
+   "name": "Evergreen Tree 3D Green",
+   "file": "assets/graphics/stickers/sticker-evergreen-tree-3d-green.webp",
+   "thumb": "assets/graphics/stickers/sticker-evergreen-tree-3d-green.webp",
+   "group": "Nature",
+   "tags": [
+    "tree",
+    "evergreen",
+    "pine",
+    "forest",
+    "nature",
+    "3d",
+    "green",
+    "woodland",
+    "outdoor"
+   ],
+   "colors": [
+    "#489048",
+    "#90C060"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-ocean-wave-3d-blue",
+   "type": "sticker",
+   "name": "Ocean Wave 3D Blue",
+   "file": "assets/graphics/stickers/sticker-ocean-wave-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-ocean-wave-3d-blue.webp",
+   "group": "Nature",
+   "tags": [
+    "wave",
+    "water",
+    "ocean",
+    "sea",
+    "surf",
+    "3d",
+    "blue",
+    "splash",
+    "tsunami"
+   ],
+   "colors": [
+    "#3078D8",
+    "#48A8F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-sparkle-star-3d-yellow",
+   "type": "sticker",
+   "name": "Sparkle Star 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-sparkle-star-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-sparkle-star-3d-yellow.webp",
+   "group": "Shapes",
+   "tags": [
+    "star",
+    "favorite",
+    "rank",
+    "rating",
+    "top",
+    "3d",
+    "yellow",
+    "gold",
+    "shine"
+   ],
+   "colors": [
+    "#D8A818",
+    "#F0D830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-cinema-ticket-3d-yellow",
+   "type": "sticker",
+   "name": "Cinema Ticket 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-cinema-ticket-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-cinema-ticket-3d-yellow.webp",
+   "group": "Shopping",
+   "tags": [
+    "ticket",
+    "cinema",
+    "movie",
+    "pass",
+    "admission",
+    "3d",
+    "yellow",
+    "show",
+    "event"
+   ],
+   "colors": [
+    "#C03060",
+    "#F03078"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-shopping-bags-3d-orange",
+   "type": "sticker",
+   "name": "Shopping Bags 3D Orange",
+   "file": "assets/graphics/stickers/sticker-shopping-bags-3d-orange.webp",
+   "thumb": "assets/graphics/stickers/sticker-shopping-bags-3d-orange.webp",
+   "group": "Shopping",
+   "tags": [
+    "bags",
+    "shopping",
+    "retail",
+    "fashion",
+    "purchase",
+    "3d",
+    "orange",
+    "market",
+    "sale"
+   ],
+   "colors": [
+    "#48A8F0",
+    "#F0A830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-shopping-cart-3d-blue",
+   "type": "sticker",
+   "name": "Shopping Cart 3D Blue",
+   "file": "assets/graphics/stickers/sticker-shopping-cart-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-shopping-cart-3d-blue.webp",
+   "group": "Shopping",
+   "tags": [
+    "cart",
+    "shopping",
+    "ecommerce",
+    "store",
+    "buy",
+    "3d",
+    "blue",
+    "order",
+    "retail"
+   ],
+   "colors": [
+    "#A8A8A8",
+    "#909090"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-wrapped-gift-3d-red",
+   "type": "sticker",
+   "name": "Wrapped Gift 3D Red",
+   "file": "assets/graphics/stickers/sticker-wrapped-gift-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-wrapped-gift-3d-red.webp",
+   "group": "Shopping",
+   "tags": [
+    "gift",
+    "present",
+    "box",
+    "holiday",
+    "birthday",
+    "3d",
+    "red",
+    "celebrate",
+    "surprise"
+   ],
+   "colors": [
+    "#F0C018",
+    "#F09030"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-clapping-hands-3d-yellow",
+   "type": "sticker",
+   "name": "Clapping Hands 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-clapping-hands-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-clapping-hands-3d-yellow.webp",
+   "group": "Social",
+   "tags": [
+    "clap",
+    "applause",
+    "praise",
+    "congrats",
+    "cheer",
+    "3d",
+    "yellow",
+    "bravo",
+    "social"
+   ],
+   "colors": [
+    "#F0D830",
+    "#D86018"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-email-envelope-3d-yellow",
+   "type": "sticker",
+   "name": "Email Envelope 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-email-envelope-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-email-envelope-3d-yellow.webp",
+   "group": "Social",
+   "tags": [
+    "email",
+    "envelope",
+    "mail",
+    "message",
+    "inbox",
+    "3d",
+    "yellow",
+    "letter",
+    "contact"
+   ],
+   "colors": [
+    "#D8C0D8",
+    "#F0D8F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-eyes-watching-3d-black",
+   "type": "sticker",
+   "name": "Eyes Watching 3D Black",
+   "file": "assets/graphics/stickers/sticker-eyes-watching-3d-black.webp",
+   "thumb": "assets/graphics/stickers/sticker-eyes-watching-3d-black.webp",
+   "group": "Social",
+   "tags": [
+    "eyes",
+    "look",
+    "watch",
+    "see",
+    "vision",
+    "3d",
+    "black",
+    "view",
+    "curious"
+   ],
+   "colors": [
+    "#C0A8D8",
+    "#D8D8D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-fire-flame-3d-orange",
+   "type": "sticker",
+   "name": "Fire Flame 3D Orange",
+   "file": "assets/graphics/stickers/sticker-fire-flame-3d-orange.webp",
+   "thumb": "assets/graphics/stickers/sticker-fire-flame-3d-orange.webp",
+   "group": "Social",
+   "tags": [
+    "fire",
+    "flame",
+    "hot",
+    "trending",
+    "burn",
+    "3d",
+    "orange",
+    "popular",
+    "energy"
+   ],
+   "colors": [
+    "#F09030",
+    "#D86030"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-heart-love-3d-red",
+   "type": "sticker",
+   "name": "Heart Love 3D Red",
+   "file": "assets/graphics/stickers/sticker-heart-love-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-heart-love-3d-red.webp",
+   "group": "Social",
+   "tags": [
+    "heart",
+    "love",
+    "like",
+    "romance",
+    "favorite",
+    "3d",
+    "red",
+    "passion",
+    "feeling"
+   ],
+   "colors": [
+    "#F01878",
+    "#F04860"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-loud-megaphone-3d-blue",
+   "type": "sticker",
+   "name": "Loud Megaphone 3D Blue",
+   "file": "assets/graphics/stickers/sticker-loud-megaphone-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-loud-megaphone-3d-blue.webp",
+   "group": "Social",
+   "tags": [
+    "megaphone",
+    "announcement",
+    "speaker",
+    "loud",
+    "marketing",
+    "3d",
+    "blue",
+    "broadcast",
+    "promo"
+   ],
+   "colors": [
+    "#F09060",
+    "#D89030"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-magic-sparkles-3d-yellow",
+   "type": "sticker",
+   "name": "Magic Sparkles 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-magic-sparkles-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-magic-sparkles-3d-yellow.webp",
+   "group": "Social",
+   "tags": [
+    "sparkles",
+    "stars",
+    "glitter",
+    "clean",
+    "shine",
+    "3d",
+    "yellow",
+    "magic",
+    "fresh"
+   ],
+   "colors": [
+    "#F0A860",
+    "#D89048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-sparkling-heart-3d-pink",
+   "type": "sticker",
+   "name": "Sparkling Heart 3D Pink",
+   "file": "assets/graphics/stickers/sticker-sparkling-heart-3d-pink.webp",
+   "thumb": "assets/graphics/stickers/sticker-sparkling-heart-3d-pink.webp",
+   "group": "Social",
+   "tags": [
+    "heart",
+    "sparkle",
+    "love",
+    "cute",
+    "affection",
+    "3d",
+    "pink",
+    "glow",
+    "crush"
+   ],
+   "colors": [
+    "#F01848",
+    "#F04878"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-speech-balloon-3d-white",
+   "type": "sticker",
+   "name": "Speech Balloon 3D White",
+   "file": "assets/graphics/stickers/sticker-speech-balloon-3d-white.webp",
+   "thumb": "assets/graphics/stickers/sticker-speech-balloon-3d-white.webp",
+   "group": "Social",
+   "tags": [
+    "speech",
+    "balloon",
+    "chat",
+    "message",
+    "bubble",
+    "3d",
+    "white",
+    "talk",
+    "dialog"
+   ],
+   "colors": [
+    "#D8D8F0",
+    "#C0C0D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-thumbs-up-3d-yellow",
+   "type": "sticker",
+   "name": "Thumbs Up 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-thumbs-up-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-thumbs-up-3d-yellow.webp",
+   "group": "Social",
+   "tags": [
+    "thumbsup",
+    "like",
+    "approve",
+    "agree",
+    "positive",
+    "3d",
+    "yellow",
+    "good",
+    "yes"
+   ],
+   "colors": [
+    "#F0C030",
+    "#F09048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-glowing-star-3d-yellow",
+   "type": "sticker",
+   "name": "Glowing Star 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-glowing-star-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-glowing-star-3d-yellow.webp",
+   "group": "Space",
+   "tags": [
+    "star",
+    "sparkle",
+    "shine",
+    "glow",
+    "night",
+    "3d",
+    "yellow",
+    "bright",
+    "space"
+   ],
+   "colors": [
+    "#D8A818",
+    "#F0D830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-ringed-planet-3d-amber",
+   "type": "sticker",
+   "name": "Ringed Planet 3D Amber",
+   "file": "assets/graphics/stickers/sticker-ringed-planet-3d-amber.webp",
+   "thumb": "assets/graphics/stickers/sticker-ringed-planet-3d-amber.webp",
+   "group": "Space",
+   "tags": [
+    "planet",
+    "saturn",
+    "space",
+    "ring",
+    "universe",
+    "3d",
+    "amber",
+    "orbit",
+    "cosmos"
+   ],
+   "colors": [
+    "#F09048",
+    "#C04830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 264,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-rocket-3d-purple",
+   "type": "sticker",
+   "name": "Rocket 3D Purple",
+   "file": "assets/graphics/stickers/sticker-rocket-3d-purple.webp",
+   "thumb": "assets/graphics/stickers/sticker-rocket-3d-purple.webp",
+   "group": "Space",
+   "tags": [
+    "rocket",
+    "launch",
+    "space",
+    "startup",
+    "fast",
+    "3d",
+    "purple",
+    "speed",
+    "boost"
+   ],
+   "colors": [
+    "#F03078",
+    "#D8C0D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-satellite-3d-blue",
+   "type": "sticker",
+   "name": "Satellite 3D Blue",
+   "file": "assets/graphics/stickers/sticker-satellite-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-satellite-3d-blue.webp",
+   "group": "Space",
+   "tags": [
+    "satellite",
+    "space",
+    "orbit",
+    "signal",
+    "communication",
+    "3d",
+    "blue",
+    "network"
+   ],
+   "colors": [
+    "#303030",
+    "#A890A8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-sun-glow-3d-yellow",
+   "type": "sticker",
+   "name": "Sun Glow 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-sun-glow-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-sun-glow-3d-yellow.webp",
+   "group": "Space",
+   "tags": [
+    "sun",
+    "sunshine",
+    "warm",
+    "solar",
+    "summer",
+    "3d",
+    "yellow",
+    "light",
+    "day"
+   ],
+   "colors": [
+    "#F0C030",
+    "#D89018"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-telescope-3d-teal",
+   "type": "sticker",
+   "name": "Telescope 3D Teal",
+   "file": "assets/graphics/stickers/sticker-telescope-3d-teal.webp",
+   "thumb": "assets/graphics/stickers/sticker-telescope-3d-teal.webp",
+   "group": "Space",
+   "tags": [
+    "telescope",
+    "astronomy",
+    "space",
+    "stars",
+    "explore",
+    "3d",
+    "teal",
+    "vision",
+    "discovery"
+   ],
+   "colors": [
+    "#483090",
+    "#9078A8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-ufo-saucer-3d-silver",
+   "type": "sticker",
+   "name": "UFO Saucer 3D Silver",
+   "file": "assets/graphics/stickers/sticker-ufo-saucer-3d-silver.webp",
+   "thumb": "assets/graphics/stickers/sticker-ufo-saucer-3d-silver.webp",
+   "group": "Space",
+   "tags": [
+    "ufo",
+    "saucer",
+    "alien",
+    "space",
+    "galaxy",
+    "3d",
+    "silver",
+    "fantasy"
+   ],
+   "colors": [
+    "#F0D830",
+    "#787878"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-check-button-3d-green",
+   "type": "sticker",
+   "name": "Check Button 3D Green",
+   "file": "assets/graphics/stickers/sticker-check-button-3d-green.webp",
+   "thumb": "assets/graphics/stickers/sticker-check-button-3d-green.webp",
+   "group": "Symbols",
+   "tags": [
+    "check",
+    "checkmark",
+    "success",
+    "approved",
+    "done",
+    "3d",
+    "green",
+    "yes",
+    "verified"
+   ],
+   "colors": [
+    "#48C078",
+    "#60D890"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-cross-mark-3d-red",
+   "type": "sticker",
+   "name": "Cross Mark 3D Red",
+   "file": "assets/graphics/stickers/sticker-cross-mark-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-cross-mark-3d-red.webp",
+   "group": "Symbols",
+   "tags": [
+    "cross",
+    "cancel",
+    "wrong",
+    "delete",
+    "error",
+    "3d",
+    "red",
+    "reject",
+    "no"
+   ],
+   "colors": [
+    "#F03048",
+    "#D83078"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-crystal-ball-3d-purple",
+   "type": "sticker",
+   "name": "Crystal Ball 3D Purple",
+   "file": "assets/graphics/stickers/sticker-crystal-ball-3d-purple.webp",
+   "thumb": "assets/graphics/stickers/sticker-crystal-ball-3d-purple.webp",
+   "group": "Symbols",
+   "tags": [
+    "crystal",
+    "ball",
+    "magic",
+    "fortune",
+    "future",
+    "3d",
+    "purple",
+    "mystery",
+    "oracle"
+   ],
+   "colors": [
+    "#483060",
+    "#303030"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-golden-key-3d-yellow",
+   "type": "sticker",
+   "name": "Golden Key 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-golden-key-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-golden-key-3d-yellow.webp",
+   "group": "Symbols",
+   "tags": [
+    "key",
+    "gold",
+    "unlock",
+    "access",
+    "password",
+    "3d",
+    "yellow",
+    "security",
+    "solution"
+   ],
+   "colors": [
+    "#F0C030",
+    "#F09048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-heart-suit-3d-red",
+   "type": "sticker",
+   "name": "Heart Suit 3D Red",
+   "file": "assets/graphics/stickers/sticker-heart-suit-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-heart-suit-3d-red.webp",
+   "group": "Symbols",
+   "tags": [
+    "heart",
+    "card",
+    "poker",
+    "love",
+    "symbol",
+    "3d",
+    "red",
+    "romance",
+    "game"
+   ],
+   "colors": [
+    "#F03060",
+    "#D81878"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-hourglass-timer-3d-brown",
+   "type": "sticker",
+   "name": "Hourglass Timer 3D Brown",
+   "file": "assets/graphics/stickers/sticker-hourglass-timer-3d-brown.webp",
+   "thumb": "assets/graphics/stickers/sticker-hourglass-timer-3d-brown.webp",
+   "group": "Symbols",
+   "tags": [
+    "hourglass",
+    "time",
+    "clock",
+    "timer",
+    "sand",
+    "3d",
+    "brown",
+    "wait",
+    "deadline"
+   ],
+   "colors": [
+    "#90C0F0",
+    "#F0C078"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-lock-closed-3d-yellow",
+   "type": "sticker",
+   "name": "Lock Closed 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-lock-closed-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-lock-closed-3d-yellow.webp",
+   "group": "Symbols",
+   "tags": [
+    "lock",
+    "locked",
+    "secure",
+    "private",
+    "safety",
+    "3d",
+    "yellow",
+    "padlock",
+    "privacy"
+   ],
+   "colors": [
+    "#F0A848",
+    "#F06048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-lock-open-3d-yellow",
+   "type": "sticker",
+   "name": "Lock Open 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-lock-open-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-lock-open-3d-yellow.webp",
+   "group": "Symbols",
+   "tags": [
+    "lock",
+    "unlocked",
+    "open",
+    "access",
+    "free",
+    "3d",
+    "yellow",
+    "security"
+   ],
+   "colors": [
+    "#F0A848",
+    "#F06048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-security-shield-3d-blue",
+   "type": "sticker",
+   "name": "Security Shield 3D Blue",
+   "file": "assets/graphics/stickers/sticker-security-shield-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-security-shield-3d-blue.webp",
+   "group": "Symbols",
+   "tags": [
+    "shield",
+    "security",
+    "protect",
+    "defense",
+    "safety",
+    "3d",
+    "blue",
+    "guard",
+    "safe"
+   ],
+   "colors": [
+    "#3078D8",
+    "#48C0F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-vibrant-rainbow-3d-multicolor",
+   "type": "sticker",
+   "name": "Vibrant Rainbow 3D Multicolor",
+   "file": "assets/graphics/stickers/sticker-vibrant-rainbow-3d-multicolor.webp",
+   "thumb": "assets/graphics/stickers/sticker-vibrant-rainbow-3d-multicolor.webp",
+   "group": "Symbols",
+   "tags": [
+    "rainbow",
+    "weather",
+    "sky",
+    "colorful",
+    "hope",
+    "3d",
+    "multicolor",
+    "pride",
+    "nature"
+   ],
+   "colors": [
+    "#F09048",
+    "#4878F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-warning-sign-3d-yellow",
+   "type": "sticker",
+   "name": "Warning Sign 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-warning-sign-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-warning-sign-3d-yellow.webp",
+   "group": "Symbols",
+   "tags": [
+    "warning",
+    "caution",
+    "alert",
+    "danger",
+    "exclamation",
+    "3d",
+    "yellow",
+    "notice",
+    "safety"
+   ],
+   "colors": [
+    "#F0A848",
+    "#F06048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-battery-charge-3d-green",
+   "type": "sticker",
+   "name": "Battery Charge 3D Green",
+   "file": "assets/graphics/stickers/sticker-battery-charge-3d-green.webp",
+   "thumb": "assets/graphics/stickers/sticker-battery-charge-3d-green.webp",
+   "group": "Tech",
+   "tags": [
+    "battery",
+    "charge",
+    "power",
+    "energy",
+    "full",
+    "3d",
+    "green",
+    "electric"
+   ],
+   "colors": [
+    "#D8F078",
+    "#90D890"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-camera-lens-3d-black",
+   "type": "sticker",
+   "name": "Camera Lens 3D Black",
+   "file": "assets/graphics/stickers/sticker-camera-lens-3d-black.webp",
+   "thumb": "assets/graphics/stickers/sticker-camera-lens-3d-black.webp",
+   "group": "Tech",
+   "tags": [
+    "camera",
+    "photo",
+    "lens",
+    "capture",
+    "picture",
+    "3d",
+    "black",
+    "snapshot",
+    "photography"
+   ],
+   "colors": [
+    "#606060",
+    "#483048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-compass-navigate-3d-red",
+   "type": "sticker",
+   "name": "Compass Navigate 3D Red",
+   "file": "assets/graphics/stickers/sticker-compass-navigate-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-compass-navigate-3d-red.webp",
+   "group": "Tech",
+   "tags": [
+    "compass",
+    "navigation",
+    "direction",
+    "explore",
+    "guide",
+    "3d",
+    "red",
+    "map",
+    "gps"
+   ],
+   "colors": [
+    "#D89030",
+    "#D8C0D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-desktop-monitor-3d-silver",
+   "type": "sticker",
+   "name": "Desktop Monitor 3D Silver",
+   "file": "assets/graphics/stickers/sticker-desktop-monitor-3d-silver.webp",
+   "thumb": "assets/graphics/stickers/sticker-desktop-monitor-3d-silver.webp",
+   "group": "Tech",
+   "tags": [
+    "desktop",
+    "computer",
+    "monitor",
+    "pc",
+    "workstation",
+    "3d",
+    "silver",
+    "display"
+   ],
+   "colors": [
+    "#30A8F0",
+    "#60C0F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-electric-plug-3d-blue",
+   "type": "sticker",
+   "name": "Electric Plug 3D Blue",
+   "file": "assets/graphics/stickers/sticker-electric-plug-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-electric-plug-3d-blue.webp",
+   "group": "Tech",
+   "tags": [
+    "plug",
+    "electric",
+    "power",
+    "socket",
+    "cord",
+    "3d",
+    "blue",
+    "connection"
+   ],
+   "colors": [
+    "#303030",
+    "#484848"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-glowing-light-3d-yellow",
+   "type": "sticker",
+   "name": "Glowing Light 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-glowing-light-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-glowing-light-3d-yellow.webp",
+   "group": "Tech",
+   "tags": [
+    "bulb",
+    "idea",
+    "electric",
+    "innovation",
+    "bright",
+    "3d",
+    "yellow",
+    "smart",
+    "energy"
+   ],
+   "colors": [
+    "#F0C048",
+    "#F0A818"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-high-voltage-3d-yellow",
+   "type": "sticker",
+   "name": "High Voltage 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-high-voltage-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-high-voltage-3d-yellow.webp",
+   "group": "Tech",
+   "tags": [
+    "voltage",
+    "lightning",
+    "bolt",
+    "electric",
+    "power",
+    "3d",
+    "yellow",
+    "flash",
+    "energy"
+   ],
+   "colors": [
+    "#F07848",
+    "#F0A830"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-laptop-computer-3d-gray",
+   "type": "sticker",
+   "name": "Laptop Computer 3D Gray",
+   "file": "assets/graphics/stickers/sticker-laptop-computer-3d-gray.webp",
+   "thumb": "assets/graphics/stickers/sticker-laptop-computer-3d-gray.webp",
+   "group": "Tech",
+   "tags": [
+    "laptop",
+    "computer",
+    "notebook",
+    "coding",
+    "software",
+    "3d",
+    "gray",
+    "work",
+    "tech"
+   ],
+   "colors": [
+    "#48D8F0",
+    "#30A8F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-light-bulb-3d-yellow",
+   "type": "sticker",
+   "name": "Light Bulb 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-light-bulb-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-light-bulb-3d-yellow.webp",
+   "group": "Tech",
+   "tags": [
+    "lightbulb",
+    "idea",
+    "creative",
+    "solution",
+    "smart",
+    "3d",
+    "yellow",
+    "glow",
+    "insight"
+   ],
+   "colors": [
+    "#F0C048",
+    "#F0A818"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-magnifying-glass-3d-cyan",
+   "type": "sticker",
+   "name": "Magnifying Glass 3D Cyan",
+   "file": "assets/graphics/stickers/sticker-magnifying-glass-3d-cyan.webp",
+   "thumb": "assets/graphics/stickers/sticker-magnifying-glass-3d-cyan.webp",
+   "group": "Tech",
+   "tags": [
+    "search",
+    "magnifier",
+    "find",
+    "inspect",
+    "zoom",
+    "3d",
+    "cyan",
+    "discover",
+    "lookup"
+   ],
+   "colors": [
+    "#60C0D8",
+    "#48A8F0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-mobile-phone-3d-blue",
+   "type": "sticker",
+   "name": "Mobile Phone 3D Blue",
+   "file": "assets/graphics/stickers/sticker-mobile-phone-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-mobile-phone-3d-blue.webp",
+   "group": "Tech",
+   "tags": [
+    "mobile",
+    "phone",
+    "smartphone",
+    "screen",
+    "device",
+    "3d",
+    "blue",
+    "call",
+    "app"
+   ],
+   "colors": [
+    "#483078",
+    "#6060A8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-television-screen-3d-blue",
+   "type": "sticker",
+   "name": "Television Screen 3D Blue",
+   "file": "assets/graphics/stickers/sticker-television-screen-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-television-screen-3d-blue.webp",
+   "group": "Tech",
+   "tags": [
+    "television",
+    "tv",
+    "screen",
+    "display",
+    "broadcast",
+    "3d",
+    "blue",
+    "media",
+    "video"
+   ],
+   "colors": [
+    "#48C0F0",
+    "#A8A8A8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-airplane-jet-3d-blue",
+   "type": "sticker",
+   "name": "Airplane Jet 3D Blue",
+   "file": "assets/graphics/stickers/sticker-airplane-jet-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-airplane-jet-3d-blue.webp",
+   "group": "Travel",
+   "tags": [
+    "airplane",
+    "flight",
+    "travel",
+    "vacation",
+    "trip",
+    "3d",
+    "blue",
+    "aviation",
+    "sky"
+   ],
+   "colors": [
+    "#3078D8",
+    "#C0A8D8"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-anchor-marine-3d-gray",
+   "type": "sticker",
+   "name": "Anchor Marine 3D Gray",
+   "file": "assets/graphics/stickers/sticker-anchor-marine-3d-gray.webp",
+   "thumb": "assets/graphics/stickers/sticker-anchor-marine-3d-gray.webp",
+   "group": "Travel",
+   "tags": [
+    "anchor",
+    "marine",
+    "navy",
+    "sea",
+    "harbor",
+    "3d",
+    "gray",
+    "ocean",
+    "nautical"
+   ],
+   "colors": [
+    "#48C0F0",
+    "#1878C0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-bicycle-bike-3d-blue",
+   "type": "sticker",
+   "name": "Bicycle Bike 3D Blue",
+   "file": "assets/graphics/stickers/sticker-bicycle-bike-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-bicycle-bike-3d-blue.webp",
+   "group": "Travel",
+   "tags": [
+    "bicycle",
+    "bike",
+    "cycling",
+    "ride",
+    "eco",
+    "3d",
+    "blue",
+    "travel",
+    "fitness"
+   ],
+   "colors": [
+    "#F0D8F0",
+    "#301860"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-car-automobile-3d-red",
+   "type": "sticker",
+   "name": "Car Automobile 3D Red",
+   "file": "assets/graphics/stickers/sticker-car-automobile-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-car-automobile-3d-red.webp",
+   "group": "Travel",
+   "tags": [
+    "car",
+    "automobile",
+    "vehicle",
+    "drive",
+    "road",
+    "3d",
+    "red",
+    "traffic",
+    "trip"
+   ],
+   "colors": [
+    "#D83048",
+    "#301848"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-delivery-truck-3d-blue",
+   "type": "sticker",
+   "name": "Delivery Truck 3D Blue",
+   "file": "assets/graphics/stickers/sticker-delivery-truck-3d-blue.webp",
+   "thumb": "assets/graphics/stickers/sticker-delivery-truck-3d-blue.webp",
+   "group": "Travel",
+   "tags": [
+    "truck",
+    "delivery",
+    "shipping",
+    "freight",
+    "transport",
+    "3d",
+    "blue",
+    "cargo"
+   ],
+   "colors": [
+    "#D8A830",
+    "#F06030"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-fuel-pump-3d-green",
+   "type": "sticker",
+   "name": "Fuel Pump 3D Green",
+   "file": "assets/graphics/stickers/sticker-fuel-pump-3d-green.webp",
+   "thumb": "assets/graphics/stickers/sticker-fuel-pump-3d-green.webp",
+   "group": "Travel",
+   "tags": [
+    "fuel",
+    "gas",
+    "petrol",
+    "station",
+    "energy",
+    "3d",
+    "green",
+    "refuel"
+   ],
+   "colors": [
+    "#D83048",
+    "#C03078"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-locomotive-train-3d-red",
+   "type": "sticker",
+   "name": "Locomotive Train 3D Red",
+   "file": "assets/graphics/stickers/sticker-locomotive-train-3d-red.webp",
+   "thumb": "assets/graphics/stickers/sticker-locomotive-train-3d-red.webp",
+   "group": "Travel",
+   "tags": [
+    "train",
+    "locomotive",
+    "railway",
+    "transit",
+    "journey",
+    "3d",
+    "red",
+    "track"
+   ],
+   "colors": [
+    "#D83048",
+    "#483048"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-luggage-suitcase-3d-yellow",
+   "type": "sticker",
+   "name": "Luggage Suitcase 3D Yellow",
+   "file": "assets/graphics/stickers/sticker-luggage-suitcase-3d-yellow.webp",
+   "thumb": "assets/graphics/stickers/sticker-luggage-suitcase-3d-yellow.webp",
+   "group": "Travel",
+   "tags": [
+    "luggage",
+    "suitcase",
+    "travel",
+    "baggage",
+    "holiday",
+    "3d",
+    "yellow",
+    "trip",
+    "packing"
+   ],
+   "colors": [
+    "#3090D8",
+    "#3060C0"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-motor-scooter-3d-teal",
+   "type": "sticker",
+   "name": "Motor Scooter 3D Teal",
+   "file": "assets/graphics/stickers/sticker-motor-scooter-3d-teal.webp",
+   "thumb": "assets/graphics/stickers/sticker-motor-scooter-3d-teal.webp",
+   "group": "Travel",
+   "tags": [
+    "scooter",
+    "moped",
+    "ride",
+    "transport",
+    "delivery",
+    "3d",
+    "teal",
+    "commute"
+   ],
+   "colors": [
+    "#F03060",
+    "#301860"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "sticker-sailboat-yacht-3d-white",
+   "type": "sticker",
+   "name": "Sailboat Yacht 3D White",
+   "file": "assets/graphics/stickers/sticker-sailboat-yacht-3d-white.webp",
+   "thumb": "assets/graphics/stickers/sticker-sailboat-yacht-3d-white.webp",
+   "group": "Travel",
+   "tags": [
+    "boat",
+    "sailboat",
+    "yacht",
+    "sea",
+    "ocean",
+    "3d",
+    "white",
+    "sailing",
+    "cruise"
+   ],
+   "colors": [
+    "#4890F0",
+    "#D84848"
+   ],
+   "style": "3d",
+   "width": 256,
+   "height": 256,
+   "source": "microsoft/fluentui-emoji",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-back-up-outline",
+   "type": "element",
+   "name": "Arrow Back Up Outline",
+   "file": "assets/graphics/elements/element-arrow-back-up-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-back-up-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "backup",
+    "undo",
+    "return",
+    "curve",
+    "direction",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-down-outline",
+   "type": "element",
+   "name": "Arrow Down Outline",
+   "file": "assets/graphics/elements/element-arrow-down-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-down-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "down",
+    "bottom",
+    "download",
+    "direction",
+    "pointer",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-fork-outline",
+   "type": "element",
+   "name": "Arrow Fork Outline",
+   "file": "assets/graphics/elements/element-arrow-fork-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-fork-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "fork",
+    "split",
+    "branch",
+    "path",
+    "decision",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-forward-up-outline",
+   "type": "element",
+   "name": "Arrow Forward Up Outline",
+   "file": "assets/graphics/elements/element-arrow-forward-up-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-forward-up-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "forward",
+    "redo",
+    "advance",
+    "curve",
+    "direction",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-left-outline",
+   "type": "element",
+   "name": "Arrow Left Outline",
+   "file": "assets/graphics/elements/element-arrow-left-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-left-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "left",
+    "back",
+    "previous",
+    "direction",
+    "pointer",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-loop-outline",
+   "type": "element",
+   "name": "Arrow Loop Outline",
+   "file": "assets/graphics/elements/element-arrow-loop-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-loop-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "loop",
+    "repeat",
+    "cycle",
+    "rotate",
+    "curve",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-narrow-left-outline",
+   "type": "element",
+   "name": "Arrow Narrow Left Outline",
+   "file": "assets/graphics/elements/element-arrow-narrow-left-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-narrow-left-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "narrow",
+    "left",
+    "slim",
+    "back",
+    "pointer",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-narrow-right-outline",
+   "type": "element",
+   "name": "Arrow Narrow Right Outline",
+   "file": "assets/graphics/elements/element-arrow-narrow-right-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-narrow-right-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "narrow",
+    "right",
+    "slim",
+    "forward",
+    "pointer",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-ramp-outline",
+   "type": "element",
+   "name": "Arrow Ramp Outline",
+   "file": "assets/graphics/elements/element-arrow-ramp-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-ramp-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "ramp",
+    "turn",
+    "highway",
+    "direction",
+    "path",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-right-outline",
+   "type": "element",
+   "name": "Arrow Right Outline",
+   "file": "assets/graphics/elements/element-arrow-right-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-right-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "right",
+    "next",
+    "forward",
+    "direction",
+    "pointer",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-up-outline",
+   "type": "element",
+   "name": "Arrow Up Outline",
+   "file": "assets/graphics/elements/element-arrow-up-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-up-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "up",
+    "top",
+    "upload",
+    "direction",
+    "pointer",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-arrow-wave-outline",
+   "type": "element",
+   "name": "Arrow Wave Outline",
+   "file": "assets/graphics/elements/element-arrow-wave-outline.svg",
+   "thumb": "assets/graphics/elements/element-arrow-wave-outline.svg",
+   "group": "Arrows",
+   "tags": [
+    "arrow",
+    "wave",
+    "trend",
+    "zigzag",
+    "growth",
+    "curve",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-award-ribbon-outline",
+   "type": "element",
+   "name": "Award Ribbon Outline",
+   "file": "assets/graphics/elements/element-award-ribbon-outline.svg",
+   "thumb": "assets/graphics/elements/element-award-ribbon-outline.svg",
+   "group": "Badges",
+   "tags": [
+    "award",
+    "ribbon",
+    "prize",
+    "winner",
+    "honor",
+    "first",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-badge-shield-outline",
+   "type": "element",
+   "name": "Badge Shield Outline",
+   "file": "assets/graphics/elements/element-badge-shield-outline.svg",
+   "thumb": "assets/graphics/elements/element-badge-shield-outline.svg",
+   "group": "Badges",
+   "tags": [
+    "badge",
+    "shield",
+    "protect",
+    "emblem",
+    "insignia",
+    "symbol",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-badge-verified-outline",
+   "type": "element",
+   "name": "Badge Verified Outline",
+   "file": "assets/graphics/elements/element-badge-verified-outline.svg",
+   "thumb": "assets/graphics/elements/element-badge-verified-outline.svg",
+   "group": "Badges",
+   "tags": [
+    "badge",
+    "verified",
+    "check",
+    "official",
+    "trust",
+    "certified",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-certificate-degree-outline",
+   "type": "element",
+   "name": "Certificate Degree Outline",
+   "file": "assets/graphics/elements/element-certificate-degree-outline.svg",
+   "thumb": "assets/graphics/elements/element-certificate-degree-outline.svg",
+   "group": "Badges",
+   "tags": [
+    "certificate",
+    "degree",
+    "diploma",
+    "qualification",
+    "education",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-crown-royal-outline",
+   "type": "element",
+   "name": "Crown Royal Outline",
+   "file": "assets/graphics/elements/element-crown-royal-outline.svg",
+   "thumb": "assets/graphics/elements/element-crown-royal-outline.svg",
+   "group": "Badges",
+   "tags": [
+    "crown",
+    "king",
+    "queen",
+    "royal",
+    "vip",
+    "premium",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-discount-badge-outline",
+   "type": "element",
+   "name": "Discount Badge Outline",
+   "file": "assets/graphics/elements/element-discount-badge-outline.svg",
+   "thumb": "assets/graphics/elements/element-discount-badge-outline.svg",
+   "group": "Badges",
+   "tags": [
+    "discount",
+    "sale",
+    "badge",
+    "offer",
+    "deal",
+    "promo",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-medal-sports-outline",
+   "type": "element",
+   "name": "Medal Sports Outline",
+   "file": "assets/graphics/elements/element-medal-sports-outline.svg",
+   "thumb": "assets/graphics/elements/element-medal-sports-outline.svg",
+   "group": "Badges",
+   "tags": [
+    "medal",
+    "champion",
+    "sports",
+    "gold",
+    "silver",
+    "achievement",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-trophy-winner-outline",
+   "type": "element",
+   "name": "Trophy Winner Outline",
+   "file": "assets/graphics/elements/element-trophy-winner-outline.svg",
+   "thumb": "assets/graphics/elements/element-trophy-winner-outline.svg",
+   "group": "Badges",
+   "tags": [
+    "trophy",
+    "winner",
+    "cup",
+    "victory",
+    "first",
+    "success",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-target-goal-illustration",
+   "type": "element",
+   "name": "Target Goal Illustration",
+   "file": "assets/graphics/elements/element-target-goal-illustration.svg",
+   "thumb": "assets/graphics/elements/element-target-goal-illustration.svg",
+   "group": "Business",
+   "tags": [
+    "target",
+    "goal",
+    "bullseye",
+    "aim",
+    "strategy",
+    "illustration",
+    "business"
+   ],
+   "colors": [
+    "#A6FDF3",
+    "#C61421"
+   ],
+   "style": "illustration",
+   "width": 512,
+   "height": 512,
+   "source": "lukaszadam",
+   "license": "CC0",
+   "credit": ""
+  },
+  {
+   "id": "element-espresso-coffee-illustration",
+   "type": "element",
+   "name": "Espresso Coffee Illustration",
+   "file": "assets/graphics/elements/element-espresso-coffee-illustration.svg",
+   "thumb": "assets/graphics/elements/element-espresso-coffee-illustration.svg",
+   "group": "Food",
+   "tags": [
+    "espresso",
+    "coffee",
+    "cup",
+    "caffeine",
+    "drink",
+    "illustration",
+    "morning"
+   ],
+   "colors": [
+    "#F4F4F4",
+    "#E0E0E0"
+   ],
+   "style": "illustration",
+   "width": 512,
+   "height": 1,
+   "source": "lukaszadam",
+   "license": "CC0",
+   "credit": ""
+  },
+  {
+   "id": "element-heart-plus-outline",
+   "type": "element",
+   "name": "Heart Plus Outline",
+   "file": "assets/graphics/elements/element-heart-plus-outline.svg",
+   "thumb": "assets/graphics/elements/element-heart-plus-outline.svg",
+   "group": "Health",
+   "tags": [
+    "heart",
+    "plus",
+    "health",
+    "medical",
+    "hospital",
+    "wellness",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-heart-pulse-outline",
+   "type": "element",
+   "name": "Heart Pulse Outline",
+   "file": "assets/graphics/elements/element-heart-pulse-outline.svg",
+   "thumb": "assets/graphics/elements/element-heart-pulse-outline.svg",
+   "group": "Health",
+   "tags": [
+    "heart",
+    "pulse",
+    "ecg",
+    "cardio",
+    "rate",
+    "fitness",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-check-double-outline",
+   "type": "element",
+   "name": "Check Double Outline",
+   "file": "assets/graphics/elements/element-check-double-outline.svg",
+   "thumb": "assets/graphics/elements/element-check-double-outline.svg",
+   "group": "Icons",
+   "tags": [
+    "check",
+    "double",
+    "read",
+    "seen",
+    "delivered",
+    "sent",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-check-simple-outline",
+   "type": "element",
+   "name": "Check Simple Outline",
+   "file": "assets/graphics/elements/element-check-simple-outline.svg",
+   "thumb": "assets/graphics/elements/element-check-simple-outline.svg",
+   "group": "Icons",
+   "tags": [
+    "check",
+    "checkmark",
+    "tick",
+    "done",
+    "confirm",
+    "yes",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-circle-check-outline",
+   "type": "element",
+   "name": "Circle Check Outline",
+   "file": "assets/graphics/elements/element-circle-check-outline.svg",
+   "thumb": "assets/graphics/elements/element-circle-check-outline.svg",
+   "group": "Icons",
+   "tags": [
+    "check",
+    "circle",
+    "success",
+    "approved",
+    "ok",
+    "complete",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-circle-x-outline",
+   "type": "element",
+   "name": "Circle X Outline",
+   "file": "assets/graphics/elements/element-circle-x-outline.svg",
+   "thumb": "assets/graphics/elements/element-circle-x-outline.svg",
+   "group": "Icons",
+   "tags": [
+    "circle",
+    "cross",
+    "cancel",
+    "close",
+    "reject",
+    "wrong",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-help-circle-outline",
+   "type": "element",
+   "name": "Help Circle Outline",
+   "file": "assets/graphics/elements/element-help-circle-outline.svg",
+   "thumb": "assets/graphics/elements/element-help-circle-outline.svg",
+   "group": "Icons",
+   "tags": [
+    "help",
+    "question",
+    "faq",
+    "support",
+    "info",
+    "ask",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-info-circle-outline",
+   "type": "element",
+   "name": "Info Circle Outline",
+   "file": "assets/graphics/elements/element-info-circle-outline.svg",
+   "thumb": "assets/graphics/elements/element-info-circle-outline.svg",
+   "group": "Icons",
+   "tags": [
+    "info",
+    "information",
+    "detail",
+    "notice",
+    "about",
+    "guide",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-shield-check-outline",
+   "type": "element",
+   "name": "Shield Check Outline",
+   "file": "assets/graphics/elements/element-shield-check-outline.svg",
+   "thumb": "assets/graphics/elements/element-shield-check-outline.svg",
+   "group": "Icons",
+   "tags": [
+    "shield",
+    "check",
+    "secure",
+    "safe",
+    "protected",
+    "verified",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-square-check-outline",
+   "type": "element",
+   "name": "Square Check Outline",
+   "file": "assets/graphics/elements/element-square-check-outline.svg",
+   "thumb": "assets/graphics/elements/element-square-check-outline.svg",
+   "group": "Icons",
+   "tags": [
+    "square",
+    "check",
+    "checkbox",
+    "done",
+    "todo",
+    "task",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-desert-cactus-illustration",
+   "type": "element",
+   "name": "Desert Cactus Illustration",
+   "file": "assets/graphics/elements/element-desert-cactus-illustration.svg",
+   "thumb": "assets/graphics/elements/element-desert-cactus-illustration.svg",
+   "group": "Nature",
+   "tags": [
+    "cactus",
+    "desert",
+    "plant",
+    "nature",
+    "succulent",
+    "illustration",
+    "green"
+   ],
+   "colors": [
+    "#D0D8DD",
+    "#353535"
+   ],
+   "style": "illustration",
+   "width": 512,
+   "height": 512,
+   "source": "lukaszadam",
+   "license": "CC0",
+   "credit": ""
+  },
+  {
+   "id": "element-moon-crescent-outline",
+   "type": "element",
+   "name": "Moon Crescent Outline",
+   "file": "assets/graphics/elements/element-moon-crescent-outline.svg",
+   "thumb": "assets/graphics/elements/element-moon-crescent-outline.svg",
+   "group": "Nature",
+   "tags": [
+    "moon",
+    "crescent",
+    "night",
+    "dark",
+    "sleep",
+    "lunar",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-sun-rays-outline",
+   "type": "element",
+   "name": "Sun Rays Outline",
+   "file": "assets/graphics/elements/element-sun-rays-outline.svg",
+   "thumb": "assets/graphics/elements/element-sun-rays-outline.svg",
+   "group": "Nature",
+   "tags": [
+    "sun",
+    "sunshine",
+    "warmth",
+    "light",
+    "summer",
+    "day",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-shape-circle-outline",
+   "type": "element",
+   "name": "Shape Circle Outline",
+   "file": "assets/graphics/elements/element-shape-circle-outline.svg",
+   "thumb": "assets/graphics/elements/element-shape-circle-outline.svg",
+   "group": "Shapes",
+   "tags": [
+    "circle",
+    "shape",
+    "round",
+    "ring",
+    "geometry",
+    "outline",
+    "simple"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-shape-diamond-outline",
+   "type": "element",
+   "name": "Shape Diamond Outline",
+   "file": "assets/graphics/elements/element-shape-diamond-outline.svg",
+   "thumb": "assets/graphics/elements/element-shape-diamond-outline.svg",
+   "group": "Shapes",
+   "tags": [
+    "diamond",
+    "shape",
+    "rhombus",
+    "gem",
+    "geometry",
+    "outline",
+    "simple"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-shape-hexagon-outline",
+   "type": "element",
+   "name": "Shape Hexagon Outline",
+   "file": "assets/graphics/elements/element-shape-hexagon-outline.svg",
+   "thumb": "assets/graphics/elements/element-shape-hexagon-outline.svg",
+   "group": "Shapes",
+   "tags": [
+    "hexagon",
+    "shape",
+    "six",
+    "honeycomb",
+    "geometry",
+    "outline",
+    "simple"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-shape-polygon-outline",
+   "type": "element",
+   "name": "Shape Polygon Outline",
+   "file": "assets/graphics/elements/element-shape-polygon-outline.svg",
+   "thumb": "assets/graphics/elements/element-shape-polygon-outline.svg",
+   "group": "Shapes",
+   "tags": [
+    "polygon",
+    "shape",
+    "points",
+    "geometry",
+    "mesh",
+    "outline",
+    "simple"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-shape-square-outline",
+   "type": "element",
+   "name": "Shape Square Outline",
+   "file": "assets/graphics/elements/element-shape-square-outline.svg",
+   "thumb": "assets/graphics/elements/element-shape-square-outline.svg",
+   "group": "Shapes",
+   "tags": [
+    "square",
+    "shape",
+    "box",
+    "rectangle",
+    "geometry",
+    "outline",
+    "simple"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-shape-triangle-outline",
+   "type": "element",
+   "name": "Shape Triangle Outline",
+   "file": "assets/graphics/elements/element-shape-triangle-outline.svg",
+   "thumb": "assets/graphics/elements/element-shape-triangle-outline.svg",
+   "group": "Shapes",
+   "tags": [
+    "triangle",
+    "shape",
+    "delta",
+    "geometry",
+    "polygon",
+    "outline",
+    "simple"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-sparkle-highlight-outline",
+   "type": "element",
+   "name": "Sparkle Highlight Outline",
+   "file": "assets/graphics/elements/element-sparkle-highlight-outline.svg",
+   "thumb": "assets/graphics/elements/element-sparkle-highlight-outline.svg",
+   "group": "Shapes",
+   "tags": [
+    "sparkle",
+    "highlight",
+    "twinkle",
+    "gleam",
+    "star",
+    "shine",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-sparkles-burst-outline",
+   "type": "element",
+   "name": "Sparkles Burst Outline",
+   "file": "assets/graphics/elements/element-sparkles-burst-outline.svg",
+   "thumb": "assets/graphics/elements/element-sparkles-burst-outline.svg",
+   "group": "Shapes",
+   "tags": [
+    "sparkles",
+    "burst",
+    "magic",
+    "clean",
+    "shine",
+    "glow",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-star-classic-outline",
+   "type": "element",
+   "name": "Star Classic Outline",
+   "file": "assets/graphics/elements/element-star-classic-outline.svg",
+   "thumb": "assets/graphics/elements/element-star-classic-outline.svg",
+   "group": "Shapes",
+   "tags": [
+    "star",
+    "rating",
+    "favorite",
+    "award",
+    "shape",
+    "classic",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-star-half-outline",
+   "type": "element",
+   "name": "Star Half Outline",
+   "file": "assets/graphics/elements/element-star-half-outline.svg",
+   "thumb": "assets/graphics/elements/element-star-half-outline.svg",
+   "group": "Shapes",
+   "tags": [
+    "star",
+    "half",
+    "rating",
+    "review",
+    "score",
+    "feedback",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-service-package-illustration",
+   "type": "element",
+   "name": "Service Package Illustration",
+   "file": "assets/graphics/elements/element-service-package-illustration.svg",
+   "thumb": "assets/graphics/elements/element-service-package-illustration.svg",
+   "group": "Shopping",
+   "tags": [
+    "package",
+    "service",
+    "delivery",
+    "shipping",
+    "ecommerce",
+    "illustration",
+    "box"
+   ],
+   "colors": [
+    "#FFCC6F",
+    "#EA3D90"
+   ],
+   "style": "illustration",
+   "width": 512,
+   "height": 512,
+   "source": "lukaszadam",
+   "license": "CC0",
+   "credit": ""
+  },
+  {
+   "id": "element-bell-notification-outline",
+   "type": "element",
+   "name": "Bell Notification Outline",
+   "file": "assets/graphics/elements/element-bell-notification-outline.svg",
+   "thumb": "assets/graphics/elements/element-bell-notification-outline.svg",
+   "group": "Social",
+   "tags": [
+    "bell",
+    "notification",
+    "alert",
+    "alarm",
+    "notice",
+    "ring",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-chat-bubble-dots-outline",
+   "type": "element",
+   "name": "Chat Bubble Dots Outline",
+   "file": "assets/graphics/elements/element-chat-bubble-dots-outline.svg",
+   "thumb": "assets/graphics/elements/element-chat-bubble-dots-outline.svg",
+   "group": "Social",
+   "tags": [
+    "chat",
+    "dots",
+    "typing",
+    "message",
+    "reply",
+    "talk",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-chat-bubble-heart-outline",
+   "type": "element",
+   "name": "Chat Bubble Heart Outline",
+   "file": "assets/graphics/elements/element-chat-bubble-heart-outline.svg",
+   "thumb": "assets/graphics/elements/element-chat-bubble-heart-outline.svg",
+   "group": "Social",
+   "tags": [
+    "chat",
+    "heart",
+    "love",
+    "feedback",
+    "praise",
+    "kind",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-chat-bubble-outline",
+   "type": "element",
+   "name": "Chat Bubble Outline",
+   "file": "assets/graphics/elements/element-chat-bubble-outline.svg",
+   "thumb": "assets/graphics/elements/element-chat-bubble-outline.svg",
+   "group": "Social",
+   "tags": [
+    "chat",
+    "bubble",
+    "message",
+    "talk",
+    "dialog",
+    "conversation",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-chat-bubbles-double-outline",
+   "type": "element",
+   "name": "Chat Bubbles Double Outline",
+   "file": "assets/graphics/elements/element-chat-bubbles-double-outline.svg",
+   "thumb": "assets/graphics/elements/element-chat-bubbles-double-outline.svg",
+   "group": "Social",
+   "tags": [
+    "messages",
+    "bubbles",
+    "double",
+    "discussion",
+    "forum",
+    "chat",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-heart-handshake-outline",
+   "type": "element",
+   "name": "Heart Handshake Outline",
+   "file": "assets/graphics/elements/element-heart-handshake-outline.svg",
+   "thumb": "assets/graphics/elements/element-heart-handshake-outline.svg",
+   "group": "Social",
+   "tags": [
+    "heart",
+    "handshake",
+    "care",
+    "charity",
+    "trust",
+    "partnership",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-message-circle-outline",
+   "type": "element",
+   "name": "Message Circle Outline",
+   "file": "assets/graphics/elements/element-message-circle-outline.svg",
+   "thumb": "assets/graphics/elements/element-message-circle-outline.svg",
+   "group": "Social",
+   "tags": [
+    "message",
+    "circle",
+    "chat",
+    "comment",
+    "communication",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-mood-happy-outline",
+   "type": "element",
+   "name": "Mood Happy Outline",
+   "file": "assets/graphics/elements/element-mood-happy-outline.svg",
+   "thumb": "assets/graphics/elements/element-mood-happy-outline.svg",
+   "group": "Social",
+   "tags": [
+    "happy",
+    "joy",
+    "cheerful",
+    "mood",
+    "face",
+    "glad",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-mood-smile-outline",
+   "type": "element",
+   "name": "Mood Smile Outline",
+   "file": "assets/graphics/elements/element-mood-smile-outline.svg",
+   "thumb": "assets/graphics/elements/element-mood-smile-outline.svg",
+   "group": "Social",
+   "tags": [
+    "smile",
+    "happy",
+    "face",
+    "mood",
+    "emoji",
+    "friendly",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-send-paperplane-outline",
+   "type": "element",
+   "name": "Send Paperplane Outline",
+   "file": "assets/graphics/elements/element-send-paperplane-outline.svg",
+   "thumb": "assets/graphics/elements/element-send-paperplane-outline.svg",
+   "group": "Social",
+   "tags": [
+    "send",
+    "paperplane",
+    "mail",
+    "dispatch",
+    "submit",
+    "deliver",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-share-nodes-outline",
+   "type": "element",
+   "name": "Share Nodes Outline",
+   "file": "assets/graphics/elements/element-share-nodes-outline.svg",
+   "thumb": "assets/graphics/elements/element-share-nodes-outline.svg",
+   "group": "Social",
+   "tags": [
+    "share",
+    "nodes",
+    "social",
+    "connect",
+    "forward",
+    "link",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-thumb-up-outline",
+   "type": "element",
+   "name": "Thumb Up Outline",
+   "file": "assets/graphics/elements/element-thumb-up-outline.svg",
+   "thumb": "assets/graphics/elements/element-thumb-up-outline.svg",
+   "group": "Social",
+   "tags": [
+    "thumb",
+    "up",
+    "like",
+    "approve",
+    "agree",
+    "positive",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-comet-streak-outline",
+   "type": "element",
+   "name": "Comet Streak Outline",
+   "file": "assets/graphics/elements/element-comet-streak-outline.svg",
+   "thumb": "assets/graphics/elements/element-comet-streak-outline.svg",
+   "group": "Space",
+   "tags": [
+    "comet",
+    "streak",
+    "meteor",
+    "space",
+    "shooting",
+    "star",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-planet-ring-outline",
+   "type": "element",
+   "name": "Planet Ring Outline",
+   "file": "assets/graphics/elements/element-planet-ring-outline.svg",
+   "thumb": "assets/graphics/elements/element-planet-ring-outline.svg",
+   "group": "Space",
+   "tags": [
+    "planet",
+    "ring",
+    "saturn",
+    "space",
+    "cosmos",
+    "orbit",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-heart-broken-outline",
+   "type": "element",
+   "name": "Heart Broken Outline",
+   "file": "assets/graphics/elements/element-heart-broken-outline.svg",
+   "thumb": "assets/graphics/elements/element-heart-broken-outline.svg",
+   "group": "Symbols",
+   "tags": [
+    "heart",
+    "broken",
+    "breakup",
+    "sad",
+    "unhappy",
+    "symbol",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-heart-simple-outline",
+   "type": "element",
+   "name": "Heart Simple Outline",
+   "file": "assets/graphics/elements/element-heart-simple-outline.svg",
+   "thumb": "assets/graphics/elements/element-heart-simple-outline.svg",
+   "group": "Symbols",
+   "tags": [
+    "heart",
+    "love",
+    "like",
+    "favorite",
+    "romance",
+    "symbol",
+    "outline"
+   ],
+   "colors": [
+    "#18181B"
+   ],
+   "style": "outline",
+   "width": 24,
+   "height": 24,
+   "source": "tabler/tabler-icons",
+   "license": "MIT",
+   "credit": ""
+  },
+  {
+   "id": "element-monitor-screen-illustration",
+   "type": "element",
+   "name": "Monitor Screen Illustration",
+   "file": "assets/graphics/elements/element-monitor-screen-illustration.svg",
+   "thumb": "assets/graphics/elements/element-monitor-screen-illustration.svg",
+   "group": "Tech",
+   "tags": [
+    "monitor",
+    "screen",
+    "computer",
+    "display",
+    "desktop",
+    "illustration",
+    "tech"
+   ],
+   "colors": [
+    "#56D844",
+    "#FFF6D3"
+   ],
+   "style": "illustration",
+   "width": 512,
+   "height": 512,
+   "source": "lukaszadam",
+   "license": "CC0",
+   "credit": ""
+  },
+  {
+   "id": "element-robot-assistant-illustration",
+   "type": "element",
+   "name": "Robot Assistant Illustration",
+   "file": "assets/graphics/elements/element-robot-assistant-illustration.svg",
+   "thumb": "assets/graphics/elements/element-robot-assistant-illustration.svg",
+   "group": "Tech",
+   "tags": [
+    "robot",
+    "ai",
+    "assistant",
+    "bot",
+    "technology",
+    "illustration",
+    "smart"
+   ],
+   "colors": [
+    "#B5E4F9",
+    "#71AEB0"
+   ],
+   "style": "illustration",
+   "width": 512,
+   "height": 512,
+   "source": "lukaszadam",
+   "license": "CC0",
+   "credit": ""
+  }
+ ]
+}

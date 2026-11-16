@@ -1,0 +1,8 @@
+/* TEAM */
+Maker: Mayank Shrivastava (wondermayank)
+Site: https://wondermayank.in/
+Location: Indore, India
+
+/* SITE */
+Last update: 2026-11-17
+Standards: HTML5, CSS3, JavaScript, Canvas

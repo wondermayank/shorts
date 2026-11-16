@@ -1,0 +1,50 @@
+[
+  {
+    "id": "iphone-17-pro",
+    "name": "iPhone 17 Pro",
+    "src": "iphone-17-pro.webp",
+    "screen": {
+      "x": 0.051,
+      "y": 0.022,
+      "w": 0.898,
+      "h": 0.956,
+      "r": 0.0374
+    }
+  },
+  {
+    "id": "pixel-9-pro",
+    "name": "Pixel 9 Pro",
+    "src": "pixel-9-pro.webp",
+    "screen": {
+      "x": 0.1049,
+      "y": 0.0453,
+      "w": 0.7901,
+      "h": 0.9107,
+      "r": 0.0401
+    }
+  },
+  {
+    "id": "galaxy-s21",
+    "name": "Galaxy S21",
+    "src": "galaxy-s21.webp",
+    "screen": {
+      "x": 0.1351,
+      "y": 0.0714,
+      "w": 0.7297,
+      "h": 0.8571,
+      "r": 0.0689
+    }
+  },
+  {
+    "id": "ipad-pro",
+    "name": "iPad Pro",
+    "src": "ipad-pro.webp",
+    "screen": {
+      "x": 0.0428,
+      "y": 0.0338,
+      "w": 0.9122,
+      "h": 0.9324,
+      "r": 0.0183
+    }
+  }
+]

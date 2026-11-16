@@ -1,0 +1,21 @@
+# Screenshot Maker by wondermayank
+
+> Free, browser-based app store screenshot maker. 95 templates in 22 app types, flowing backgrounds across slides, device frames, stickers, brand kit, App Store and Google Play sizes, GIF and video export. No account. Screenshots stay on the user's device.
+
+Built by Mayank Shrivastava (wondermayank), a solo student developer in Indore, India. Site: https://shots.wondermayank.in/
+
+## Pages
+- [Home](https://shots.wondermayank.in/): what it is, features, FAQ
+- [Templates](https://shots.wondermayank.in/templates.html): 95 templates, filter by style or app type
+- [Make screenshots](https://shots.wondermayank.in/make.html): the editor
+
+## Key facts
+- Price: free. No sign up. Runs fully in the browser (HTML canvas, no server upload).
+- Export sizes: iPhone 6.9", 6.7", 6.5", iPad 13", Google Play phone and feature graphic, plus social sizes.
+- Formats: PNG, JPG, ZIP of all slides, GIF, MP4 or WebM video, .smproj project file.
+- App types: Finance, Fitness, Education, Games, Food, Travel, Shopping, Social, Music, Health, Productivity, Kids, Business, Photo and Video, Weather, Utilities, Events, Real Estate, Auto, Beauty, Language, Pets.
+- Assets: 119 3D stickers, 64 vector elements, 50 picture backgrounds, all under permissive licences (MIT, CC0). See assets/licenses.
+
+## Optional
+- [Full text for LLMs](https://shots.wondermayank.in/llms-full.txt)
+- [Maker's portfolio](https://wondermayank.in/)

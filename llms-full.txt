@@ -1,0 +1,55 @@
+# Screenshot Maker by wondermayank
+
+> Free, browser-based app store screenshot maker. 95 templates in 22 app types, flowing backgrounds across slides, device frames, stickers, brand kit, App Store and Google Play sizes, GIF and video export. No account. Screenshots stay on the user's device.
+
+Built by Mayank Shrivastava (wondermayank), a solo student developer in Indore, India. Site: https://shots.wondermayank.in/
+
+## Pages
+- [Home](https://shots.wondermayank.in/): what it is, features, FAQ
+- [Templates](https://shots.wondermayank.in/templates.html): 95 templates, filter by style or app type
+- [Make screenshots](https://shots.wondermayank.in/make.html): the editor
+
+## Key facts
+- Price: free. No sign up. Runs fully in the browser (HTML canvas, no server upload).
+- Export sizes: iPhone 6.9", 6.7", 6.5", iPad 13", Google Play phone and feature graphic, plus social sizes.
+- Formats: PNG, JPG, ZIP of all slides, GIF, MP4 or WebM video, .smproj project file.
+- App types: Finance, Fitness, Education, Games, Food, Travel, Shopping, Social, Music, Health, Productivity, Kids, Business, Photo and Video, Weather, Utilities, Events, Real Estate, Auto, Beauty, Language, Pets.
+- Assets: 119 3D stickers, 64 vector elements, 50 picture backgrounds, all under permissive licences (MIT, CC0). See assets/licenses.
+
+## Optional
+- [Full text for LLMs](https://shots.wondermayank.in/llms-full.txt)
+- [Maker's portfolio](https://wondermayank.in/)
+
+## FAQ
+
+### Is Screenshot Maker free?
+Yes. It is free, runs in your browser and your screenshots are never uploaded to a server.
+
+### What sizes can I export?
+iPhone 6.9", 6.7" and 6.5", iPad 13", and two Google Play phone sizes. Change the size any time and your design scales with it.
+
+### How do flowing backgrounds work?
+All slides share one wide background. A ring, wave or blob can cross the edge between slide 1 and slide 2, and you can make one pattern morph into another across the set.
+
+### Can I use my own frames and backgrounds?
+Yes. Put image files in assets/frames or assets/backgrounds and list them in the JSON file in the same folder. They then show up in the editor.
+
+### Does it work on my phone?
+Yes. The canvas is touch friendly: drag to move, use the corner dots to resize and the top dot to rotate.
+
+### Can I make a GIF or a video of my screenshots?
+Yes. Open GIF and video in the editor, pick Story pan, Pop in or Float, then save a GIF or record an MP4 or WebM video.
+
+### Does it need an account?
+No. There is no sign up, and your project is saved in your own browser. You can also save a .smproj file and open it later.
+
+## How to make app store screenshots
+1. Pick a start: Choose a template from 22 app types, or start blank, or let it pick the best match for your screenshots.
+2. Add your screenshots: Drop all screenshots at once. They fill the slides in order.
+3. Edit: Change text, colours, backgrounds, stickers and device frames. Apply your brand kit in one tap.
+4. Export: Download PNG or JPG for App Store and Google Play sizes, a ZIP of all slides, or a GIF or video.
+
+## Compared with other tools
+Screenshot Maker is free with no watermark and no account, runs offline-capable in the browser, and its backgrounds flow across slides as one panorama. Paid tools may offer cloud sync and team features that this tool does not.
+
+Last updated: 2026-11-17

@@ -1,0 +1,55 @@
+/* Screenshot Maker by wondermayank - colourful SVG icons (theme aware via CSS) */
+(function(){
+/* ---------- colourful svg icons (theme aware through CSS classes) ---------- */
+function I(body){ return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + body + '</svg>'; }
+var ICON = {
+  template: I('<rect class="f" x="3" y="3" width="8" height="10" rx="2"/><rect class="a" x="13" y="3" width="8" height="6" rx="2"/><rect class="f" x="13" y="11" width="8" height="10" rx="2"/><rect class="a" x="3" y="15" width="8" height="6" rx="2"/>'),
+  layout: I('<rect class="f" x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16M9 12h12"/><circle class="a" cx="15" cy="8" r="1.2"/>'),
+  elements: I('<circle class="a" cx="8" cy="8" r="4.5"/><rect class="f" x="12" y="12" width="9" height="9" rx="2.5"/><path d="M5 21l3.5-6L12 21z" class="f"/>'),
+  bg: I('<rect class="f" x="3" y="3" width="18" height="18" rx="4"/><path d="M3 15c4-5 7 3 11-2s5-1 7-2" /><circle class="a" cx="16.5" cy="8" r="1.8"/>'),
+  photo: I('<rect class="f" x="3" y="5" width="18" height="14" rx="3"/><circle class="a" cx="9" cy="10" r="1.8"/><path d="M4 18l5-5 4 3 3-3 4 4"/>'),
+  phone: I('<rect class="f" x="7" y="2.5" width="10" height="19" rx="3"/><rect class="a" x="9.5" y="5" width="5" height="1.6" rx=".8"/>'),
+  android: I('<rect class="f" x="7" y="2.5" width="10" height="19" rx="2.5"/><circle class="a" cx="12" cy="5.4" r="1"/>'),
+  tablet: I('<rect class="f" x="3.5" y="4" width="17" height="16" rx="2.5"/><circle class="a" cx="12" cy="6" r=".8"/>'),
+  text: I('<path d="M5 6V4.5h14V6M12 4.5V20M9 20h6"/><rect class="a" x="10.5" y="9" width="3" height="3" rx="1" stroke="none"/>'),
+  title: I('<rect class="f" x="3" y="5" width="18" height="5" rx="2"/><rect class="a" x="3" y="13" width="12" height="3" rx="1.5"/><rect class="f" x="3" y="18" width="8" height="2.4" rx="1.2"/>'),
+  badge: I('<rect class="f" x="2.5" y="7" width="19" height="10" rx="5"/><path d="M8 12h8"/>'),
+  image: I('<rect class="f" x="3" y="4" width="18" height="16" rx="3"/><circle class="a" cx="8.5" cy="9.5" r="1.8"/><path d="M3.5 17l5-4.5 4 3 3-2.5 5 4"/>'),
+  circle: I('<circle class="a" cx="12" cy="12" r="8"/>'), ring: I('<circle class="f" cx="12" cy="12" r="7.5" stroke-width="3.2"/>'),
+  rect: I('<rect class="f" x="4" y="4" width="16" height="16" rx="5"/>'), pill: I('<rect class="a" x="2.5" y="8" width="19" height="8" rx="4"/>'),
+  blob: I('<path class="f" d="M12 3c4 0 8 3 8 8s-3 10-8 10-9-4-9-9 5-9 9-9z"/>'), star: I('<path class="a" d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8z"/>'),
+  heart: I('<path class="f" d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/>'), bolt: I('<path class="a" d="M13 2L5 13.5h6L10 22l8-11.5h-6z"/>'),
+  check: I('<path d="M5 12.5l4.5 4.5L19 7" stroke-width="3"/>'), arrow: I('<path d="M4 12h15M13 6l6 6-6 6" stroke-width="2.6"/>'),
+  undo: I('<path d="M9 7L4 12l5 5"/><path class="s" d="M4 12h10a6 6 0 0 1 0 12" transform="translate(0 -4)"/>'), redo: I('<path d="M15 7l5 5-5 5"/><path class="s" d="M20 12H10a6 6 0 0 0 0 12" transform="translate(0 -4)"/>'),
+  plus: I('<circle class="f" cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>'), minus: I('<circle class="f" cx="12" cy="12" r="9"/><path d="M8 12h8"/>'),
+  zin: I('<circle class="f" cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M10.5 8v5M8 10.5h5"/>'), zout: I('<circle class="f" cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8 10.5h5"/>'),
+  trash: I('<path class="f" d="M5 7h14l-1 13H6z"/><path d="M4 7h16M9 7V4h6v3M10 11v6M14 11v6"/>'), copy: I('<rect class="f" x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>'),
+  front: I('<rect class="f" x="3" y="9" width="12" height="12" rx="3"/><rect class="a" x="9" y="3" width="12" height="12" rx="3"/>'), back: I('<rect class="a" x="3" y="9" width="12" height="12" rx="3"/><rect class="f" x="9" y="3" width="12" height="12" rx="3"/>'),
+  dl: I('<path class="f" d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4z"/><path d="M12 3v12M7 10l5 5 5-5"/>'), zip: I('<rect class="f" x="4" y="3" width="16" height="18" rx="3"/><path d="M12 3v8M10 7h4M10 11h4v3h-4z"/>'),
+  up: I('<path d="M12 19V5M6 11l6-6 6 6"/>'), wand: I('<path class="f" d="M4 20L16 8l2 2L6 22z" transform="translate(-1 -2)"/><path class="a" d="M18 3l1 2.5 2.5 1-2.5 1L18 10l-1-2.5-2.5-1 2.5-1z" stroke="none"/><path d="M6 4v3M4.5 5.5h3"/>'),
+  sparkle: I('<path class="f" d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path class="a" d="M19 15.5v4M17 17.5h4" />'), shuffle: I('<path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"/>'),
+  align_l: I('<path d="M4 6h16M4 12h10M4 18h13"/>'), align_c: I('<path d="M4 6h16M7 12h10M5.5 18h13"/>'), align_r: I('<path d="M4 6h16M10 12h10M7 18h13"/>'),
+  close: I('<path d="M6 6l12 12M18 6L6 18"/>'), trashx: I('<path d="M6 6l12 12M18 6L6 18"/>'),
+
+  eye: I('<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle class="a" cx="12" cy="12" r="2.8"/>'), eyeoff: I('<path d="M3 3l18 18M10.5 5.7A9 9 0 0 1 12 5.5C18 5.5 21.5 12 21.5 12a17 17 0 0 1-3.2 3.9M6.3 7.8A17 17 0 0 0 2.5 12S6 18.5 12 18.5a9 9 0 0 0 3.5-.7"/>'),
+  lock: I('<rect class="f" x="5" y="10.5" width="14" height="10" rx="3"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>'), unlock: I('<rect class="f" x="5" y="10.5" width="14" height="10" rx="3"/><path d="M8 10.5V8a4 4 0 0 1 7.5-1.9"/>'),
+  grid: I('<rect class="f" x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>'), magnet: I('<path class="f" d="M5 4v7a7 7 0 0 0 14 0V4h-4v7a3 3 0 0 1-6 0V4z"/><path class="a" d="M5 7.5h4M15 7.5h4" stroke-width="2.4"/>'),
+  multi: I('<rect class="f" x="3" y="3" width="11" height="11" rx="3"/><rect class="a" x="10" y="10" width="11" height="11" rx="3"/>'),
+  save: I('<path class="f" d="M5 3h11l3 3v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M7 3v5h8V3M7 21v-7h10v7"/>'), open: I('<path class="f" d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path class="a" d="M12 17v-5M9.5 14.5L12 12l2.5 2.5" stroke="#fff" stroke-width="2"/>'),
+  resize: I('<rect class="f" x="3" y="9" width="12" height="12" rx="3"/><path d="M13 3h8v8M21 3l-8 8"/>'), translate: I('<path d="M3 6h9M7.5 4v2M5 6c.5 3 2.5 5.5 5 7M10 6c-.5 3-3 6-6.5 8"/><path class="a" d="M12 21l4.5-11 4.5 11M13.6 17.5h5.8" stroke-width="2"/>'),
+  store: I('<rect class="f" x="6" y="2.5" width="12" height="19" rx="3"/><rect class="a" x="8.5" y="6" width="3" height="3" rx="1"/><path d="M13 7h2.5M8.5 12h7M8.5 15h5"/>'), layers: I('<path class="f" d="M12 3l9 5-9 5-9-5z"/><path d="M3 12.5l9 5 9-5M3 16.5l9 5 9-5"/>'),
+  laptop: I('<rect class="f" x="5" y="4.5" width="14" height="10" rx="2"/><path class="a" d="M2.5 18h19l-1.5 2h-16z"/>'), browser: I('<rect class="f" x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/><circle class="a" cx="6.5" cy="6.5" r=".9"/><circle class="a" cx="9.5" cy="6.5" r=".9"/>'),
+  cube3d: I('<path class="f" d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>'), appicon: I('<rect class="f" x="4" y="4" width="16" height="16" rx="5"/><path class="a" d="M13 7.5l-3.5 5h3l-1 4 3.5-5h-3z" stroke="none"/>'),
+  alL: I('<path d="M4 3v18"/><rect class="f" x="7" y="6" width="12" height="4" rx="1.5"/><rect class="f" x="7" y="14" width="7" height="4" rx="1.5"/>'), alC: I('<path d="M12 3v18"/><rect class="f" x="5" y="6" width="14" height="4" rx="1.5"/><rect class="f" x="8" y="14" width="8" height="4" rx="1.5"/>'), alR: I('<path d="M20 3v18"/><rect class="f" x="5" y="6" width="12" height="4" rx="1.5"/><rect class="f" x="10" y="14" width="7" height="4" rx="1.5"/>'),
+  alT: I('<path d="M3 4h18"/><rect class="f" x="6" y="7" width="4" height="12" rx="1.5"/><rect class="f" x="14" y="7" width="4" height="7" rx="1.5"/>'), alM: I('<path d="M3 12h18"/><rect class="f" x="6" y="5" width="4" height="14" rx="1.5"/><rect class="f" x="14" y="8" width="4" height="8" rx="1.5"/>'), alB: I('<path d="M3 20h18"/><rect class="f" x="6" y="5" width="4" height="12" rx="1.5"/><rect class="f" x="14" y="10" width="4" height="7" rx="1.5"/>'),
+  dsH: I('<path d="M4 3v18M20 3v18"/><rect class="f" x="9.5" y="7" width="5" height="10" rx="1.5"/>'), dsV: I('<path d="M3 4h18M3 20h18"/><rect class="f" x="7" y="9.5" width="10" height="5" rx="1.5"/>'),
+  magic: I('<path class="f" d="M4 20L16 8l2 2L6 22z" transform="translate(-1 -2)"/><path class="a" d="M18 3l1 2.5 2.5 1-2.5 1L18 10l-1-2.5-2.5-1 2.5-1z" stroke="none"/>'), dl2: I('<path d="M12 3v12M7 10l5 5 5-5M5 20h14"/>'),
+  search: I('<circle class="f" cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>'),
+  brand: I('<path class="f" d="M12 3C7 3 3 7 3 12s4 9 9 9c1.6 0 2.2-1 1.6-2.2-.6-1.2.2-2.6 1.7-2.6H18c1.7 0 3-1.3 3-3 0-5-4-9-9-9z"/><circle class="a" cx="8" cy="11" r="1.3" stroke="none"/><circle class="a" cx="12" cy="7.5" r="1.3" stroke="none"/><circle class="a" cx="16" cy="11" r="1.3" stroke="none"/>'),
+  play: I('<circle class="f" cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/>'),
+  motion: I('<rect class="f" x="3" y="6" width="13" height="12" rx="3"/><path d="M16 10.5l5-3v9l-5-3z"/>'),
+  help: I('<circle class="f" cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1.1-1.5 2.2M12 17h.01"/>'),
+  finance: I('<circle class="f" cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.6-.8-1.5-1.2-2.5-1.2-1.4 0-2.5.8-2.5 1.9 0 2.6 5.2 1.2 5.2 3.8 0 1.1-1.2 1.9-2.7 1.9-1.1 0-2.1-.5-2.7-1.4M12 6.5v1.8M12 16v1.8"/>')
+};
+window.SM_ICON = ICON;
+})();

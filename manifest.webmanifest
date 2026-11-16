@@ -1,0 +1,19 @@
+{
+ "name": "Screenshot Maker by wondermayank",
+ "short_name": "Screenshot Maker",
+ "description": "Free app store screenshot maker",
+ "start_url": "make.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F4F1FC",
+ "theme_color": "#573AFC",
+ "lang": "en-IN",
+ "icons": [
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}

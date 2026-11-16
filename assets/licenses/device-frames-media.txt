@@ -1,0 +1,9 @@
+The Open Source Standard Library for Device Templates
+Repository: https://github.com/gabimoncha/device-frames-media (upstream: jonnyjackson26/device-frames-media)
+Author: Jonny Jackson / gabimoncha
+
+Notice:
+The repository README publishes this dataset under the title:
+'# The Open Source Standard Library for Device Templates'
+"This dataset of frames, templates, and masks is completely free and open source."
+Pixel and Galaxy frame measurements and assets incorporated for mockup framing.
