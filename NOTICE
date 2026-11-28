@@ -1,0 +1,26 @@
+Screenshot Maker (shorts)
+Copyright 2026 Mayank Shrivastava (Wondermayank)
+https://wondermayank.in/
+https://github.com/wondermayank/shorts
+
+This product includes software developed by Wondermayank.
+
+IMPORTANT - what the licenses cover:
+The MIT and Apache-2.0 licenses in this repository cover the SOURCE CODE written
+by Wondermayank only. Third-party assets bundled in assets/ (stickers, icons,
+illustrations, gradients, backgrounds and device frames) keep their own licenses.
+Each one has its license text in assets/licenses/ (and the assets/LICENSE-*.txt
+files). Keep those files when you copy or redistribute those assets.
+
+Third-party assets (see assets/licenses/ for the full license texts):
+- microsoft/fluentui-emoji (Microsoft Corporation) - MIT
+- tabler/tabler-icons (Pawel Kuna) - MIT
+- lukaszadam.com illustrations (Lukasz Adam) - CC0 1.0
+- kevingrajeda/meshgradient (Kevin Grajeda) - MIT
+- Okay Babe gradients (Okay Babe, LLC) - MIT
+- zaid-commits/bglib (Zaid) - MIT
+- bunlongheng/frames (Bunlong Heng) - MIT
+- realvjy/3dicons (Vijay Verma) - CC0 1.0
+- react-device-bezels / device-frames (device specs) - MIT
+- Meshy gradient backgrounds and 3D shapes - see assets/LICENSE-meshy.txt
+- gabimoncha/device-frames-media - README says free and open source, no LICENSE file
