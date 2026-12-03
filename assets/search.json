@@ -6818,6 +6818,413 @@
       "source": "btahir/shotcandy",
       "license": "MIT",
       "credit": "btahir/shotcandy"
+    },
+    {
+      "id": "coolshape-star-1",
+      "type": "sticker",
+      "name": "Cool Star 1",
+      "file": "assets/graphics/shapes/coolshape-star-1.svg",
+      "thumb": "assets/graphics/shapes/coolshape-star-1.svg",
+      "group": "Shapes",
+      "tags": [
+        "star",
+        "sparkle",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#FF5E7E",
+        "#FF9966"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "coolshape-star-3",
+      "type": "sticker",
+      "name": "Cool Star 3",
+      "file": "assets/graphics/shapes/coolshape-star-3.svg",
+      "thumb": "assets/graphics/shapes/coolshape-star-3.svg",
+      "group": "Shapes",
+      "tags": [
+        "star",
+        "burst",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#8B5CF6",
+        "#EC4899"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "coolshape-flower-1",
+      "type": "sticker",
+      "name": "Cool Flower 1",
+      "file": "assets/graphics/shapes/coolshape-flower-1.svg",
+      "thumb": "assets/graphics/shapes/coolshape-flower-1.svg",
+      "group": "Shapes",
+      "tags": [
+        "flower",
+        "bloom",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#F43F5E",
+        "#FB923C"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "coolshape-flower-4",
+      "type": "sticker",
+      "name": "Cool Flower 4",
+      "file": "assets/graphics/shapes/coolshape-flower-4.svg",
+      "thumb": "assets/graphics/shapes/coolshape-flower-4.svg",
+      "group": "Shapes",
+      "tags": [
+        "flower",
+        "clover",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#10B981",
+        "#3B82F6"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "coolshape-moon-1",
+      "type": "sticker",
+      "name": "Cool Moon 1",
+      "file": "assets/graphics/shapes/coolshape-moon-1.svg",
+      "thumb": "assets/graphics/shapes/coolshape-moon-1.svg",
+      "group": "Shapes",
+      "tags": [
+        "moon",
+        "crescent",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#6366F1",
+        "#A855F7"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "coolshape-moon-3",
+      "type": "sticker",
+      "name": "Cool Moon 3",
+      "file": "assets/graphics/shapes/coolshape-moon-3.svg",
+      "thumb": "assets/graphics/shapes/coolshape-moon-3.svg",
+      "group": "Shapes",
+      "tags": [
+        "moon",
+        "orbit",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#F59E0B",
+        "#EF4444"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "coolshape-ellipse-1",
+      "type": "sticker",
+      "name": "Cool Ellipse 1",
+      "file": "assets/graphics/shapes/coolshape-ellipse-1.svg",
+      "thumb": "assets/graphics/shapes/coolshape-ellipse-1.svg",
+      "group": "Shapes",
+      "tags": [
+        "circle",
+        "ellipse",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#06B6D4",
+        "#3B82F6"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "coolshape-ellipse-4",
+      "type": "sticker",
+      "name": "Cool Ellipse 4",
+      "file": "assets/graphics/shapes/coolshape-ellipse-4.svg",
+      "thumb": "assets/graphics/shapes/coolshape-ellipse-4.svg",
+      "group": "Shapes",
+      "tags": [
+        "ring",
+        "ellipse",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#EC4899",
+        "#8B5CF6"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "coolshape-polygon-1",
+      "type": "sticker",
+      "name": "Cool Polygon 1",
+      "file": "assets/graphics/shapes/coolshape-polygon-1.svg",
+      "thumb": "assets/graphics/shapes/coolshape-polygon-1.svg",
+      "group": "Shapes",
+      "tags": [
+        "polygon",
+        "hexagon",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#14B8A6",
+        "#6366F1"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "coolshape-triangle-1",
+      "type": "sticker",
+      "name": "Cool Triangle 1",
+      "file": "assets/graphics/shapes/coolshape-triangle-1.svg",
+      "thumb": "assets/graphics/shapes/coolshape-triangle-1.svg",
+      "group": "Shapes",
+      "tags": [
+        "triangle",
+        "pyramid",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#F97316",
+        "#EAB308"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "coolshape-misc-1",
+      "type": "sticker",
+      "name": "Cool Abstract 1",
+      "file": "assets/graphics/shapes/coolshape-misc-1.svg",
+      "thumb": "assets/graphics/shapes/coolshape-misc-1.svg",
+      "group": "Shapes",
+      "tags": [
+        "abstract",
+        "blob",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#8B5CF6",
+        "#06B6D4"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "coolshape-wheel-1",
+      "type": "sticker",
+      "name": "Cool Wheel 1",
+      "file": "assets/graphics/shapes/coolshape-wheel-1.svg",
+      "thumb": "assets/graphics/shapes/coolshape-wheel-1.svg",
+      "group": "Shapes",
+      "tags": [
+        "wheel",
+        "spiral",
+        "shape",
+        "gradient"
+      ],
+      "colors": [
+        "#EC4899",
+        "#F43F5E"
+      ],
+      "style": "gradient",
+      "width": 200,
+      "height": 200,
+      "source": "realvjy/coolshapes-react",
+      "license": "MIT",
+      "credit": "Vijay Verma"
+    },
+    {
+      "id": "badge-5-stars",
+      "type": "sticker",
+      "name": "5-Star Rating",
+      "file": "assets/graphics/badges/badge-5-stars.svg",
+      "thumb": "assets/graphics/badges/badge-5-stars.svg",
+      "group": "Badges",
+      "tags": [
+        "stars",
+        "rating",
+        "review",
+        "badge",
+        "play store"
+      ],
+      "colors": [
+        "#FBBF24"
+      ],
+      "style": "badge",
+      "width": 240,
+      "height": 72,
+      "source": "builtin",
+      "license": "MIT",
+      "credit": ""
+    },
+    {
+      "id": "badge-award-laurel",
+      "type": "sticker",
+      "name": "#1 App Award Laurel",
+      "file": "assets/graphics/badges/badge-award-laurel.svg",
+      "thumb": "assets/graphics/badges/badge-award-laurel.svg",
+      "group": "Badges",
+      "tags": [
+        "award",
+        "laurel",
+        "winner",
+        "top",
+        "badge"
+      ],
+      "colors": [
+        "#F59E0B"
+      ],
+      "style": "badge",
+      "width": 240,
+      "height": 72,
+      "source": "builtin",
+      "license": "MIT",
+      "credit": ""
+    },
+    {
+      "id": "badge-editors-choice",
+      "type": "sticker",
+      "name": "Editor's Choice",
+      "file": "assets/graphics/badges/badge-editors-choice.svg",
+      "thumb": "assets/graphics/badges/badge-editors-choice.svg",
+      "group": "Badges",
+      "tags": [
+        "editors choice",
+        "google play",
+        "award",
+        "badge"
+      ],
+      "colors": [
+        "#10B981"
+      ],
+      "style": "badge",
+      "width": 240,
+      "height": 72,
+      "source": "builtin",
+      "license": "MIT",
+      "credit": ""
+    },
+    {
+      "id": "badge-google-play",
+      "type": "sticker",
+      "name": "Get It On Google Play",
+      "file": "assets/graphics/badges/badge-google-play.svg",
+      "thumb": "assets/graphics/badges/badge-google-play.svg",
+      "group": "Badges",
+      "tags": [
+        "google play",
+        "android",
+        "download",
+        "store",
+        "badge"
+      ],
+      "colors": [
+        "#01875F"
+      ],
+      "style": "badge",
+      "width": 240,
+      "height": 72,
+      "source": "builtin",
+      "license": "MIT",
+      "credit": ""
+    },
+    {
+      "id": "badge-app-store",
+      "type": "sticker",
+      "name": "Download on App Store",
+      "file": "assets/graphics/badges/badge-app-store.svg",
+      "thumb": "assets/graphics/badges/badge-app-store.svg",
+      "group": "Badges",
+      "tags": [
+        "app store",
+        "ios",
+        "download",
+        "apple",
+        "badge"
+      ],
+      "colors": [
+        "#0A84FF"
+      ],
+      "style": "badge",
+      "width": 240,
+      "height": 72,
+      "source": "builtin",
+      "license": "MIT",
+      "credit": ""
     }
   ]
 }

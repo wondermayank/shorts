@@ -430,5 +430,305 @@
       "h": 0.9103,
       "r": 0.04
     }
+  },
+  {
+    "id": "duo-inner-portrait",
+    "name": "Foldable Duo Inner (Portrait)",
+    "src": "duo-inner-portrait.webp",
+    "screen": {
+      "x": 0.0534,
+      "y": 0.0388,
+      "w": 0.8932,
+      "h": 0.9224,
+      "r": 0.02
+    }
+  },
+  {
+    "id": "duo-inner-landscape",
+    "name": "Foldable Duo Inner (Landscape)",
+    "src": "duo-inner-landscape.webp",
+    "screen": {
+      "x": 0.0388,
+      "y": 0.0534,
+      "w": 0.9224,
+      "h": 0.8932,
+      "r": 0.02
+    }
+  },
+  {
+    "id": "duo-outer-portrait",
+    "name": "Foldable Duo Outer (Portrait)",
+    "src": "duo-outer-portrait.webp",
+    "screen": {
+      "x": 0.0559,
+      "y": 0.0365,
+      "w": 0.8882,
+      "h": 0.9271,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "duo-outer-landscape",
+    "name": "Foldable Duo Outer (Landscape)",
+    "src": "duo-outer-landscape.webp",
+    "screen": {
+      "x": 0.0365,
+      "y": 0.0559,
+      "w": 0.9271,
+      "h": 0.8882,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "macbook-pro",
+    "name": "MacBook Pro",
+    "src": "macbook-pro.webp",
+    "screen": {
+      "x": 0.0929,
+      "y": 0.1187,
+      "w": 0.8136,
+      "h": 0.7865,
+      "r": 0.01
+    }
+  },
+  {
+    "id": "apple-tv",
+    "name": "Apple TV",
+    "src": "apple-tv.webp",
+    "screen": {
+      "x": 0.024,
+      "y": 0.0428,
+      "w": 0.893,
+      "h": 0.777,
+      "r": 0.0
+    }
+  },
+  {
+    "id": "apple-watch",
+    "name": "Apple Watch",
+    "src": "apple-watch.webp",
+    "screen": {
+      "x": 0.1483,
+      "y": 0.2323,
+      "w": 0.7033,
+      "h": 0.5354,
+      "r": 0.14
+    }
+  },
+  {
+    "id": "imac-24-blue",
+    "name": "iMac 24 Blue",
+    "src": "imac-24-blue.webp",
+    "screen": {
+      "x": 0.0294,
+      "y": 0.037,
+      "w": 0.9412,
+      "h": 0.6222,
+      "r": 0.0
+    }
+  },
+  {
+    "id": "imac-24-silver",
+    "name": "iMac 24 Silver",
+    "src": "imac-24-silver.webp",
+    "screen": {
+      "x": 0.0294,
+      "y": 0.037,
+      "w": 0.9412,
+      "h": 0.6222,
+      "r": 0.0
+    }
+  },
+  {
+    "id": "imac-24-green",
+    "name": "iMac 24 Green",
+    "src": "imac-24-green.webp",
+    "screen": {
+      "x": 0.0294,
+      "y": 0.037,
+      "w": 0.9412,
+      "h": 0.6222,
+      "r": 0.0
+    }
+  },
+  {
+    "id": "imac-24-orange",
+    "name": "iMac 24 Orange",
+    "src": "imac-24-orange.webp",
+    "screen": {
+      "x": 0.0298,
+      "y": 0.037,
+      "w": 0.9412,
+      "h": 0.6222,
+      "r": 0.0
+    }
+  },
+  {
+    "id": "iphone-17-pro-cosmic-orange",
+    "name": "iPhone 17 Pro (Cosmic Orange)",
+    "src": "iphone-17-pro-cosmic-orange.webp",
+    "screen": {
+      "x": 0.0533,
+      "y": 0.0797,
+      "w": 0.8933,
+      "h": 0.8953,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-17-pro-deep-blue",
+    "name": "iPhone 17 Pro (Deep Blue)",
+    "src": "iphone-17-pro-deep-blue.webp",
+    "screen": {
+      "x": 0.0533,
+      "y": 0.0797,
+      "w": 0.8933,
+      "h": 0.8953,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-air-sky-blue",
+    "name": "iPhone Air (Sky Blue)",
+    "src": "iphone-air-sky-blue.webp",
+    "screen": {
+      "x": 0.0435,
+      "y": 0.0837,
+      "w": 0.913,
+      "h": 0.8913,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-air-light-gold",
+    "name": "iPhone Air (Light Gold)",
+    "src": "iphone-air-light-gold.webp",
+    "screen": {
+      "x": 0.0435,
+      "y": 0.0837,
+      "w": 0.913,
+      "h": 0.8913,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "shotcandy-browser-dark",
+    "name": "Browser (Dark)",
+    "src": "shotcandy-browser-dark.svg",
+    "screen": {
+      "x": 0.0,
+      "y": 0.0487,
+      "w": 1.0,
+      "h": 0.9513,
+      "r": 0.015
+    }
+  },
+  {
+    "id": "shotcandy-browser-light",
+    "name": "Browser (Light)",
+    "src": "shotcandy-browser-light.svg",
+    "screen": {
+      "x": 0.0,
+      "y": 0.0487,
+      "w": 1.0,
+      "h": 0.9513,
+      "r": 0.015
+    }
+  },
+  {
+    "id": "shotcandy-macos-dark",
+    "name": "macOS Window (Dark)",
+    "src": "shotcandy-macos-dark.svg",
+    "screen": {
+      "x": 0.0,
+      "y": 0.031,
+      "w": 1.0,
+      "h": 0.969,
+      "r": 0.015
+    }
+  },
+  {
+    "id": "shotcandy-macos-light",
+    "name": "macOS Window (Light)",
+    "src": "shotcandy-macos-light.svg",
+    "screen": {
+      "x": 0.0,
+      "y": 0.031,
+      "w": 1.0,
+      "h": 0.969,
+      "r": 0.015
+    }
+  },
+  {
+    "id": "shotcandy-laptop-dark",
+    "name": "Laptop (Dark)",
+    "src": "shotcandy-laptop-dark.svg",
+    "screen": {
+      "x": 0.0839,
+      "y": 0.0421,
+      "w": 0.8321,
+      "h": 0.8766,
+      "r": 0.006
+    }
+  },
+  {
+    "id": "shotcandy-laptop-light",
+    "name": "Laptop (Light)",
+    "src": "shotcandy-laptop-light.svg",
+    "screen": {
+      "x": 0.0839,
+      "y": 0.0421,
+      "w": 0.8321,
+      "h": 0.8766,
+      "r": 0.006
+    }
+  },
+  {
+    "id": "shotcandy-phone-dark",
+    "name": "Minimal Phone (Dark)",
+    "src": "shotcandy-phone-dark.svg",
+    "screen": {
+      "x": 0.043,
+      "y": 0.0169,
+      "w": 0.9141,
+      "h": 0.9661,
+      "r": 0.06
+    }
+  },
+  {
+    "id": "shotcandy-phone-light",
+    "name": "Minimal Phone (Light)",
+    "src": "shotcandy-phone-light.svg",
+    "screen": {
+      "x": 0.043,
+      "y": 0.0169,
+      "w": 0.9141,
+      "h": 0.9661,
+      "r": 0.06
+    }
+  },
+  {
+    "id": "shotcandy-tablet-dark",
+    "name": "Minimal Tablet (Dark)",
+    "src": "shotcandy-tablet-dark.svg",
+    "screen": {
+      "x": 0.0361,
+      "y": 0.0504,
+      "w": 0.9278,
+      "h": 0.8993,
+      "r": 0.02
+    }
+  },
+  {
+    "id": "shotcandy-tablet-light",
+    "name": "Minimal Tablet (Light)",
+    "src": "shotcandy-tablet-light.svg",
+    "screen": {
+      "x": 0.0361,
+      "y": 0.0504,
+      "w": 0.9278,
+      "h": 0.8993,
+      "r": 0.02
+    }
   }
 ]

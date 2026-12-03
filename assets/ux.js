@@ -136,7 +136,11 @@ var STEPS = [
   {sel: '#btnExportAll', title: 'Download', text: 'Export this slide, or the whole set as a ZIP, ready for the App Store and Google Play. Your work is saved in this browser automatically.'}
 ];
 var tour = null;
-function endTour(){ if(!tour) return; tour.el.remove(); document.removeEventListener('keydown', tour.key); window.removeEventListener('resize', tour.rs); tour = null; lsSet('sm_tour_done', '1'); }
+var introInstance = null;
+function endTour(){
+  if(introInstance){ try{ introInstance.exit(true); }catch(e){} introInstance = null; }
+  if(!tour) return; tour.el.remove(); document.removeEventListener('keydown', tour.key); window.removeEventListener('resize', tour.rs); tour = null; lsSet('sm_tour_done', '1');
+}
 function showStep(i){
   var st = STEPS[i], tg = $(st.sel);
   if(!tg || tg.offsetParent === null){ if(i < STEPS.length - 1) return showStep(i + 1); return endTour(); }
@@ -154,6 +158,21 @@ function showStep(i){
   }, 60);
 }
 function startTour(){
+  if(typeof window.introJs === 'function'){
+    var steps = STEPS.map(function(s){
+      var el = $(s.sel);
+      if(!el || el.offsetParent === null) return null;
+      return { element: el, title: s.title, intro: s.text };
+    }).filter(Boolean);
+    if(steps.length){
+      introInstance = window.introJs();
+      introInstance.setOptions({ steps: steps, showProgress: true, showBullets: true, exitOnOverlayClick: true, nextLabel: 'Next', prevLabel: 'Back', doneLabel: 'Done' });
+      introInstance.oncomplete(function(){ lsSet('sm_tour_done', '1'); introInstance = null; });
+      introInstance.onexit(function(){ lsSet('sm_tour_done', '1'); introInstance = null; });
+      introInstance.start();
+      return;
+    }
+  }
   if(tour) return; var el = document.createElement('div'); el.className = 'tour'; el.innerHTML = '<div class="tsp"></div><div class="ttip" role="dialog" aria-live="polite"></div>'; document.body.appendChild(el);
   tour = {el: el, sp: $('.tsp', el), card: $('.ttip', el), i: 0};
   tour.key = function(e){ if(e.key === 'Escape') endTour(); else if(e.key === 'ArrowRight') go(1); else if(e.key === 'ArrowLeft') go(-1); };

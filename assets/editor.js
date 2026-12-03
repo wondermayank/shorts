@@ -240,6 +240,11 @@ function addElement(kind, o, x, y){
   o = o || {};
   if(kind === 'phone' || kind === 'android' || kind === 'tablet' || kind === 'laptop' || kind === 'browser') el = newDeviceEl(kind, o, cx, cy);
   else if(kind === '3d'){ el = newDeviceEl('phone', o, cx, cy); el.yaw = -26; el.pitch = 8; el.rot = -5; }
+  else if(kind === 'duophone'){
+    var d1 = newDeviceEl('phone', o, cx - W * .15, cy + S.H * .03); d1.w = W * .52; d1.yaw = -16; d1.pitch = 6; d1.rot = -7; d1.shadow = true;
+    var d2 = newDeviceEl('phone', o, cx + W * .15, cy - S.H * .03); d2.w = W * .52; d2.yaw = 14; d2.pitch = 6; d2.rot = 5; d2.shadow = true;
+    S.els.push(d1, d2); setSel(d2.id); S.cur = slideOf(d2.x); commit(); renderProps(); syncChips(); requestDraw(); return;
+  }
   else if(kind === 'headline') el = SM.mk('text', {x: cx, y: cy - S.H * .1, w: W * .84, text: 'Your headline here', sub: 'Add a short supporting line', size: W * .085, weight: 800, color: tc, font: font, align: 'center'});
   else if(kind === 'text') el = SM.mk('text', {x: cx, y: cy, w: W * .7, text: 'Your text', size: W * .06, weight: 700, color: tc, font: font, align: 'center'});
   else if(kind === 'badge') el = SM.mk('badge', {x: cx, y: cy, text: 'New feature', size: W * .042, color: '#FFFFFF', c1: '#573AFC', c2: '#7C3AED', font: font});
@@ -449,7 +454,12 @@ function renderProps(soft){
     h += rng('Size', 'w', 100, S.W * 1.8, 5, el.w);
     var m = SM.modelOf(el), cols = m ? m.colors.map(function(n){ return {id: n, c: SM.DEVICE_COLORS[n] || '#1c1c1e'}; }) : SM.FRAME_COLORS;
     h += '<div class="fld wide"><span>Frame colour</span><div class="sw">' + cols.map(function(c){ return '<button type="button" class="swatch' + (el.color === c.c ? ' on' : '') + '" data-fc="' + c.c + '" style="background:' + c.c + '" aria-label="' + c.id + '"></button>'; }).join('') + '<input type="color" data-p="color" value="' + hex(el.color) + '" aria-label="Custom colour"></div></div>';
-    if(el.frame !== 'laptop' && el.frame !== 'browser') h += rng('3D turn', 'yaw', -60, 60, 1, el.yaw || 0) + rng('3D tilt', 'pitch', -45, 45, 1, el.pitch || 0);
+    if(el.frame !== 'laptop' && el.frame !== 'browser') h += '<div class="fld wide"><span>3D &amp; shadow presets</span><div class="btn-row sm">' +
+      '<button type="button" class="btn btn-soft btn-sm" data-p3d="0,0,0">Flat</button>' +
+      '<button type="button" class="btn btn-soft btn-sm" data-p3d="-22,8,-4">Hero Left</button>' +
+      '<button type="button" class="btn btn-soft btn-sm" data-p3d="22,8,4">Hero Right</button>' +
+      '<button type="button" class="btn btn-soft btn-sm" data-p3d="-14,18,-8">Floating</button></div></div>' +
+      rng('3D turn', 'yaw', -60, 60, 1, el.yaw || 0) + rng('3D tilt', 'pitch', -45, 45, 1, el.pitch || 0);
     h += '<div class="fld wide"><span>Screenshot</span><div class="btn-row sm"><button type="button" class="btn btn-soft btn-sm" data-act="shot">' + ICON.up + 'Upload screenshot</button>' + (el.imgId || (el.slot != null && S.shots[el.slot]) ? '<button type="button" class="btn btn-outline btn-sm" data-act="clearshot">Remove</button>' : '') + '</div></div>';
     h += '<label class="fld chk"><input type="checkbox" data-p="shadow"' + (el.shadow !== false ? ' checked' : '') + '><span>Shadow</span></label>';
   } else if(el.type === 'image'){
@@ -481,6 +491,7 @@ $('#props').addEventListener('click', function(e){
   if(b.dataset.al){ alignSel(b.dataset.al); renderProps(); return; }
   if(b.dataset.align){ el.align = b.dataset.align; commit(); renderProps(); requestDraw(); return; }
   if(b.dataset.fc){ el.color = b.dataset.fc; commit(); renderProps(); requestDraw(); return; }
+  if(b.dataset.p3d){ var pv = b.dataset.p3d.split(',').map(Number); el.yaw = pv[0]; el.pitch = pv[1]; el.rot = pv[2]; el.shadow = true; commit(); renderProps(); requestDraw(); return; }
   var a = b.dataset.act;
   if(a === 'del') delSel(); else if(a === 'dup') dupSel();
   else if(a === 'front'){ selEls().forEach(function(x){ S.els.splice(S.els.indexOf(x), 1); S.els.push(x); }); commit(); requestDraw(); }
@@ -556,7 +567,7 @@ function renderPanelBase(){
     var it = function(kind, label, icon, extra, gid){ return '<button type="button" class="pitem" draggable="true" data-kind="' + kind + '"' + (extra ? ' data-shape="' + extra + '"' : '') + (gid ? ' data-gid="' + gid + '"' : '') + '>' + ICON[icon] + '<span>' + label + '</span></button>'; };
     var gr = SM.GRAPHICS.length ? libUI('gfx', SM.GRAPHICS, function(g){ return '<button type="button" class="pitem gfx" draggable="true" data-kind="graphic" data-gid="' + esc(g.id) + '" data-hay="' + esc(g.hay) + '" data-group="' + esc(g.group) + '" data-type="' + g.type + '"><img src="assets/graphics/' + esc(g.src) + '" alt="' + esc(g.name || g.id) + '" loading="lazy"><span>' + esc(g.name || g.id) + '</span></button>'; }, {types: [['all', 'All'], ['sticker', 'Stickers'], ['element', 'Elements']], grid: 'pgrid'}) : '';
     p.innerHTML = '<p class="hint">Drag an item onto a slide, or tap it to add it to the current slide. Double-click text on a slide to type on it.</p><div class="sub-title">Devices</div><div class="pgrid">' +
-      it('phone', 'iPhone', 'phone') + it('android', 'Android', 'android') + it('tablet', 'Tablet', 'tablet') + it('3d', '3D phone', 'cube3d') + it('laptop', 'Laptop', 'laptop') + it('browser', 'Browser', 'browser') +
+      it('phone', 'iPhone', 'phone') + it('android', 'Android', 'android') + it('tablet', 'Tablet', 'tablet') + it('3d', '3D phone', 'cube3d') + it('duophone', '2-Phone hero', 'phone') + it('laptop', 'Laptop', 'laptop') + it('browser', 'Browser', 'browser') +
       '</div><div class="sub-title" style="margin-top:18px">Text and images</div><div class="pgrid">' + it('headline', 'Headline', 'title') + it('text', 'Text', 'text') + it('badge', 'Badge', 'badge') + it('image', 'Image', 'image') + it('appicon', 'App icon', 'appicon') +
       '</div><div class="sub-title" style="margin-top:18px">Shapes</div><div class="pgrid">' + SM.SHAPES.map(function(s){ return it('shape', s.name, s.id, s.id); }).join('') + '</div>' +
       (gr ? '<div class="sub-title" style="margin-top:18px">Stickers and elements</div>' + gr : '');
@@ -571,10 +582,14 @@ function renderPanelBase(){
     var colourUI = '<div class="sub-title" style="margin-top:18px">Plain colour or gradient</div><div class="colrow"><label class="fld col"><span>Solid</span><input type="color" id="bgSolid" value="' + hex(isSlide ? sol : '#ffffff') + '"></label>' +
       '<label class="fld col"><span>From</span><input type="color" id="bgG1" value="' + hex(g1) + '"></label><label class="fld col"><span>To</span><input type="color" id="bgG2" value="' + hex(g2) + '"></label>' +
       '<label class="fld"><span>Angle</span><input type="range" id="bgGA" min="0" max="360" step="5" value="' + ga + '"></label></div><div class="btn-row"><button type="button" class="btn btn-soft btn-sm" id="bgSolidGo">Use solid</button><button type="button" class="btn btn-soft btn-sm" id="bgGradGo">Use gradient</button></div>';
+    var curBgObj = isSlide ? (own || {}) : S.bg;
+    var fxUI = '<div class="sub-title" style="margin-top:16px">Effects (Blur &amp; Film grain)</div><div class="colrow">' +
+      '<label class="fld"><span>Blur</span><input type="range" id="bgBlur" min="0" max="30" step="1" value="' + (curBgObj.blur || 0) + '"><output>' + (curBgObj.blur || 0) + '</output></label>' +
+      '<label class="fld"><span>Grain</span><input type="range" id="bgGrain" min="0" max="100" step="5" value="' + (curBgObj.grain || 0) + '"><output>' + (curBgObj.grain || 0) + '</output></label></div>';
     p.innerHTML = scopeUI + (isSlide ? '<p class="hint" style="margin-top:12px">This slide gets its own background. The other slides keep the flowing one.' + (own ? '</p><button type="button" class="btn btn-outline btn-sm" id="bgReset">Back to flowing background</button>' : '</p>') : '') +
       '<div class="sub-title" style="margin-top:16px">Colours</div><div class="pals">' + pals + '</div><div class="sub-title" style="margin-top:18px">Pattern</div><div class="bggrid">' + pats + '</div>' +
       (isSlide ? '' : '<label class="fld wide" style="margin-top:16px"><span>One pattern flows into another</span><select id="bgFlow">' + flow + '</select></label>') +
-      '<div class="btn-row" style="margin-top:12px"><button type="button" class="btn btn-soft btn-sm" id="bgShuffle">' + ICON.shuffle + 'Shuffle</button><button type="button" class="btn btn-outline btn-sm" id="bgUpload">' + ICON.up + 'Upload background</button></div>' + colourUI + cb;
+      '<div class="btn-row" style="margin-top:12px"><button type="button" class="btn btn-soft btn-sm" id="bgShuffle">' + ICON.shuffle + 'Shuffle</button><button type="button" class="btn btn-outline btn-sm" id="bgUpload">' + ICON.up + 'Upload background</button></div>' + fxUI + colourUI + cb;
     $$('.bgc canvas', p).forEach(function(c){ var k = 80 / 2796, bm = SM.bgBitmap({a: c.dataset.id, b: 'none', pal: palIdx, seed: S.bg.seed}, 3 * 1290, 2796, 1290, {x0: 0, w: 3 * 1290}, k); c.getContext('2d').drawImage(bm, 0, 0, 120, 80); });
   } else if(tab === 'ph'){
     var ft = SM.FRAME_TYPES.filter(function(f){ return f.id !== 'plain' || true; }).map(function(f){ return '<button type="button" class="chip' + (f.id === S.frameType ? ' on' : '') + '" data-ft="' + f.id + '">' + f.name + '</button>'; }).join('') + SM.CUSTOM_FRAMES.map(function(f){ return '<button type="button" class="chip' + ('custom:' + f.id === S.frameType ? ' on' : '') + '" data-ft="custom:' + f.id + '">' + esc(f.name || f.id) + '</button>'; }).join('');
@@ -652,7 +667,17 @@ $('#panelBody').addEventListener('drop', function(e){
 });
 $('#panelBody').addEventListener('dragend', function(){ layerDrag = null; });
 $('#panelBody').addEventListener('click', function(e){ if(e.target.closest('#dropZone') && !e.target.closest('button')) pickFiles(true, addShots); });
-$('#panelBody').addEventListener('input', function(e){ if(e.target.id === 'bgGA' && bgScope === 'slide' && slideSpec() && slideSpec().type === 'grad'){ slideSpec().angle = +e.target.value; requestDraw(); } });
+$('#panelBody').addEventListener('input', function(e){
+  var t = e.target;
+  if(t.id === 'bgGA' && bgScope === 'slide' && slideSpec() && slideSpec().type === 'grad'){ slideSpec().angle = +t.value; requestDraw(); }
+  else if(t.id === 'bgBlur' || t.id === 'bgGrain'){
+    var k = t.id === 'bgBlur' ? 'blur' : 'grain', v = +t.value;
+    if(t.nextElementSibling) t.nextElementSibling.textContent = v;
+    if(bgScope === 'slide'){ var sp = slideSpec() || {type: 'pat', a: S.bg.a || 'mesh', pal: S.bg.pal, seed: S.bg.seed}; sp[k] = v; S.slideBg[S.cur] = sp; }
+    else { S.bg[k] = v; }
+    SM.clearBgCache(); requestDraw();
+  }
+});
 
 /* ---------- toolbar ---------- */
 function syncToolbar(){

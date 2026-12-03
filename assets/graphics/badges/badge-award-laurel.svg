@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="240" height="120">
+  <g fill="none" stroke="#FBBF24" stroke-width="4" stroke-linecap="round">
+    <path d="M56,96 C32,78 28,44 48,22"/>
+    <path d="M184,96 C208,78 212,44 192,22"/>
+  </g>
+  <g fill="#FBBF24">
+    <ellipse cx="36" cy="76" rx="8" ry="4" transform="rotate(-35 36 76)"/>
+    <ellipse cx="30" cy="58" rx="8" ry="4" transform="rotate(-15 30 58)"/>
+    <ellipse cx="34" cy="40" rx="8" ry="4" transform="rotate(15 34 40)"/>
+    <ellipse cx="44" cy="24" rx="8" ry="4" transform="rotate(35 44 24)"/>
+    <ellipse cx="204" cy="76" rx="8" ry="4" transform="rotate(35 204 76)"/>
+    <ellipse cx="210" cy="58" rx="8" ry="4" transform="rotate(15 210 58)"/>
+    <ellipse cx="206" cy="40" rx="8" ry="4" transform="rotate(-15 206 40)"/>
+    <ellipse cx="196" cy="24" rx="8" ry="4" transform="rotate(-35 196 24)"/>
+  </g>
+  <text x="120" y="54" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="26" fill="#FFFFFF">#1 APP</text>
+  <text x="120" y="78" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="600" font-size="13" fill="#FDE68A" letter-spacing="1.5">TOP RATED</text>
+</svg>

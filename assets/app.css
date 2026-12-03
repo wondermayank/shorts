@@ -45,7 +45,7 @@ body{padding-bottom:0}
 .opt h3{font-size:22px;font-weight:800;color:var(--ink)}
 .opt p{font-size:15px;line-height:1.55}
 .opt .go{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--primary);font-size:15px}
-.opt .tagpill{position:absolute;top:18px;right:18px;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,#573AFC,#60A5FA);padding:5px 11px;border-radius:999px}
+.opt .tagpill{position:absolute;top:18px;right:18px;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,#2563EB,#60A5FA);padding:5px 11px;border-radius:999px}
 @media(max-width:900px){.opts{grid-template-columns:1fr}}
 /* feature cards */
 .feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
@@ -54,7 +54,7 @@ body{padding-bottom:0}
 .card p{font-size:15px;line-height:1.6}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;counter-reset:s}
 .step{counter-increment:s;position:relative;padding-top:6px}
-.step:before{content:counter(s);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;font-weight:800;color:#fff;background:linear-gradient(135deg,#573AFC,#60A5FA);box-shadow:0 8px 18px color-mix(in srgb,var(--primary) 40%,transparent);margin-bottom:14px}
+.step:before{content:counter(s);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;font-weight:800;color:#fff;background:linear-gradient(135deg,#2563EB,#60A5FA);box-shadow:0 8px 18px color-mix(in srgb,var(--primary) 40%,transparent);margin-bottom:14px}
 .step h3{font-size:18px;color:var(--ink);margin-bottom:6px}
 /* faq */
 .faq{max-width:780px;margin:0 auto;display:grid;gap:12px}
@@ -85,11 +85,28 @@ body{padding-bottom:0}
 .tpl .use{font-size:13px;font-weight:700;color:var(--primary);background:var(--primary-soft);padding:8px 14px;border-radius:999px;white-space:nowrap}
 .empty{text-align:center;padding:60px 0;color:var(--muted)}
 /* editor */
-.ed{display:grid;grid-template-columns:372px minmax(0,1fr);grid-template-areas:"pn tb" "pn tb2" "pn st" "pn pr";gap:20px;align-items:start;padding:22px 0 64px}
-.toolbar{grid-area:tb;display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;padding:14px 16px;border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--e-md)}
-.stage-card{grid-area:st;border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--e-md);padding:14px;min-width:0}
-.props{grid-area:pr;border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--e-md);padding:16px 18px}
-.panel{grid-area:pn;border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--e-md);position:sticky;top:92px;max-height:calc(100vh - 110px);display:flex;flex-direction:column;overflow:hidden}
+.ed{display:grid;grid-template-columns:372px minmax(0,1fr);grid-template-areas:"pn tb" "pn tb2" "pn st" "pn pr";gap:18px;align-items:start;padding:22px 0 64px}
+.toolbar{grid-area:tb;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:12px 16px;border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--e-md);border:1px solid var(--hairline)}
+.tb2{grid-area:tb2}
+.stage-card{grid-area:st;border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--e-md);border:1px solid var(--hairline);padding:16px;min-width:0}
+.props{grid-area:pr;border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--e-md);border:1px solid var(--hairline);padding:16px 18px}
+.panel{grid-area:pn;border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--e-md);border:1px solid var(--hairline);position:sticky;top:92px;max-height:calc(100vh - 110px);display:flex;flex-direction:column;overflow:hidden}
+/* Neumorphic polish & alignment */
+.toolbar select,.props select,.panel select,.fld input[type="text"],.fld input[type="number"]{background:var(--canvas);box-shadow:var(--e-pressed);border:1px solid var(--hairline);border-radius:12px;min-height:38px;padding:0 10px;color:var(--ink)}
+.mini{box-shadow:var(--e-sm);background:var(--surface);border:1px solid var(--hairline)}
+.mini.tog.on,.tab.on,.chip.on{box-shadow:var(--e-pressed);background:var(--primary-soft);color:var(--primary)}
+.colrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;align-items:end;margin:10px 0}
+.colrow .fld{min-width:0}
+.colrow input[type="range"]{width:100%;min-width:0;accent-color:var(--primary)}
+.slide-ops,.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+/* Intro.js White & Blue Neumorphism theme */
+.introjs-tooltip{background:var(--surface)!important;color:var(--body-c)!important;border-radius:22px!important;box-shadow:var(--e-lg)!important;border:1px solid var(--hairline)!important;padding:18px 20px!important;max-width:360px!important;font-family:var(--font)!important}
+.introjs-tooltip-title{color:var(--ink)!important;font-weight:800!important;font-size:16px!important}
+.introjs-tooltiptext{font-size:14px!important;line-height:1.55!important;color:var(--body-c)!important;padding:8px 0 12px!important}
+.introjs-button{background:var(--surface)!important;color:var(--ink)!important;border:1px solid var(--hairline)!important;border-radius:999px!important;box-shadow:var(--e-sm)!important;text-shadow:none!important;font-family:var(--font)!important;font-weight:600!important;padding:7px 14px!important}
+.introjs-nextbutton,.introjs-donebutton{background:var(--primary)!important;color:#fff!important;border-color:transparent!important}
+.introjs-progressbar{background-color:var(--primary)!important}
+.introjs-helperLayer{border-radius:18px!important;box-shadow:0 0 0 2px var(--primary),0 0 0 5000px var(--scrim)!important}
 .tabs{display:flex;gap:4px;padding:10px;border-bottom:1px solid var(--hairline)}
 .tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 2px;border-radius:14px;font-size:11.5px;font-weight:700;color:var(--muted);transition:background .2s,color .2s}
 .tab svg{width:22px;height:22px}

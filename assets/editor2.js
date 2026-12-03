@@ -188,15 +188,34 @@ function iconCanvas(size){
   var o = Object.assign({c1: '#573AFC', c2: '#60A5FA', imgId: null}, el || {}, {w: size * .88, shadow: false});
   x.translate(size / 2, size / 2); SM.drawAppIcon(x, o, {s: size / 100}); return c;
 }
+function buildFeatureGraphic(name, sub){
+  var c = document.createElement('canvas'); c.width = 1024; c.height = 500;
+  var x = c.getContext('2d'), sc = Ed.scene(), pal = SM.PALS[sc.bg.pal] || SM.PALS[0];
+  var bg = SM.bgBitmap(sc.bg, 1024, 500, 1024, {x0: 0, w: 1024}, 1);
+  x.drawImage(bg, 0, 0, 1024, 500);
+  x.save(); x.drawImage(iconCanvas(168), 68, 166); x.restore();
+  x.fillStyle = pal.text || '#FFFFFF'; x.textBaseline = 'middle';
+  x.font = '800 54px Inter, system-ui, sans-serif';
+  x.fillText(String(name || 'My App').slice(0, 26), 272, 214);
+  x.globalAlpha = 0.86; x.font = '600 28px Inter, system-ui, sans-serif';
+  x.fillText(String(sub || '').slice(0, 44), 272, 282);
+  x.globalAlpha = 1; return c;
+}
 function buildStore(){
   var name = $('#stName').value || 'My App', sub = $('#stSub').value || 'Simple, fast and made for you', ios = store.kind === 'ios';
   $$('#stKind button').forEach(function(b){ b.classList.toggle('on', b.dataset.k === store.kind); });
   var box = $('#stView'); box.className = 'stview ' + store.kind;
   var strip = ''; for(var i = 0; i < S.n; i++) strip += '<canvas class="stshot" data-i="' + i + '"></canvas>';
-  box.innerHTML = '<div class="sthead"><canvas class="sticon" width="160" height="160"></canvas><div class="stmeta"><b>' + esc(name) + '</b><span>' + esc(sub) + '</span><div class="stact">' + (ios ? '<em>GET</em><u>In-App Purchases</u>' : '<em>Install</em><u>Contains ads</u>') + '</div></div></div>' +
+  var featHtml = !ios ? '<div style="margin-bottom:14px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><small style="opacity:.75;font-weight:600">Play Store Feature Graphic (1024&times;500)</small><button type="button" class="btn btn-soft btn-sm" id="stFeatDl">Download 1024&times;500</button></div><canvas id="stFeatCv" width="1024" height="500" style="width:100%;height:auto;border-radius:12px;display:block"></canvas></div>' : '';
+  box.innerHTML = featHtml + '<div class="sthead"><canvas class="sticon" width="160" height="160"></canvas><div class="stmeta"><b>' + esc(name) + '</b><span>' + esc(sub) + '</span><div class="stact">' + (ios ? '<em>GET</em><u>In-App Purchases</u>' : '<em>Install</em><u>Contains ads</u>') + '</div></div></div>' +
     '<div class="stbar">' + (ios ? '<div><b>4.8</b><span>RATINGS</span></div><div><b>4+</b><span>AGE</span></div><div><b>#12</b><span>CHART</span></div>' : '<div><b>4.8 &#9733;</b><span>Rating</span></div><div><b>10K+</b><span>Downloads</span></div><div><b>3+</b><span>Rated for</span></div>') + '</div>' +
     '<div class="strip">' + strip + '</div>';
   $('.sticon', box).getContext('2d').drawImage(iconCanvas(160), 0, 0);
+  if(!ios){
+    var fcv = buildFeatureGraphic(name, sub), target = $('#stFeatCv');
+    if(target) target.getContext('2d').drawImage(fcv, 0, 0);
+    var dl = $('#stFeatDl'); if(dl) dl.onclick = function(){ fcv.toBlob(function(b){ if(b) Ed.save(b, 'play-feature-graphic-1024x500.png'); }); };
+  }
   var sc = Ed.scene(); SM.ensureFonts(S.els).then(function(){
     $$('.stshot', box).forEach(function(c){ var k = 300 / sc.W, i = +c.dataset.i; c.width = 300; c.height = Math.round(sc.H * k); SM.renderScene(c.getContext('2d'), sc, {x0: i * sc.W, w: sc.W}, k); });
     SM.clearBgCache();
@@ -205,7 +224,40 @@ function buildStore(){
 
 /* ================= wire up ================= */
 function on(id, fn){ var e = $('#' + id); if(e) e.addEventListener('click', fn); }
-on('btnSave', saveProject); on('btnOpen', pickProject);
+function applyBatchJson(cfg){
+  if(!cfg || typeof cfg !== 'object'){ Ed.toast('Invalid JSON preset'); return; }
+  if(cfg.appName && $('#stName')) $('#stName').value = cfg.appName;
+  if(cfg.subtitle && $('#stSub')) $('#stSub').value = cfg.subtitle;
+  if(cfg.bgPalette != null){ S.bg.pal = +cfg.bgPalette || 0; SM.clearBgCache(); }
+  if(cfg.frame){ S.frameType = cfg.frame; S.els.forEach(function(e){ if(e.type === 'device') e.frame = cfg.frame; }); }
+  var hs = headlines();
+  if(Array.isArray(cfg.headlines)){
+    cfg.headlines.forEach(function(h, i){
+      var el = hs[i]; if(!el) return;
+      if(typeof h === 'string') el.text = h;
+      else if(h){ if(h.title != null) el.text = h.title; if(h.sub != null) el.sub = h.sub; }
+    });
+  }
+  var loads = Array.isArray(cfg.screenshots) ? cfg.screenshots.map(function(src, i){
+    if(!src) return Promise.resolve();
+    var id = 'preset_shot_' + i + '_' + Date.now();
+    return SM.loadRepoImage(id, src).then(function(im){ if(im) S.shots[i] = id; });
+  }) : [];
+  Promise.all(loads).then(function(){
+    SM.ensureFonts(S.els).then(function(){ Ed.commit(); Ed.layoutStage(); Ed.renderPanel(); Ed.renderProps(); Ed.requestDraw(); Ed.toast('Batch JSON preset applied'); });
+  });
+}
+function pickBatchJson(){
+  var inp = document.createElement('input'); inp.type = 'file'; inp.accept = '.json,application/json';
+  inp.onchange = function(){
+    var f = inp.files[0]; if(!f) return;
+    var rd = new FileReader(); rd.onload = function(){ try{ applyBatchJson(JSON.parse(rd.result)); }catch(e){ Ed.toast('Could not parse JSON preset'); } };
+    rd.readAsText(f);
+  };
+  inp.click();
+}
+on('btnSave', saveProject); on('btnOpen', pickProject); on('btnImportJson', pickBatchJson);
+try{ var _qp = new URLSearchParams(location.search).get('preset'); if(_qp){ if(_qp[0] === '{') applyBatchJson(JSON.parse(_qp)); else fetch(_qp).then(function(r){ return r.json(); }).then(applyBatchJson).catch(function(){}); } }catch(e){}
 on('btnResize', function(){ buildResizeModal(); Ed.openModal('resizeModal'); }); on('resizeGo', runResize);
 on('btnTranslate', function(){ tr.rows = {}; buildTranslate(); Ed.openModal('trModal'); });
 on('trApply', applyLang); on('trExport', exportLangs); on('trAuto', autoTranslate);

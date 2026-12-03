@@ -193,12 +193,21 @@ function makeCanvas(w, h){ var cv = document.createElement('canvas'); cv.width =
 /* Returns a bitmap of the background for the given view of the panorama.
    view = {x0, w} in panorama units, s = pixels per unit. */
 var BGC = [];
+var _grainTile = null;
+function grainTile(){
+  if(_grainTile) return _grainTile;
+  var t = makeCanvas(128, 128), x = t.getContext('2d'), id = x.createImageData(128, 128), d = id.data;
+  for(var i = 0; i < d.length; i += 4){ var v = (Math.random() * 255) | 0; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; }
+  x.putImageData(id, 0, 0); return _grainTile = t;
+}
 SM.bgBitmap = function(bg, TW, H, W, view, s){
-  var key = [JSON.stringify(bg && bg.imgKey ? {k: bg.imgKey} : bg), TW, H, W, view.x0, view.w, s.toFixed(4)].join('|');
+  var key = [JSON.stringify(bg && bg.imgKey ? {k: bg.imgKey, bl: bg.blur || 0, gr: bg.grain || 0} : bg), TW, H, W, view.x0, view.w, s.toFixed(4)].join('|');
   for(var i = 0; i < BGC.length; i++) if(BGC[i].k === key){ var hit = BGC.splice(i, 1)[0]; BGC.push(hit); return hit.cv; }
   var cv = makeCanvas(view.w * s, H * s), c = cv.getContext('2d');
   c.setTransform(s, 0, 0, s, -view.x0 * s, 0);
   var p = SM.PALS[bg.pal] || SM.PALS[0];
+  var bl = bg.blur ? Math.max(0, Math.min(40, +bg.blur)) : 0;
+  if(bl){ c.save(); c.filter = 'blur(' + (bl * s).toFixed(1) + 'px)'; }
   if(bg.img && SM.IMGS[bg.img]){
     var im = SM.IMGS[bg.img], k = Math.max(TW / im.width, H / im.height), dw = im.width * k, dh = im.height * k;
     c.drawImage(im, (TW - dw) / 2, (H - dh) / 2, dw, dh);
@@ -217,6 +226,14 @@ SM.bgBitmap = function(bg, TW, H, W, view, s){
       });
       c.setTransform(1, 0, 0, 1, 0, 0); c.drawImage(A, 0, 0); c.drawImage(B, 0, 0);
     } else paintPattern(c, bg.a || 'mesh', TW, H, W, p, bg.seed || 1);
+  }
+  if(bl) c.restore();
+  if(bg.grain && +bg.grain > 0){
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0);
+    c.globalAlpha = Math.min(0.45, (+bg.grain) / 220);
+    c.fillStyle = c.createPattern(grainTile(), 'repeat');
+    c.fillRect(0, 0, cv.width, cv.height);
+    c.restore();
   }
   BGC.push({k: key, cv: cv}); if(BGC.length > 14) BGC.shift();
   return cv;

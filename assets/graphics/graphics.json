@@ -998,5 +998,90 @@
     "id": "element-desert-cactus-illustration",
     "name": "Desert Cactus Illustration",
     "src": "elements/element-desert-cactus-illustration.svg"
+  },
+  {
+    "id": "coolshape-star-1",
+    "name": "Cool Star 1",
+    "src": "shapes/coolshape-star-1.svg"
+  },
+  {
+    "id": "coolshape-star-3",
+    "name": "Cool Star 3",
+    "src": "shapes/coolshape-star-3.svg"
+  },
+  {
+    "id": "coolshape-flower-1",
+    "name": "Cool Flower 1",
+    "src": "shapes/coolshape-flower-1.svg"
+  },
+  {
+    "id": "coolshape-flower-4",
+    "name": "Cool Flower 4",
+    "src": "shapes/coolshape-flower-4.svg"
+  },
+  {
+    "id": "coolshape-moon-1",
+    "name": "Cool Moon 1",
+    "src": "shapes/coolshape-moon-1.svg"
+  },
+  {
+    "id": "coolshape-moon-3",
+    "name": "Cool Moon 3",
+    "src": "shapes/coolshape-moon-3.svg"
+  },
+  {
+    "id": "coolshape-ellipse-1",
+    "name": "Cool Ellipse 1",
+    "src": "shapes/coolshape-ellipse-1.svg"
+  },
+  {
+    "id": "coolshape-ellipse-4",
+    "name": "Cool Ellipse 4",
+    "src": "shapes/coolshape-ellipse-4.svg"
+  },
+  {
+    "id": "coolshape-polygon-1",
+    "name": "Cool Polygon 1",
+    "src": "shapes/coolshape-polygon-1.svg"
+  },
+  {
+    "id": "coolshape-triangle-1",
+    "name": "Cool Triangle 1",
+    "src": "shapes/coolshape-triangle-1.svg"
+  },
+  {
+    "id": "coolshape-misc-1",
+    "name": "Cool Abstract 1",
+    "src": "shapes/coolshape-misc-1.svg"
+  },
+  {
+    "id": "coolshape-wheel-1",
+    "name": "Cool Wheel 1",
+    "src": "shapes/coolshape-wheel-1.svg"
+  },
+  {
+    "id": "badge-5-stars",
+    "name": "5-Star Rating",
+    "src": "badges/badge-5-stars.svg"
+  },
+  {
+    "id": "badge-award-laurel",
+    "name": "#1 App Award Laurel",
+    "src": "badges/badge-award-laurel.svg"
+  },
+  {
+    "id": "badge-editors-choice",
+    "name": "Editor's Choice",
+    "src": "badges/badge-editors-choice.svg"
+  },
+  {
+    "id": "badge-google-play",
+    "name": "Get It On Google Play",
+    "src": "badges/badge-google-play.svg"
+  },
+  {
+    "id": "badge-app-store",
+    "name": "Download on App Store",
+    "src": "badges/badge-app-store.svg"
   }
 ]
