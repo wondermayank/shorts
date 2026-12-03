@@ -46,5 +46,389 @@
       "h": 0.9324,
       "r": 0.0183
     }
+  },
+  {
+    "id": "pixel-8",
+    "name": "Pixel 8",
+    "src": "pixel-8.webp",
+    "screen": {
+      "x": 0.1211,
+      "y": 0.0584,
+      "w": 0.7578,
+      "h": 0.8802,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "pixel-8-pro",
+    "name": "Pixel 8 Pro",
+    "src": "pixel-8-pro.webp",
+    "screen": {
+      "x": 0.1129,
+      "y": 0.0539,
+      "w": 0.7742,
+      "h": 0.8906,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "pixel-9-pro-xl",
+    "name": "Pixel 9 Pro XL",
+    "src": "pixel-9-pro-xl.webp",
+    "screen": {
+      "x": 0.101,
+      "y": 0.0428,
+      "w": 0.7981,
+      "h": 0.9141,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "pixel-tablet",
+    "name": "Pixel Tablet",
+    "src": "pixel-tablet.webp",
+    "screen": {
+      "x": 0.0636,
+      "y": 0.0939,
+      "w": 0.8729,
+      "h": 0.8123,
+      "r": 0.018
+    }
+  },
+  {
+    "id": "samsung-galaxy-tab-s11-ultra",
+    "name": "Samsung Galaxy Tab S11 Ultra",
+    "src": "samsung-galaxy-tab-s11-ultra.webp",
+    "screen": {
+      "x": 0.0595,
+      "y": 0.0899,
+      "w": 0.881,
+      "h": 0.8221,
+      "r": 0.018
+    }
+  },
+  {
+    "id": "ipad-air-10-9-m1",
+    "name": "iPad Air - 10.9 M1",
+    "src": "ipad-air-10-9-m1.webp",
+    "screen": {
+      "x": 0.098,
+      "y": 0.0725,
+      "w": 0.8039,
+      "h": 0.8551,
+      "r": 0.018
+    }
+  },
+  {
+    "id": "ipad-air-11-m2-m3",
+    "name": "iPad Air 11 M2 & M3",
+    "src": "ipad-air-11-m2-m3.webp",
+    "screen": {
+      "x": 0.0462,
+      "y": 0.0638,
+      "w": 0.9077,
+      "h": 0.8723,
+      "r": 0.018
+    }
+  },
+  {
+    "id": "ipad-air-13-m2-m3",
+    "name": "iPad Air 13 M2 & M3",
+    "src": "ipad-air-13-m2-m3.webp",
+    "screen": {
+      "x": 0.0341,
+      "y": 0.0445,
+      "w": 0.9318,
+      "h": 0.911,
+      "r": 0.018
+    }
+  },
+  {
+    "id": "ipad-pro-11-a12x-to-m2",
+    "name": "iPad Pro 11 A12X to M2",
+    "src": "ipad-pro-11-a12x-to-m2.webp",
+    "screen": {
+      "x": 0.0717,
+      "y": 0.0967,
+      "w": 0.8565,
+      "h": 0.8066,
+      "r": 0.018
+    }
+  },
+  {
+    "id": "ipad-pro-11-m4-m5",
+    "name": "iPad Pro 11 M4 & M5",
+    "src": "ipad-pro-11-m4-m5.webp",
+    "screen": {
+      "x": 0.0382,
+      "y": 0.0535,
+      "w": 0.9237,
+      "h": 0.8929,
+      "r": 0.018
+    }
+  },
+  {
+    "id": "ipad-pro-13-a12x-to-m2",
+    "name": "iPad Pro 13 A12X to M2",
+    "src": "ipad-pro-13-a12x-to-m2.webp",
+    "screen": {
+      "x": 0.0639,
+      "y": 0.0817,
+      "w": 0.8723,
+      "h": 0.8366,
+      "r": 0.018
+    }
+  },
+  {
+    "id": "ipad-pro-13-m4-m5",
+    "name": "iPad Pro 13 M4 & M5",
+    "src": "ipad-pro-13-m4-m5.webp",
+    "screen": {
+      "x": 0.0339,
+      "y": 0.0442,
+      "w": 0.9322,
+      "h": 0.9117,
+      "r": 0.018
+    }
+  },
+  {
+    "id": "ipad-mini-8-3-a17-pro",
+    "name": "iPad mini 8.3 A17 Pro",
+    "src": "ipad-mini-8-3-a17-pro.webp",
+    "screen": {
+      "x": 0.0754,
+      "y": 0.1065,
+      "w": 0.8492,
+      "h": 0.7876,
+      "r": 0.018
+    }
+  },
+  {
+    "id": "iphone-11",
+    "name": "iPhone 11",
+    "src": "iphone-11.webp",
+    "screen": {
+      "x": 0.086,
+      "y": 0.0525,
+      "w": 0.827,
+      "h": 0.895,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-11-pro",
+    "name": "iPhone 11 Pro",
+    "src": "iphone-11-pro.webp",
+    "screen": {
+      "x": 0.1487,
+      "y": 0.065,
+      "w": 0.7025,
+      "h": 0.8693,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-11-pro-max",
+    "name": "iPhone 11 Pro Max",
+    "src": "iphone-11-pro-max.webp",
+    "screen": {
+      "x": 0.1125,
+      "y": 0.052,
+      "w": 0.775,
+      "h": 0.8953,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-12-pro-max",
+    "name": "iPhone 12 Pro Max",
+    "src": "iphone-12-pro-max.webp",
+    "screen": {
+      "x": 0.1188,
+      "y": 0.0629,
+      "w": 0.7625,
+      "h": 0.8741,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-13",
+    "name": "iPhone 13",
+    "src": "iphone-13.webp",
+    "screen": {
+      "x": 0.1274,
+      "y": 0.0682,
+      "w": 0.7452,
+      "h": 0.8636,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-13-mini",
+    "name": "iPhone 13 mini",
+    "src": "iphone-13-mini.webp",
+    "screen": {
+      "x": 0.0781,
+      "y": 0.0394,
+      "w": 0.8438,
+      "h": 0.9213,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-14-pro-max",
+    "name": "iPhone 14 Pro Max",
+    "src": "iphone-14-pro-max.webp",
+    "screen": {
+      "x": 0.0678,
+      "y": 0.0334,
+      "w": 0.8658,
+      "h": 0.9332,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-15",
+    "name": "iPhone 15",
+    "src": "iphone-15.webp",
+    "screen": {
+      "x": 0.0846,
+      "y": 0.0429,
+      "w": 0.8309,
+      "h": 0.9142,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-15-pro-max",
+    "name": "iPhone 15 Pro Max",
+    "src": "iphone-15-pro-max.webp",
+    "screen": {
+      "x": 0.0664,
+      "y": 0.0334,
+      "w": 0.8658,
+      "h": 0.9332,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-16",
+    "name": "iPhone 16",
+    "src": "iphone-16.webp",
+    "screen": {
+      "x": 0.0725,
+      "y": 0.0363,
+      "w": 0.855,
+      "h": 0.9274,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-16-plus",
+    "name": "iPhone 16 Plus",
+    "src": "iphone-16-plus.webp",
+    "screen": {
+      "x": 0.0671,
+      "y": 0.0334,
+      "w": 0.8658,
+      "h": 0.9332,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-16-pro",
+    "name": "iPhone 16 Pro",
+    "src": "iphone-16-pro.webp",
+    "screen": {
+      "x": 0.0711,
+      "y": 0.0354,
+      "w": 0.8578,
+      "h": 0.9291,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-16-pro-max",
+    "name": "iPhone 16 Pro Max",
+    "src": "iphone-16-pro-max.webp",
+    "screen": {
+      "x": 0.0658,
+      "y": 0.0326,
+      "w": 0.8684,
+      "h": 0.9348,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-17-pro-max",
+    "name": "iPhone 17 Pro Max",
+    "src": "iphone-17-pro-max.webp",
+    "screen": {
+      "x": 0.0658,
+      "y": 0.0326,
+      "w": 0.8684,
+      "h": 0.9348,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-6s",
+    "name": "iPhone 6s",
+    "src": "iphone-6s.webp",
+    "screen": {
+      "x": 0.1212,
+      "y": 0.1551,
+      "w": 0.7576,
+      "h": 0.6898,
+      "r": 0.0
+    }
+  },
+  {
+    "id": "iphone-8",
+    "name": "iPhone 8",
+    "src": "iphone-8.webp",
+    "screen": {
+      "x": 0.1053,
+      "y": 0.1478,
+      "w": 0.7895,
+      "h": 0.7043,
+      "r": 0.0
+    }
+  },
+  {
+    "id": "iphone-8-plus",
+    "name": "iPhone 8 Plus",
+    "src": "iphone-8-plus.webp",
+    "screen": {
+      "x": 0.1218,
+      "y": 0.133,
+      "w": 0.7564,
+      "h": 0.734,
+      "r": 0.0
+    }
+  },
+  {
+    "id": "iphone-air",
+    "name": "iPhone Air",
+    "src": "iphone-air.webp",
+    "screen": {
+      "x": 0.0671,
+      "y": 0.0334,
+      "w": 0.8658,
+      "h": 0.9332,
+      "r": 0.04
+    }
+  },
+  {
+    "id": "iphone-xs",
+    "name": "iPhone XS",
+    "src": "iphone-xs.webp",
+    "screen": {
+      "x": 0.0939,
+      "y": 0.0448,
+      "w": 0.8123,
+      "h": 0.9103,
+      "r": 0.04
+    }
   }
 ]

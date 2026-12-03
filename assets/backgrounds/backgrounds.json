@@ -248,5 +248,65 @@
     "id": "okay-velvet",
     "name": "Okaybabe Velvet",
     "src": "okay-velvet.webp"
+  },
+  {
+    "id": "bg-shotcandy-candy-chrome",
+    "name": "Candy Chrome",
+    "src": "bg-shotcandy-candy-chrome.webp"
+  },
+  {
+    "id": "bg-shotcandy-ember-night",
+    "name": "Ember Night",
+    "src": "bg-shotcandy-ember-night.webp"
+  },
+  {
+    "id": "bg-shotcandy-fern-mist",
+    "name": "Fern Mist",
+    "src": "bg-shotcandy-fern-mist.webp"
+  },
+  {
+    "id": "bg-shotcandy-grape-aurora",
+    "name": "Grape Aurora",
+    "src": "bg-shotcandy-grape-aurora.webp"
+  },
+  {
+    "id": "bg-shotcandy-gummy-blobs",
+    "name": "Gummy Blobs",
+    "src": "bg-shotcandy-gummy-blobs.webp"
+  },
+  {
+    "id": "bg-shotcandy-lilac-clouds",
+    "name": "Lilac Clouds",
+    "src": "bg-shotcandy-lilac-clouds.webp"
+  },
+  {
+    "id": "bg-shotcandy-midnight-bloom",
+    "name": "Midnight Bloom",
+    "src": "bg-shotcandy-midnight-bloom.webp"
+  },
+  {
+    "id": "bg-shotcandy-mint-ripple",
+    "name": "Mint Ripple",
+    "src": "bg-shotcandy-mint-ripple.webp"
+  },
+  {
+    "id": "bg-shotcandy-paper-waves",
+    "name": "Paper Waves",
+    "src": "bg-shotcandy-paper-waves.webp"
+  },
+  {
+    "id": "bg-shotcandy-peach-dunes",
+    "name": "Peach Dunes",
+    "src": "bg-shotcandy-peach-dunes.webp"
+  },
+  {
+    "id": "bg-shotcandy-strawberry-satin",
+    "name": "Strawberry Satin",
+    "src": "bg-shotcandy-strawberry-satin.webp"
+  },
+  {
+    "id": "bg-shotcandy-tangerine-grain",
+    "name": "Tangerine Grain",
+    "src": "bg-shotcandy-tangerine-grain.webp"
   }
 ]
