@@ -5,8 +5,8 @@
  "start_url": "make.html",
  "scope": "./",
  "display": "standalone",
- "background_color": "#F4F1FC",
- "theme_color": "#573AFC",
+ "background_color": "#EEF3FA",
+ "theme_color": "#2563EB",
  "lang": "en-IN",
  "icons": [
   {

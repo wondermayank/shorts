@@ -93,11 +93,17 @@ function draw(){
     for(var gy = 0, iy = 0; gy <= S.H + 1; gy += st, iy++){ ctx.strokeStyle = iy % 4 === 0 ? 'rgba(96,165,250,.55)' : 'rgba(96,165,250,.22)'; ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(TW, gy); ctx.stroke(); }
     ctx.restore();
   }
+  if(UI.safe){
+    ctx.save(); ctx.strokeStyle = 'rgba(37,99,235,.55)'; ctx.lineWidth = 2 * u; ctx.setLineDash([12 * u, 10 * u]);
+    var mx = S.W * .05, my = S.H * .07;
+    for(var si = 0; si < S.n; si++){ ctx.strokeRect(si * S.W + mx, my, S.W - mx * 2, S.H - my * 2); }
+    ctx.restore();
+  }
   ctx.save(); ctx.setLineDash([22 * u, 18 * u]); ctx.lineWidth = 3 * u; ctx.strokeStyle = 'rgba(120,108,180,.7)';
   for(var i = 1; i < S.n; i++){ ctx.beginPath(); ctx.moveTo(i * S.W, 0); ctx.lineTo(i * S.W, S.H); ctx.stroke(); }
   ctx.restore();
   for(var j = 0; j < S.n; j++){
-    var r = 10 * u; ctx.save(); ctx.globalAlpha = j === S.cur ? 1 : .8; ctx.fillStyle = j === S.cur ? '#573AFC' : 'rgba(43,38,64,.55)'; SM.rr(ctx, j * S.W + 10 * u, 10 * u, r * 2.6, r * 1.7, r * .85); ctx.fill();
+    var r = 10 * u; ctx.save(); ctx.globalAlpha = j === S.cur ? 1 : .8; ctx.fillStyle = j === S.cur ? '#2563EB' : 'rgba(15,35,71,.55)'; SM.rr(ctx, j * S.W + 10 * u, 10 * u, r * 2.6, r * 1.7, r * .85); ctx.fill();
     ctx.fillStyle = '#fff'; ctx.font = '700 ' + (r * 1.05) + 'px Inter, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(j + 1), j * S.W + 10 * u + r * 1.3, 10 * u + r * .85); ctx.restore();
   }
   guides.forEach(function(g){ ctx.save(); ctx.strokeStyle = '#FF4D9D'; ctx.lineWidth = 2 * u; ctx.beginPath(); if(g.x != null){ ctx.moveTo(g.x, 0); ctx.lineTo(g.x, S.H); } else { ctx.moveTo(0, g.y); ctx.lineTo(TW, g.y); } ctx.stroke(); ctx.restore(); });
@@ -436,7 +442,7 @@ function renderProps(soft){
     h += rng('Size', 'size', 20, 260, 1, el.size) + rng('Width', 'w', 200, S.W * 2, 5, el.w);
     h += '<label class="fld"><span>Font</span><select data-p="font">' + fontSelect(el.font || 'Inter') + '</select></label>';
     h += '<label class="fld"><span>Weight</span><select data-p="weight">' + [400, 600, 700, 800].map(function(w){ return '<option value="' + w + '"' + (+el.weight === w ? ' selected' : '') + '>' + w + '</option>'; }).join('') + '</select></label>';
-    h += col('Colour', 'color', hex(el.color)); h += '<div class="fld"><span>Align</span><div class="seg">' + ['left', 'center', 'right'].map(function(a){ return '<button type="button" class="' + (el.align === a ? 'on' : '') + '" data-align="' + a + '">' + ICON['align_' + a[0]] + '</button>'; }).join('') + '</div></div>';
+    h += col('Colour', 'color', hex(el.color)) + '<div class="fld"><span>Auto contrast</span><button type="button" class="btn btn-soft btn-sm" data-act="autocontrast">Match background</button></div>'; h += '<div class="fld"><span>Align</span><div class="seg">' + ['left', 'center', 'right'].map(function(a){ return '<button type="button" class="' + (el.align === a ? 'on' : '') + '" data-align="' + a + '">' + ICON['align_' + a[0]] + '</button>'; }).join('') + '</div></div>';
     h += '<label class="fld wide"><span>Highlight words (separate with commas)</span><input type="text" data-p="hl" value="' + esc(el.hl || '') + '" placeholder="free, fast"></label>' + col('Highlight colour', 'hlColor', hex(el.hlColor || '#FFD166'));
     h += '<label class="fld chk"><input type="checkbox" data-p="grad"' + (el.grad ? ' checked' : '') + '><span>Gradient text</span></label>' + col('Gradient from', 'gc1', hex(el.gc1 || '#573AFC')) + col('Gradient to', 'gc2', hex(el.gc2 || '#60A5FA'));
     h += '<label class="fld chk"><input type="checkbox" data-p="tshadow"' + (el.tshadow ? ' checked' : '') + '><span>Soft shadow</span></label>';
@@ -502,6 +508,16 @@ $('#props').addEventListener('click', function(e){
   else if(a === 'clearicon'){ el.imgId = null; commit(); renderProps(); requestDraw(); }
   else if(a === 'tint'){ el.tint = b.dataset.c || null; commit(); renderProps(); requestDraw(); }
   else if(a === 'tintall'){ if(window.SMBrand) SMBrand.tintStickers(); }
+  else if(a === 'autocontrast'){
+    var sp = S.slideBg[slideOf(el.x)], bg = sp || S.bg, cHex = null;
+    if(bg && bg.c1) cHex = bg.c1;
+    else if(bg && bg.img && SM.IMGS[bg.img]){ var av = SM.avgColor(SM.IMGS[bg.img]); cHex = av ? '#' + ((1 << 24) + (av[0] << 16) + (av[1] << 8) + av[2]).toString(16).slice(1) : null; }
+    else { var pal = SM.PALS[(bg && bg.pal != null) ? bg.pal : S.bg.pal] || SM.PALS[0]; cHex = pal.bg[0]; }
+    var ch = hex(cHex || '#2563EB').replace('#', ''), r = parseInt(ch.substr(0, 2), 16), g = parseInt(ch.substr(2, 2), 16), bl = parseInt(ch.substr(4, 2), 16);
+    var lum = (0.299 * r + 0.587 * g + 0.114 * bl) / 255;
+    el.color = lum > 0.58 ? '#0F2347' : '#FFFFFF';
+    commit(); renderProps(); requestDraw(); toast('Text colour matched to background');
+  }
 });
 function delSel(){ var ids = S.multi.length ? S.multi.slice() : (S.sel ? [S.sel] : []); if(!ids.length) return; S.els = S.els.filter(function(e){ return ids.indexOf(e.id) < 0; }); setSel(null); commit(); renderProps(); requestDraw(); }
 function dupSel(){
@@ -556,10 +572,23 @@ function renderPanelBase(){
   var p = $('#panelBody'); p.className = 'panel-body tab-' + tab;
   if(tab === 'tpl'){
     var chipH = function(c){ return '<button type="button" class="chip sm' + (c === catSel ? ' on' : '') + '" data-cat="' + c + '">' + c + '</button>'; };
-    p.innerHTML = '<div class="cats compact"><span class="catlbl">Style</span>' + SM.CATS.slice(0, 8).map(chipH).join('') + '<span class="catlbl">App type</span>' + (SM.GROUPS || []).map(chipH).join('') + '</div><div class="tgrid" id="tgrid"></div>';
-    var g = $('#tgrid'); SM.TEMPLATES.filter(function(t){ return SM.inCat(t, catSel); }).forEach(function(t){
-      var b = document.createElement('button'); b.type = 'button'; b.className = 'tcard' + (t.id === S.templateId ? ' on' : ''); b.dataset.id = t.id; b.appendChild(thumb(t, 150)); var s = document.createElement('span'); s.textContent = t.name; b.appendChild(s); g.appendChild(b);
+    p.innerHTML = '<label class="search" style="max-width:none;margin-bottom:12px">' + ICON.zin + '<input type="search" id="tplSearch" placeholder="Search 635+ templates (e.g. Finance, 3D, Blue)..." aria-label="Search templates"></label>' +
+      '<div class="cats compact"><span class="catlbl">Style</span>' + SM.CATS.slice(0, 8).map(chipH).join('') + '<span class="catlbl">App type</span>' + (SM.GROUPS || []).map(chipH).join('') + '</div><div class="tgrid" id="tgrid"></div>';
+    var g = $('#tgrid'), io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ var b = e.target; if(!b._p){ b._p = 1; b.insertBefore(thumb(b._t, 150), b.firstChild); } io.unobserve(b); } });
+    }, {root: p, rootMargin: '220px'}) : null;
+    SM.TEMPLATES.filter(function(t){ return SM.inCat(t, catSel); }).forEach(function(t){
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'tcard' + (t.id === S.templateId ? ' on' : ''); b.dataset.id = t.id; b._t = t;
+      b.dataset.hay = (t.name + ' ' + t.cat + ' ' + t.group + ' ' + t.layout).toLowerCase();
+      if(!io) b.appendChild(thumb(t, 150)); else { var ph = document.createElement('div'); ph.style.cssText = 'width:100%;aspect-ratio:1.38/1;border-radius:12px;background:var(--canvas-deep)'; b.appendChild(ph); }
+      var s = document.createElement('span'); s.textContent = t.name; b.appendChild(s); g.appendChild(b);
+      if(io) io.observe(b);
     });
+    var ts = $('#tplSearch'); if(ts) ts.addEventListener('input', function(){
+      var q = ts.value.trim().toLowerCase();
+      $$('.tcard', g).forEach(function(b){ b.style.display = !q || b.dataset.hay.indexOf(q) >= 0 ? '' : 'none'; });
+    });
+    if(io) io = null;
   } else if(tab === 'lay'){
     p.innerHTML = '<p class="hint">Change how headline and device sit on every slide. Your text and screenshots stay.</p><div class="lgrid">' + SM.LAYOUTS.map(function(l){ return '<button type="button" class="lcard' + (l.id === S.layout ? ' on' : '') + '" data-l="' + l.id + '"><canvas width="150" height="110"></canvas><span>' + l.name + '</span></button>'; }).join('') + '</div>';
     $$('.lcard canvas', p).forEach(function(c, i){ var t = Object.assign({}, tpl() || SM.TEMPLATES[0], {layout: SM.LAYOUTS[i].id}); c.height = 110; c.width = Math.round(110 * 1290 / 2796 * 3); SM.previewTemplate(c, t, 3); });
@@ -596,8 +625,14 @@ function renderPanelBase(){
     var m = S.model ? SM.modelOf({model: S.model}) : null, cols = m ? m.colors.map(function(n){ return {id: n, c: SM.DEVICE_COLORS[n] || '#1c1c1e'}; }) : SM.FRAME_COLORS;
     var fcs = cols.map(function(c){ return '<button type="button" class="swatch' + (S.frameColor === c.c ? ' on' : '') + '" data-fcall="' + c.c + '" style="background:' + c.c + '" aria-label="' + c.id + '"></button>'; }).join('');
     p.innerHTML = '<div class="drop" id="dropZone">' + ICON.photo + '<b>Drop your screenshots here</b><span>or tap to choose. One screenshot per slide, in order.</span><button type="button" class="btn btn-primary btn-sm" id="shotPick">' + ICON.up + 'Choose screenshots</button></div><div class="shots" id="shots"></div>' +
-      '<div class="sub-title" style="margin-top:18px">Frame style for all devices</div><div class="cats">' + ft + '</div>' +
+      '<div class="sub-title" style="margin-top:18px">Frame style for all devices (' + (SM.FRAME_TYPES.length + SM.CUSTOM_FRAMES.length) + ')</div>' +
+      '<label class="search" style="max-width:none;margin-bottom:10px;height:38px">' + ICON.zin + '<input type="search" id="frameSearch" placeholder="Filter frames (Pixel, iPhone, iPad, Mac, Watch)..." aria-label="Filter frames"></label>' +
+      '<div class="cats" id="frameChips">' + ft + '</div>' +
       '<label class="fld wide" style="margin-top:12px"><span>Device model (' + SM.DEVICES.length + ' phones and tablets)</span><select id="modelAll">' + modelSelect({model: S.model}) + '</select></label><div class="sw" style="margin-top:10px">' + fcs + '</div>';
+    var fs = $('#frameSearch'); if(fs) fs.addEventListener('input', function(){
+      var q = fs.value.trim().toLowerCase();
+      $$('#frameChips .chip').forEach(function(c){ c.style.display = !q || c.textContent.toLowerCase().indexOf(q) >= 0 ? '' : 'none'; });
+    });
     renderShots();
   } else if(tab === 'layers'){
     var rows = S.els.map(function(e, i){ return {e: e, i: i}; }).reverse().map(function(o){ var e = o.e; return '<div class="lrow' + (S.multi.indexOf(e.id) >= 0 ? ' on' : '') + (e.hidden ? ' off' : '') + '" draggable="true" data-id="' + e.id + '"><button type="button" class="lsel" data-lsel="' + e.id + '">' + layerIcon(e) + '<span>' + esc(layerName(e)) + '</span></button><button type="button" class="mini s" data-lact="up" data-id="' + e.id + '" title="Move up">' + ICON.up + '</button><button type="button" class="mini s" data-lact="down" data-id="' + e.id + '" title="Move down"><span style="display:flex;transform:scaleY(-1)">' + ICON.up + '</span></button><button type="button" class="mini s" data-lact="hide" data-id="' + e.id + '" title="Show or hide">' + (e.hidden ? ICON.eyeoff : ICON.eye) + '</button><button type="button" class="mini s" data-lact="lock" data-id="' + e.id + '" title="Lock or unlock">' + (e.locked ? ICON.lock : ICON.unlock) + '</button></div>'; }).join('');
@@ -682,9 +717,9 @@ $('#panelBody').addEventListener('input', function(e){
 /* ---------- toolbar ---------- */
 function syncToolbar(){
   $('#sizeSel').value = S.sizeId; $('#zoomVal').textContent = Math.round(S.zoom * 100) + '%'; $('#slideCount').textContent = S.n + (S.n === 1 ? ' slide' : ' slides');
-  $('#btnGrid').classList.toggle('on', UI.grid); $('#btnSnapGrid').classList.toggle('on', UI.snapGrid); $('#btnMulti').classList.toggle('on', UI.multi); $('#btnSmart').classList.toggle('on', UI.smart);
+  $('#btnGrid').classList.toggle('on', UI.grid); $('#btnSnapGrid').classList.toggle('on', UI.snapGrid); $('#btnMulti').classList.toggle('on', UI.multi); $('#btnSmart').classList.toggle('on', UI.smart); var bs = $('#btnSafe'); if(bs) bs.classList.toggle('on', !!UI.safe);
 }
-function saveUI(){ try{ localStorage.setItem('sm_ui', JSON.stringify({grid: UI.grid, snapGrid: UI.snapGrid, smart: UI.smart})); }catch(e){} }
+function saveUI(){ try{ localStorage.setItem('sm_ui', JSON.stringify({grid: UI.grid, snapGrid: UI.snapGrid, smart: UI.smart, safe: !!UI.safe})); }catch(e){} }
 $('#sizeSel').innerHTML = ['App Store', 'Google Play', 'Social'].map(function(g){ return '<optgroup label="' + g + '">' + SM.SIZES.filter(function(s){ return s.grp === g; }).map(function(s){ return '<option value="' + s.id + '">' + s.name + '</option>'; }).join('') + '</optgroup>'; }).join('');
 $('#sizeSel').addEventListener('change', function(e){ setSize(e.target.value); });
 $('#btnUndo').addEventListener('click', undo); $('#btnRedo').addEventListener('click', redo);
@@ -696,6 +731,7 @@ $('#btnGrid').addEventListener('click', function(){ UI.grid = !UI.grid; saveUI()
 $('#btnSnapGrid').addEventListener('click', function(){ UI.snapGrid = !UI.snapGrid; if(UI.snapGrid) UI.grid = true; saveUI(); syncToolbar(); requestDraw(); toast(UI.snapGrid ? 'Snap to grid is on' : 'Snap to grid is off'); });
 $('#btnSmart').addEventListener('click', function(){ UI.smart = !UI.smart; saveUI(); syncToolbar(); toast(UI.smart ? 'Smart guides are on' : 'Smart guides are off'); });
 $('#btnMulti').addEventListener('click', function(){ UI.multi = !UI.multi; syncToolbar(); toast(UI.multi ? 'Tap layers to select more than one' : 'Single select'); });
+var _bs = $('#btnSafe'); if(_bs) _bs.addEventListener('click', function(){ UI.safe = !UI.safe; saveUI(); syncToolbar(); requestDraw(); toast(UI.safe ? 'Safe-zone guides on' : 'Safe-zone guides off'); });
 
 /* export */
 function slideCanvas(sc, i, width){

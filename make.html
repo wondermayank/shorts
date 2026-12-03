@@ -66,6 +66,7 @@ var c=document.getElementById('metaScheme');if(c)c.setAttribute('content',t);})(
 <button type="button" class="mini tog" id="btnSnapGrid" title="Snap to grid" aria-label="Snap to grid"></button>
 <button type="button" class="mini tog" id="btnSmart" title="Smart guides" aria-label="Smart guides"></button>
 <button type="button" class="mini tog" id="btnMulti" title="Select more than one" aria-label="Select more than one"></button>
+<button type="button" class="mini tog" id="btnSafe" title="Safe zones" aria-label="Safe zones"></button>
 <span class="tb-sp"></span>
 <button type="button" class="btn btn-soft btn-sm" id="btnExport"></button>
 <button type="button" class="btn btn-primary btn-sm" id="btnExportAll"></button>
@@ -168,6 +169,6 @@ var c=document.getElementById('metaScheme');if(c)c.setAttribute('content',t);})(
 <script src="assets/vendor/introjs/intro.min.js"></script>
 <script src="assets/ux.js"></script>
 <script src="assets/motion.js"></script>
-<script>(function(){var I=SM_ICON,m={btnUndo:I.undo,btnRedo:I.redo,btnZoomOut:I.zout,btnZoomIn:I.zin,btnPrev:I.arrow,btnNext:I.arrow,btnGrid:I.grid,btnSnapGrid:I.magnet,btnSmart:I.alC,btnMulti:I.multi};for(var k in m)document.getElementById(k).innerHTML=m[k];document.getElementById("btnPrev").firstChild.style.transform="scaleX(-1)";document.getElementById("btnExport").innerHTML=I.dl+"This slide";document.getElementById("btnExportAll").innerHTML=I.zip+"All slides (ZIP)";var L={btnAdd:[I.plus,"Add slide"],btnDup:[I.copy,"Duplicate"],btnDel:[I.trash,"Delete"],btnSave:[I.save,"Save project"],btnOpen:[I.open,"Open project"],btnResize:[I.resize,"Magic resize"],btnTranslate:[I.translate,"Translate"],btnStore:[I.store,"Store preview"],btnMotion:[I.motion,"GIF and video"],btnBrand:[I.brand,"Brand kit"],btnTour:[I.help,"Tour"]};for(var q in L)document.getElementById(q).innerHTML=L[q][0]+"<span>"+L[q][1]+"</span>";})();</script>
+<script>(function(){var I=SM_ICON,m={btnUndo:I.undo,btnRedo:I.redo,btnZoomOut:I.zout,btnZoomIn:I.zin,btnPrev:I.arrow,btnNext:I.arrow,btnGrid:I.grid,btnSnapGrid:I.magnet,btnSmart:I.alC,btnMulti:I.multi,btnSafe:I.eye};for(var k in m)document.getElementById(k).innerHTML=m[k];document.getElementById("btnPrev").firstChild.style.transform="scaleX(-1)";document.getElementById("btnExport").innerHTML=I.dl+"This slide";document.getElementById("btnExportAll").innerHTML=I.zip+"All slides (ZIP)";var L={btnAdd:[I.plus,"Add slide"],btnDup:[I.copy,"Duplicate"],btnDel:[I.trash,"Delete"],btnSave:[I.save,"Save project"],btnOpen:[I.open,"Open project"],btnResize:[I.resize,"Magic resize"],btnTranslate:[I.translate,"Translate"],btnStore:[I.store,"Store preview"],btnMotion:[I.motion,"GIF and video"],btnBrand:[I.brand,"Brand kit"],btnTour:[I.help,"Tour"]};for(var q in L)document.getElementById(q).innerHTML=L[q][0]+"<span>"+L[q][1]+"</span>";})();</script>
 </body>
 </html>

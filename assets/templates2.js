@@ -13,7 +13,7 @@ var P0 = SM.PALS.length;
  {name:'Lagoon',    bg:['#0E3A5F','#2563EB','#B9D9DC'], text:'#FFFFFF', accent:'#B9D9DC', mark:'255,255,255', ui:'#2563EB'}
 ].forEach(function(p){ SM.PALS.push(p); });
 SM.BRAND_PAL = SM.PALS.length;
-SM.PALS.push({name:'My brand', bg:['#573AFC','#7C3AED','#60A5FA'], text:'#FFFFFF', accent:'#60A5FA', mark:'255,255,255', ui:'#573AFC'});
+SM.PALS.push({name:'My brand', bg:['#2563EB','#3B82F6','#60A5FA'], text:'#FFFFFF', accent:'#93C5FD', mark:'255,255,255', ui:'#2563EB'});
 var NAVY = P0, ROYAL = P0 + 1, NEON = P0 + 2, PULSE = P0 + 3, MIST = P0 + 4, SKYL = P0 + 5, PLUM = P0 + 6, LAGOON = P0 + 7;
 
 SM.GROUPS = ['Finance', 'Fitness', 'Education', 'Games', 'Food', 'Travel', 'Shopping', 'Social', 'Music', 'Health', 'Productivity', 'Kids'];
